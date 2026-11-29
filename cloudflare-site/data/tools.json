@@ -6912,5 +6912,430 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Rosebud AI",
+    "url": "https://rosebud.ai/",
+    "description": "Browser-based AI game maker from a San Francisco, Y Combinator-backed company: describe a 2D or 3D game in plain language (RPGs, platformers, multiplayer, horror and more) and Rosie asks a few questions, then writes the code, art and music for a playable web game you can change in chat or in a code tab. Publish a link that plays in any browser, including on a phone, or (on Pro and higher) download the project code and export a Windows build for Steam. Coding agents such as Claude Code, Codex or Cursor can publish with one command. No download is required; it runs in the browser on Windows, Mac, Linux, Chromebooks and tablets.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free Newbie plan with 10,000 credits a week (no credit card; weekly refill in eligible regions). Indie Dev $15/mo (100,000 credits/mo); 10x Dev $30/mo (300,000 credits/mo, commercial rights, no Rosebud branding); Pro $50/mo (1,000,000 credits/mo, code download and Windows export); Scale $100/mo (2,000,000 credits/mo). Paid plans also include 10,000 daily refresh credits",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "no-code",
+      "HTML5 games",
+      "multiplayer",
+      "game maker"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://rosebud.ai/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Websim",
+    "url": "https://websim.com/",
+    "description": "Online playground where you describe a game, tool or experiment and AI writes the code, then you post it to a feed where other people can play, comment and remix it, including as a multiplayer project. You can use free models on Websim, earn credits through engagement or tips, or buy credits as a one-time purchase or on a Starter or Pro plan (the public pages checked do not list those plan prices). There is also a way to connect your own ChatGPT account (a free ChatGPT account is enough) so a coding agent builds the project live on Websim without spending Websim credits. websim.ai redirects here.",
+    "categories": [
+      "Game Design & Narrative",
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free models, engagement rewards and a no-Websim-charge option that uses your own ChatGPT account. Paid Starter and Pro plans and one-time credit purchases are offered; public pages checked did not list dollar prices",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "no-code",
+      "multiplayer",
+      "remix",
+      "vibe coding"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://websim.com/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Astrocade",
+    "url": "https://www.astrocade.com/",
+    "description": "Play-and-create platform where you type a short idea, such as a cozy fishing game, and Astrocade builds a playable game with art, sound and gameplay in a few minutes, then you change it in plain words and publish it to a swipeable feed. On iPhone and Android, games can use tilt, the microphone, haptics, shake and the camera. An official 2 Nov 2026 blog post and FAQ say the app is free to download, games are free to play, there are no ads, and you do not need to know how to code. Also available on the web and as an iOS and Android app. astrocade.com redirects here.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Official blog FAQ (2 Nov 2026): the app is free to download, games are free to play, and there are no ads. No paid plan page was found",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "no-code",
+      "mobile",
+      "game maker"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "platformsSource": "https://www.astrocade.com/blog/astrocade-now-on-ios",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Pixelfork",
+    "url": "https://pixelfork.ai/",
+    "description": "AI game maker that builds a playable 2D or 3D game from a chat description, tests it in a real browser and hands it back as a version you can keep changing. Games are plain HTML5 and JavaScript; Lite and Pro include a code tab so you can edit the files, and you can publish an instant web link. Every plan can export an APK to try on an Android phone; Lite and Pro add AAB and Android Studio export for Google Play, plus a project-code download. Works in a phone browser as well as on a computer, with no install required.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free: 300 credits/mo, no card, web publish and APK export. Lite $15/mo after a $7.50 first month (1,500 credits/mo; annual $12/mo billed yearly). Pro $25/mo after a $12.50 first month (2,800 credits/mo; annual $21/mo billed yearly). Prices in USD, VAT included where it applies",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "HTML5 games",
+      "no-code",
+      "mobile",
+      "game maker"
+    ],
+    "platforms": [
+      "Web",
+      "Android"
+    ],
+    "platformsSource": "https://pixelfork.ai/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Tesana",
+    "url": "https://tesana.com/",
+    "description": "AI game platform where you describe a game (or start from a template or image references) and Tesana builds real game code you can play in the browser on a phone, tablet or desktop. Multiplayer runs on Tesana's servers. Paid plans add commercial rights, watermark removal, export for web, macOS and Windows, and a download of the source code for your original games; you can also publish on Tesana's marketplace (Tesana takes a 30% cut on sales made there, and nothing if you export and sell elsewhere). The free plan is for personal, non-commercial use (your own uploads stay yours). Tesana says it is not a world model: it uses language models to generate code.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan for personal, non-commercial use. Pro $25/mo (2,500 credits/mo); Max $50/mo (5,250 credits/mo); Ultra $200/mo (22,000 credits/mo). Annual billing is offered (saves $60, $120 and $480 respectively). Teams and studios: talk to Tesana",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "no-code",
+      "multiplayer",
+      "publishing",
+      "game maker"
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS"
+    ],
+    "platformsSource": "https://tesana.com/pricing",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "PlayDrop",
+    "url": "https://www.playdrop.ai/",
+    "description": "AI game maker and host for 2D and 3D browser games: describe a game in Studio, play it, ask for changes and share one link, including solo or multiplayer games, with no install. Basic includes daily credits, 10 game slots, 1 GB of storage and 10 successful Studio updates per game. You can also build in ChatGPT, Claude, Claude Code, Codex or another supported agent and publish through PlayDrop Connector without spending PlayDrop credits (your AI app's own plan still applies). playdrop.ai redirects here.",
+    "categories": [
+      "Game Design & Narrative",
+      "Deploy & Hosting"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Basic $0 (daily credits, 1 concurrent task, 10 games, 10 Studio updates per game, 1 GB). Plus $19.99 USD/mo (4,000 credits/mo plus 1,000 each week, 5 concurrent tasks, 100 games, 10 GB). Pro $99.99 USD/mo (24,000 credits/mo plus 6,000 each week, 10 concurrent tasks, 1,000 games, 100 GB)",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "HTML5 games",
+      "no-code",
+      "multiplayer",
+      "game hosting",
+      "MCP"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.playdrop.ai/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Gemini Canvas",
+    "url": "https://gemini.google/overview/canvas/",
+    "description": "A workspace inside the Gemini app that turns a prompt into a working, shareable app, quiz, web page or playable browser game, including small examples such as a sound memory game. Below the prompt bar, choose Canvas, describe what you want, then refine it in chat or edit the code directly; you can also start from a sketch. Official docs say Canvas is available to all Gemini users, with Google AI Pro and Ultra subscribers getting it with a more capable model and a larger context window. You use it at gemini.google.com while signed in. This is a Gemini app feature, not a standalone game engine, and it is listed separately from Google AI Studio.",
+    "categories": [
+      "Game Design & Narrative",
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Available to all Gemini users; Free of charge with a Google Account. Paid Google AI Plus, Pro and Ultra plans add higher limits and more capable models; prices vary by country (the official subscriptions page listed Plus NZ$8.99/mo, Pro NZ$36.99/mo and Ultra from NZ$169.99/mo when checked from New Zealand on 30 Nov 2026)",
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "no-code",
+      "prototyping",
+      "Gemini"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "platformsSource": "https://gemini.google/overview/canvas/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "ComfyUI",
+    "url": "https://www.comfy.org/",
+    "description": "Open-source (GPL-3.0) node-based app for image, video, 3D and other visual AI workflows: you connect models, processing steps and outputs on a graph you can inspect and adjust, and run it on your own hardware with Comfy Desktop, or on optional Comfy Cloud GPUs. Official materials highlight use in gaming as well as VFX, advertising and other studios, and a Comfy Agent can build and run a workflow from a description. The GitHub project (Comfy-Org/ComfyUI) is the same open-source engine; www.comfy.org is the current product site.",
+    "categories": [
+      "Game Art & Sprites"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "The ComfyUI app is free and open source (GPL-3.0) to run locally. Optional Comfy Cloud: 5 free Standard runs on signup with Google or GitHub, then Standard $20/mo ($16/mo billed yearly) and Creator $35/mo ($28/mo billed yearly); further Pro, Team and Enterprise Cloud plans are listed on comfy.org/pricing",
+    "tags": [
+      "open source",
+      "local",
+      "image generation",
+      "game art",
+      "offline",
+      "workflows"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "platformsSource": "https://www.comfy.org/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Ollama",
+    "url": "https://ollama.com/",
+    "description": "App and CLI for running open language models on your own computer, including for coding agents and local assistants, with no subscription required for local use. You can also use Ollama's optional cloud models on a pay-as-you-go plan or on Pro, Max, Team or Enterprise subscriptions. Official pricing says running models on your own hardware is always unlimited. Open source (MIT).",
+    "categories": [
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Local use is free and unlimited on your own hardware (MIT). Optional cloud: Pay as you go $0 subscription (pay per token); Pro $20/mo or $200/yr ($16.67/mo billed annually) with $60 of usage credits/mo; Max $100/mo with $300 of usage credits/mo; Team $500/mo; Enterprise custom",
+    "tags": [
+      "open source",
+      "local",
+      "offline",
+      "LLM",
+      "CLI",
+      "local model"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI",
+      "API"
+    ],
+    "platformsSource": "https://ollama.com/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Aider",
+    "url": "https://aider.chat/",
+    "description": "Open-source (Apache-2.0) AI pair-programming tool that runs in your terminal, maps your codebase, edits files and makes git commits with a message you can review. It works with cloud models and local models, in most popular languages, and can lint and test after each change. You install it with pip and bring your own model API key, or point it at a local model; Aider itself is free. Handy for building or refactoring a game project without leaving the repo.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache-2.0); you pay your own model provider if you use a hosted LLM, or you can use a local model",
+    "tags": [
+      "open source",
+      "coding agent",
+      "terminal",
+      "local",
+      "CLI",
+      "git"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "CLI"
+    ],
+    "platformsSource": "https://aider.chat/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Godot AI Assistant Hub",
+    "url": "https://github.com/FlamxGames/godot-ai-assistant-hub",
+    "description": "Free, open-source (MIT) Godot plugin (v2.1.0) that embeds AI assistants in the editor so they can chat, read and write code, and (with tool-capable models) help edit scenes. It does not run language models itself: you connect a provider, with Ollama officially maintained by the plugin author, and community support for llama.cpp, Google Gemini, Jan, Ollama Turbo, OpenRouter, OpenWebUI and xAI. Designed for local models first, so you can skip a subscription if you already run models on your machine. Also listed in the Godot Asset Library.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); you provide your own local or hosted LLM",
+    "tags": [
+      "open source",
+      "Godot",
+      "local",
+      "Ollama",
+      "coding agent",
+      "plugin"
+    ],
+    "platforms": [
+      "Godot"
+    ],
+    "platformsSource": "https://github.com/FlamxGames/godot-ai-assistant-hub",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Awesome Game Dev Agent Skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "description": "Free, open-source (Apache-2.0) collection of 79 game-dev agent skills and a router that detects your engine and task, then loads only the matching skills before your coding agent writes code. Covers 12 engines including Godot, Unity, Unreal, Ebitengine, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Defold and Roblox, with skills pinned to current engine releases (checked 11 Nov 2026). Install with `npx skills add gamedev-skills/awesome-gamedev-agent-skills`, or as a Claude Code plugin. The same SKILL.md files load in Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI and other agents that support the skill format. Docs site at gamedev-skills.github.io/awesome-gamedev-agent-skills.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache-2.0); you pay for the coding agent and any optional asset APIs you use",
+    "tags": [
+      "agent skills",
+      "open source",
+      "Godot",
+      "Unity",
+      "Unreal Engine",
+      "Claude Code"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Claude Code Game Studios",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "description": "Free, open-source (MIT) project template that turns Claude Code into a game-dev studio workflow. In the light path, Claude Code asks a few questions, writes a one-page brief you approve, then builds a playable browser game, checks it in a headless browser and lets you change, share or grow it one feature at a sitting. A heavier studio mode adds 49 specialised agents in a studio hierarchy and 75 slash-command skills (the README's workflow counts). Engine routes for Godot, Unity and Unreal are present in the project but, as of the README, had not yet had the same kind of end-to-end test as the browser-game path. You clone the repo; you still need a Claude Code setup.",
+    "categories": [
+      "Game Design & Narrative",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); you need Claude Code (billed on your Anthropic plan)",
+    "tags": [
+      "agent skills",
+      "open source",
+      "Claude Code",
+      "browser games",
+      "prompt to game",
+      "game studio"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "godogen",
+    "url": "https://github.com/htdt/godogen",
+    "description": "Free, open-source (MIT) skill pack for Claude Code, Codex and Antigravity that helps an agent build games and other real-time work a game engine is good at (including video presentations and interactive 3D). It ships two skills: engine-guide, for choosing and scaffolding Godot (C# or GDScript), Bevy, Babylon.js, three.js or HTML, with headless screenshot and video capture; and asset-gen, for images, sprites, 3D, sound and voice, including a free local GPU path (godogen_assets) or paid APIs you bring keys for. Install in a project with `npx skills add htdt/godogen`. The pack does not try to plan the whole game or decide when you are done; it gives the agent tools it cannot work out quickly on its own.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); paid image, 3D or voice APIs are billed to your own keys, and local 3D, sound and voice need your NVIDIA GPU",
+    "tags": [
+      "agent skills",
+      "open source",
+      "Claude Code",
+      "Codex",
+      "Godot",
+      "game assets"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/htdt/godogen",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Agent Sprite Forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Free, open-source (MIT) agent skill that turns one approved still into a game-ready 2D sprite set: the agent generates a master still, makes a clip for each action, then deterministic Python tools gate, register, loop, retime and package the frames for Godot, Aseprite or a web game, including transparent PNG frames, GIFs and a map-generation skill. Works as a Claude Code plugin and with Codex and Grok. You need an image route the agent can already use, plus local Python packages (numpy, Pillow, scipy). Install with Claude's plugin commands, as documented in the repository.",
+    "categories": [
+      "Game Art & Sprites"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); image and video generation uses whatever route your agent already has",
+    "tags": [
+      "agent skill",
+      "open source",
+      "sprites",
+      "sprite sheets",
+      "Claude Code",
+      "pixel art"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/0x0funky/agent-sprite-forge",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
   }
 ]

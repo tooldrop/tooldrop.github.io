@@ -524,6 +524,47 @@ def sel_npc_dialogue():
     return sorted(ts, key=lambda t: (t["pricing"] != "free", t["pricing"] != "freemium"))
 
 
+
+def sel_browser_games():
+    """Browser and HTML5 games: makers, web export/hosting and related helpers."""
+    tags = ("browser games", "web games", "HTML5 games")
+    desc_kw = ("browser game", "html5 game", "html export")
+    return [t for t in tools if tagged(t, *tags) or
+            any(kw in t.get("description", "").lower() for kw in desc_kw)]
+
+
+def sel_local_offline():
+    """Local, offline, self-hosted or on-device AI tools.
+
+    Needs a clear local runtime (tags or wording). Cloud products that only mention
+    an optional desktop mode, or a 'local' wrapper around a hosted agent, stay off this list.
+    """
+    strong_tags = ("offline", "self-hosted", "on-device", "local model", "local AI")
+    # Replit is a cloud IDE with an optional desktop app; QualityLayer wraps hosted coding agents.
+    exclude = {"Replit", "QualityLayer"}
+    def is_local(t):
+        if t["name"] in exclude:
+            return False
+        if tagged(t, *strong_tags):
+            return True
+        blob = (t.get("description", "") + " " + " ".join(t.get("tags") or []) + " " + t.get("pricingNote", "")).lower()
+        if "self-hosted" in blob and "self-hosted multiplayer" not in blob:
+            return True
+        local_phrases = ("runs locally", "run locally", "on-device", "on your own hardware",
+                         "on your own computer", "on your own machine", "offline-first")
+        if tagged(t, "local") or any(kw in blob for kw in local_phrases):
+            if "plan-first workflow" in blob:
+                return False
+            return True
+        return False
+    return [t for t in tools if is_local(t)]
+
+
+def sel_agent_skills():
+    """Installable agent skills and skill libraries — distinct from the MCP tools page."""
+    return [t for t in tools if tagged(t, "agent skill", "agent skills", "skills")]
+
+
 def sel_agent_frameworks():
     return [t for t in tools if "Agent Frameworks" in t["categories"]]
 
@@ -642,6 +683,26 @@ COMPARISONS = [
       faq_topic="agent framework",
       intro="""Need a framework, gateway or place for coding agents to run? These are the tools in the ToolDrop directory in the Agent Frameworks category. For open-source SDKs and platforms, LangChain is open source (LangSmith is paid), Semantic Kernel is Microsoft's open-source SDK for integrating LLMs into applications, Haystack is an open-source orchestration framework with enterprise support available, and the Vercel AI SDK is an open-source TypeScript toolkit for building AI applications and agents. Vercel fx is an open-source (Apache 2.0) coding agent from Vercel Labs that you can script or embed. AutoGPT has a free tier and a Pro plan at $50/mo. CrewAI is open source, with an enterprise option available. For connecting agents to other apps, AgentKit by Scalekit is an MCP gateway with a free $0/mo plan (10,000 tool calls and 10,000 trigger events a month; Growth $99/mo), and Composio has a free Hobby plan with 100,000 tool calls a month (Pro $29/mo). Rerun is an open-source (AGPL) coworker platform with a 5-day free trial (a card is required), then Pro at $29/mo for 5 Coworkers and 500 credits. OpenMail gives agents their own email inboxes (free plan at €0/mo for 3 inboxes and 3,000 emails/mo; Pro €9/mo plus usage). Cloudbrowser offers managed cloud browsers for agents (free plan with 1 browser-hour a month, after a verified email; Basic $20/mo). Glasshand rents a real dedicated iPhone ($60/mo) or Mac ($90/mo) for agents, with no free tier listed. Hy Memory is Tencent Hunyuan's open-source (Apache-2.0) memory framework for agents. For games, DSH Game Studio is a free, open-source plugin that turns a prompt into a 2D or 3D browser game, and Inworld AI offers realtime TTS, STT and speech-to-speech on pay-as-you-go pricing. The table below also includes NitroStack, BAND, SuperPlane, Open Duet, Paradev, Runpod for Agents, Volcano, Happy, Hub, Pax and UI SDK by Vercel. Prices are as listed by each vendor and can change."""),
 
+ dict(path="/compare/ai-tools-for-browser-games/", h1="Best AI tools for browser and HTML5 games",
+      title="Best AI Tools for Browser and HTML5 Games | ToolDrop",
+      desc="Compare AI tools for browser and HTML5 games: prompt-to-game makers, web export and hosting, with pricing and free tiers.",
+      cats=["Game Design & Narrative", "Deploy & Hosting"], select=sel_browser_games, group_by="category",
+      faq_topic="browser and HTML5 games",
+      intro="""Need a game that plays in a browser, or an HTML5 file you can host yourself? These are the AI tools in the ToolDrop directory for making, exporting or hosting browser and HTML5 games. Rosebud AI (free plan with 10,000 credits a week in eligible regions; Indie Dev $15/mo, 10x Dev $30/mo, Pro $50/mo, Scale $100/mo) builds 2D and 3D web games from a prompt, with project-code download and a Windows export on Pro and higher. Pixelfork (free 300 credits a month; Lite $15/mo, Pro $25/mo) outputs plain HTML5 and JavaScript and can export an Android APK even on the free plan. Tesana (free plan for personal, non-commercial use; Pro $25/mo, Max $50/mo, Ultra $200/mo) builds games you play in the browser, with commercial rights and web, macOS and Windows export on paid plans. PlayDrop (Basic $0 with daily credits; Plus $19.99/mo, Pro $99.99/mo) hosts 2D and 3D browser games and can publish from ChatGPT, Claude or Codex without spending PlayDrop credits. Websim lets you describe a game or experiment and share it on a remixable feed, including a no-Websim-charge path that uses your own ChatGPT account. Astrocade turns a short idea into a game you can publish in its feed; an official blog FAQ says the app, the games and creation have no ads and are free. Gemini Canvas, inside the Gemini app, can turn a prompt into a shareable browser game or app and is available to all Gemini users. The table also includes itch.io, myPip, Rogue, Nilo, Higgsfield, DSH Game Studio, Patch, Stoneleap, Verse Engine, Yoroll, Relu Spatial, SimplyStream Strata, Kimi 3D Make, Our Silly Games, PlayCraft, Game DNA, Rocketcrab Nova and Claude Code Game Studios where they make or host a browser or HTML5 game. This page is about games that run in a browser, which is narrower than the prompt-to-game makers page. Prices are as listed by each vendor and can change."""),
+ dict(path="/compare/local-offline-ai-tools-for-indie-devs/", h1="Best local, offline and self-hosted AI tools for indie game devs",
+      title="Best Local and Offline AI Tools for Indie Game Devs | ToolDrop",
+      desc="Compare local, offline and self-hosted AI tools for indie game devs: coding models, image and 3D pipelines, voice, Godot plugins and more, with pricing.",
+      cats=["AI Coding Agents & IDEs", "Game Art & Sprites", "3D & Models"], select=sel_local_offline, group_by="category",
+      faq_topic="local and offline AI tools",
+      intro="""Want to run AI on your own machine, offline or on a server you host, instead of sending every prompt to a cloud account? These are the tools in the ToolDrop directory that are tagged offline, self-hosted, on-device or local model, or that clearly say they run locally. This is a different filter from the free-tools page, which is about price, not where the work runs. Ollama (MIT) runs open models on your own hardware with no subscription; optional cloud plans include Pro at $20/mo or $200/yr and Max at $100/mo. ComfyUI is a free, open-source (GPL-3.0) node-based visual AI app you can run on your own hardware; Comfy Cloud is optional (5 free Standard runs on signup, then Standard $20/mo or $16/mo billed yearly). Aider is a free, open-source (Apache-2.0) terminal coding assistant that can use local or cloud models; you pay your model provider. Godot AI Assistant Hub is a free, open-source (MIT) Godot plugin that talks to a provider you choose, including local Ollama, and does not run models itself. Effigy is a free, open-source local pipeline for textured, rigged 3D and sprite sheets. Recursive Flint is a free open-weight coding model for laptops, Hex does on-device voice dictation, and Tryll Engine runs on-device NPC AI for Unity and Unreal. The table also includes other local or self-hosted listings such as Stable Diffusion, Phonon, FireVoice, Audio Studio MCP, Lumina SFX, Animatica, Pando, SuperPlane, Open Duet, Hub, CXAgent, Hy Memory, Editroom and Torqwave. Prices are as listed by each vendor and can change."""),
+ dict(path="/compare/agent-skills-for-game-dev/", h1="Best agent skills for vibe coding and indie game devs",
+      title="Best Agent Skills for Game Dev and Vibe Coding | ToolDrop",
+      desc="Compare agent skills and skill libraries for vibe coding and indie game devs: engine, sprite, audio and launch packs, with pricing.",
+      cats=["Game Design & Narrative", "AI Coding Agents & IDEs"], select=sel_agent_skills, group_by="category",
+      faq_topic="agent skills",
+      intro="""Agent skills are short playbooks your coding agent loads for one job. That is a different idea from MCP servers, which connect an agent to a tool or an API — some products offer both, and those can appear on both pages. These are the skill packs and skill libraries in the ToolDrop directory. Awesome Game Dev Agent Skills is a free, open-source (Apache-2.0) set of 79 game-dev skills plus a router for Godot, Unity, Unreal and nine other engines. Claude Code Game Studios is a free, open-source (MIT) project template that turns Claude Code into a studio workflow, with dozens of agents and slash-command skills, and starts by building a playable browser game. godogen (free, MIT) adds engine-guide and asset-gen skills for Claude Code, Codex and Antigravity. Agent Sprite Forge (free, MIT) turns one approved still into a game-ready 2D sprite set for Godot, Aseprite or the web. The table also includes individual skills such as Lumina SFX, riffsheet, Stageshow, App Store Screenshots, Clayzo and SurgePix, and libraries or platform tooling such as Skillbox, Beacon, Unity CLI, ngrok, UI SDK by Vercel and Appxiom. Prices are as listed by each vendor and can change."""),
+
+
 ]
 
 def names_list(ts):
@@ -691,6 +752,13 @@ def generate_faqs(ts, cp):
         faqs.append(("What does the MCP tag mean on these tools?", "Every tool on this page is tagged MCP in the ToolDrop directory, which means it can be driven through the Model Context Protocol by a coding agent such as Claude, Cursor or Codex. The table is grouped by category, and each listing has its own notes on pricing and what the tool does."))
     elif "/ai-agent-frameworks/" in cp["path"]:
         faqs.append(("How does this compare to the MCP tools page?", "Some tools appear on both pages if they are in the Agent Frameworks category and tagged MCP, including AgentKit by Scalekit, Composio, OpenMail, NitroStack and Runpod for Agents. This page is the full Agent Frameworks category. The MCP tools page lists every tool tagged MCP, grouped by category."))
+    elif "/agent-skills-for-game-dev/" in cp["path"]:
+        faqs.append(("How does this compare to the MCP tools page?", "This page lists installable agent skills and skill libraries (playbooks your coding agent loads for one job). The MCP tools page lists every tool tagged MCP, which are servers or connectors, grouped by category. A tool can appear on both pages if it offers skills and an MCP server."))
+    elif "/local-offline-ai-tools-for-indie-devs/" in cp["path"]:
+        faqs.append(("How is this different from the free AI tools page?", "The free-tools page is about price (free or a free tier). This page is about where the work runs: on your machine, offline, or on a server you host. An open-source or local tool can still need a paid model, and a free hosted tool can be closed source."))
+    elif "/ai-tools-for-browser-games/" in cp["path"]:
+        faqs.append(("How is this different from the AI game makers page?", "The game-makers page is about tools that turn a prompt into a playable game, including ones that do not export to the web. This page is only tools for games that run in a browser or export to HTML5, including hosting and export helpers such as itch.io."))
+
     elif "/ai-game-idea-prototyping-tools/" in cp["path"]:
         faqs.append(("Can I ship a finished game with these tools?", "Some of these tools are game makers that can publish a playable game, including myPip, Remix, OhMyGame, Nilo, Stoneleap, Wanaka Studio, Rogue and DSH Game Studio. Genie 4 is not a way to ship a game: sessions cap at 120 seconds, and scenes can drift after 60 to 90 seconds, so it is for a quick prototype of a mood or idea. Yoroll makes a playable branching story game you can share; it is not a traditional game engine."))
     elif "/ai-game-makers/" in cp["path"]:
