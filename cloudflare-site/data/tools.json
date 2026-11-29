@@ -2016,7 +2016,7 @@
   {
     "name": "Scenario",
     "url": "https://www.scenario.com",
-    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters.",
+    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show.",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -2062,7 +2062,7 @@
     ],
     "exportFormatsSource": "https://www.scenario.com/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-11-30",
     "platforms": [
       "Web",
       "API",
@@ -2303,7 +2303,7 @@
   {
     "name": "Tripo AI",
     "url": "https://www.tripo3d.ai",
-    "description": "Fast AI-powered text-to-3D and image-to-3D model generation with high quality output. New Nov 2 2026: Tripo Agentic Canvas (beta), an AI agent that builds node-based 3D workflows you can inspect and edit, chaining generation, texturing, retopology, Smart UV, PBR, segmentation, rigging and export, with reusable workflows and batch processing for game assets. New Nov 25 2026: H3.5 Preview, the new flagship H Series model, now the default in Tripo Studio. It turns text or images into high-fidelity triangle meshes of up to 5 million faces for 3D printing, visual art and game hero assets, and Studio adds a free Check Printability tool and Auto Fix (10 credits). Generation is open on all plans including free (30 credits during Preview); exporting needs a paid plan.",
+    "description": "Fast AI-powered text-to-3D and image-to-3D model generation with high quality output. New Nov 2 2026: Tripo Agentic Canvas (beta), an AI agent that builds node-based 3D workflows you can inspect and edit, chaining generation, texturing, retopology, Smart UV, PBR, segmentation, rigging and export, with reusable workflows and batch processing for game assets. New Nov 25 2026: H3.5 Preview, the new flagship H Series model, now the default in Tripo Studio. It turns text or images into high-fidelity triangle meshes of up to 5 million faces for 3D printing, visual art and game hero assets, and Studio adds a free Check Printability tool and Auto Fix (10 credits). Generation is open on all plans including free (30 credits during Preview); exporting needs a paid plan. New Nov 27 2026: Tripo Studio MCP, an official MCP server that lets Codex, Claude Code, Cursor, Manus and other MCP agents make and refine 3D models by chat (text or image to 3D, HD Model, Smart Mesh, Smart UV and texturing, rigging and animation). Sign in with OAuth, no API key; tasks use your Studio credits, Free accounts included, though free trials and retries don't apply through MCP.",
     "categories": [
       "3D & Models"
     ],
@@ -2314,7 +2314,8 @@
       "fast generation",
       "API",
       "agentic canvas",
-      "game assets"
+      "game assets",
+      "MCP"
     ],
     "dateAdded": "2026-11-03",
     "newRelease": true,
@@ -2340,7 +2341,7 @@
     ],
     "exportFormatsSource": "https://www.tripo3d.ai/product-doc/export-and-integration/export-dcc",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-30",
     "platforms": [
       "Web",
       "API",
@@ -3344,7 +3345,7 @@
   {
     "name": "OpenCode",
     "url": "https://opencode.ai",
-    "description": "Open-source AI coding agent that works in your terminal, desktop app or IDE, with free models included or any provider's models. New Nov 16 2026: OpenCode Browse (free, MIT), an MCP server plus Chromium extension that lets OpenCode, Claude Code, Cursor, Codex and other MCP clients use your real browser with your tabs and logins. Agent tabs open in the background, and it hands the tab back to you for a login, 2FA or payment. New Nov 23 2026 (v2.4.0): a built-in desktop browser that imports your sign-ins, history and Chrome or Edge extensions so the agent can read and drive the same signed-in pages; Automations, where the agent runs a prompt, script or shell command on a timer, cron schedule or MCP event (manage with /automation); and a generate_video tool when a connected provider has a video model.",
+    "description": "Open-source AI coding agent that works in your terminal, desktop app or IDE, with free models included or any provider's models. New Nov 16 2026: OpenCode Browse (free, MIT), an MCP server plus Chromium extension that lets OpenCode, Claude Code, Cursor, Codex and other MCP clients use your real browser with your tabs and logins. Agent tabs open in the background, and it hands the tab back to you for a login, 2FA or payment. New Nov 23 2026 (v2.4.0): a built-in desktop browser that imports your sign-ins, history and Chrome or Edge extensions so the agent can read and drive the same signed-in pages; Automations, where the agent runs a prompt, script or shell command on a timer, cron schedule or MCP event (manage with /automation); and a generate_video tool when a connected provider has a video model. New Nov 28 2026: free OpenCode app for iPhone and iPad (an Android app is also out), a companion to OpenCode on your computer or server for browsing sessions, sending prompts and answering permission requests from your phone.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -3356,7 +3357,8 @@
       "coding agent",
       "multi-session",
       "browser automation",
-      "automation"
+      "automation",
+      "mobile"
     ],
     "dateAdded": "2026-10-16",
     "newRelease": true,
@@ -3368,17 +3370,18 @@
       "basis": "Open source; free models included, or pay your own model provider",
       "checked": "2026-10-28"
     },
-    "lastChecked": "2026-11-24",
+    "lastChecked": "2026-11-30",
     "platforms": [
       "Windows",
       "macOS",
       "Linux",
       "iOS",
+      "Android",
       "API",
       "CLI"
     ],
-    "platformsSource": "https://opencode.ai",
-    "platformsChecked": "2026-11-12"
+    "platformsSource": "https://opencode.ai/download",
+    "platformsChecked": "2026-11-30"
   },
   {
     "name": "Epherem",
@@ -5211,11 +5214,11 @@
     "dateAdded": "2026-11-13",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-11-13",
+    "lastChecked": "2026-11-30",
     "platformsChecked": "2026-11-13",
     "name": "Patch",
     "url": "https://patch.gg",
-    "description": "A place to build, remix and play browser games and PC game mods with your coding agent, opened to everyone on Nov 9 2026 by New Save Labs. The pch CLI and MCP server plug into Claude Code, Codex and Cursor so your agent can search and remix open game repos, pull from a library of about 50,000 open-source, game-ready 3D models, textures and sound effects (each with its licence and credit line), then test and publish. Browser games play on patch.gg; mods need the Windows app.",
+    "description": "A place to build, remix and play browser games and PC game mods with your coding agent, opened to everyone on Nov 9 2026 by New Save Labs. The pch CLI and MCP server plug into Claude Code, Codex and Cursor so your agent can search and remix open game repos, pull from a library of about 50,000 open-source, game-ready 3D models, textures and sound effects (each with its licence and credit line), then test and publish. Browser games play on patch.gg; mods need the Windows app. New Nov 2026: pixelfx from the Patch team, a free, open-source (MIT) library of 244 pixel-art effects and animations as small pieces of code (fire, explosions, magic, weather, UI, pickups and more) to drop into a browser game or export as sprite sheets for any engine, plus a Claude Code skill for making new ones; it's also a block on Patch you can start a browser game from.",
     "categories": [
       "Game Design & Narrative",
       "Game Art & Sprites"
@@ -5228,7 +5231,9 @@
       "MCP",
       "CLI",
       "open-source assets",
-      "remix"
+      "remix",
+      "pixel art",
+      "VFX"
     ],
     "platforms": [
       "Web",
@@ -6730,5 +6735,182 @@
       "checked": "2026-11-27"
     },
     "lastChecked": "2026-11-27"
+  },
+  {
+    "name": "Contral",
+    "url": "https://contral.ai/",
+    "description": "Coding assistant that checks your AI agent's work and teaches you what it changed. Run Claude Code, Codex, Cursor, OpenCode, Gemini CLI or Copilot CLI inside Contral on your own account; after each turn a plain code check (not another AI) compares what changed with what you asked for and flags nothing changed, a missing function or file, a file that no longer parses, or placeholder code, and smaller models get a specific correction. A teaching card explains every change, Defense Mode quizzes you on your own code, a whole agent turn undoes in one click, and Learn mode has lessons in Java, Python, JS, TS and Go. Works as an extension in VS Code, Cursor, Windsurf, Antigravity and more, or as the Contral IDE. Out of beta on Product Hunt Nov 27 2026 (IDE 1.1, extension 1.0).",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free: 25 AI messages and 5 code explanations a day, plus 30 messages a day with your own agent or API key. Pro $14.99/mo ($9.99/mo billed yearly at the launch price); Pro+ $59.99/mo ($41.67/mo yearly). Lifetime deal on AppSumo from $79",
+    "tags": [
+      "learn to code",
+      "agent checks",
+      "Claude Code",
+      "Codex",
+      "VS Code extension",
+      "undo"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "VS Code"
+    ],
+    "platformsSource": "https://contral.ai/download",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "v2.video",
+    "url": "https://v2.video/",
+    "description": "Version control for videos your coding agent edits, described by its makers as GitHub for agentic video editing. The free, open-source (MIT) v2 CLI saves every version of a video project (Remotion, HyperFrames, ffmpeg scripts and so on) with the prompts, model and changes behind it, keeps footage, music and renders in its own store so any cut comes back exactly, and opens a browser page to compare versions and pin timed comments that your agent reads and fixes. v2 push uploads to v2.video (private by default); public videos can be watched and forked. Works with Claude Code, Codex or any agent that runs commands; needs git and ffmpeg. Launched Nov 27 2026 by Riley Brown.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); hosting on v2.video is free per the launch post",
+    "tags": [
+      "video editing",
+      "version control",
+      "Claude Code",
+      "Codex",
+      "Remotion",
+      "open source"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "CLI",
+      "Web"
+    ],
+    "platformsSource": "https://v2.video/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Torqwave",
+    "url": "https://bobclawblaw.github.io/torqwave/",
+    "description": "Free, open-source (AGPL-3.0) audio editor and DAW in one for sound design, music and working to picture: spectral editing and repair, multitrack sessions, built-in synths, sampler and drum kits, a piano roll and sequencer with 1,024 factory sequences, CLAP/VST3/AU/LV2 plug-ins, video beside the sound, and a Sound Library that indexes your sound-effects folders. Offline-first with no account or telemetry. Ask Torq (experimental, off by default) turns a sentence into a plan of edits you approve first, using a language model you run yourself on any OpenAI-compatible server; Torqwave ships no model. On the Hacker News front page Nov 27 2026 (version 0.23).",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (AGPL-3.0); Ask Torq needs your own local model",
+    "tags": [
+      "DAW",
+      "sound design",
+      "SFX",
+      "audio editor",
+      "open source",
+      "local AI"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://bobclawblaw.github.io/torqwave/",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Muse Code",
+    "url": "https://dev.meta.ai/products/muse-code",
+    "description": "Meta's multi-agent coding agent powered by its Muse models (Muse Spark, Muse Wonder): workers run in parallel with reviewers in the background, every action is traceable, and it installs with one command. Since Nov 20 2026 it can also make textured 3D models from text or images as a built-in tool, for games, 3D printing or 3D scenes: the faster Nano model on every plan (about 30 models per 5-hour window on Everyday Usage) and a higher-quality Pro model on higher plans. There's no built-in rigging, but Meta's guide shows prompting it to rig and animate characters with Blender, plus a sample 3D dungeon crawler project. Muse Code launched Aug 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "3D & Models"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Everyday Usage $5/mo; High Usage $15/mo; Power Usage $50/mo (adds Muse Wonder Full); Maximum Usage $200/mo",
+    "tags": [
+      "coding agent",
+      "multi-agent",
+      "3D generation",
+      "Meta",
+      "game dev"
+    ],
+    "platforms": [
+      "CLI",
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "platformsSource": "https://dev.meta.ai/products/muse-code",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Voxelogue",
+    "url": "https://github.com/rmncore/Voxelogue",
+    "description": "Free, open-source (MIT) pipeline that turns a dialogue script into a portrait (vertical) voxel video with your coding agent: give the folder to Codex, Claude Code or Cursor, paste a script, and the agent plans shots and camera cuts, poses the characters, generates voices, captions, music and sound effects, checks the frames and renders an MP4. Voices and music use your own ElevenLabs API key (on Windows it can fall back to built-in voices without music or SFX). Includes a browser studio for designing mascots and sets. Launched Nov 28 2026; very new and small.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); ElevenLabs usage is billed to your own key",
+    "tags": [
+      "voxel",
+      "short-form video",
+      "dialogue",
+      "Claude Code",
+      "Codex",
+      "open source"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/rmncore/Voxelogue",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "riffsheet",
+    "url": "https://github.com/riffkit/riffsheet",
+    "description": "Free, open-source (MIT) agent skill from Riffkit that has your coding agent break down a short video shot by shot on your own machine: cut times, caption timings, loudness and spoken words are measured with ffmpeg (and optional faster-whisper), and the agent reads laid-out frames for the rest. You get a riffsheet: what happens, why it holds a viewer, and what your own version has to keep. Handy for studying TikToks, Reels or trailers before making your own. Works with Claude Code, Codex and other agents that run commands and read images; no account, nothing sent to the maker. Show HN Nov 28 2026; very new.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT)",
+    "tags": [
+      "video analysis",
+      "short-form video",
+      "agent skill",
+      "Claude Code",
+      "Codex",
+      "open source"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/riffkit/riffsheet",
+    "platformsChecked": "2026-11-30",
+    "dateAdded": "2026-11-30",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-11-30"
   }
 ]
