@@ -7337,5 +7337,180 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-11-30"
+  },
+  {
+    "name": "Seed Audio 1.5",
+    "url": "https://seed.bytedance.com/en/seedaudio1_5",
+    "description": "ByteDance Seed's audio model for video and game trailers: generates dialogue, sound effects, ambience and music from text, up to six audio references or a reference video, so sounds land on lip movements, impacts and cuts. Outputs voices and effects as separate tracks, generates up to six minutes in one go with timestamp control, dubs into 30+ languages and clones voices from short clips. Released 30 Nov 2026 and available in Dreamina, CapCut and other platforms.",
+    "categories": [
+      "Audio, Music & SFX",
+      "Voice"
+    ],
+    "pricing": "unknown",
+    "pricingNote": "No price on ByteDance Seed's page; available through Dreamina, CapCut and other platforms on their own plans, with the API due on Volcano Engine",
+    "tags": [
+      "sound effects",
+      "video-to-audio",
+      "dubbing",
+      "voice cloning",
+      "music",
+      "ByteDance"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "Windows",
+      "macOS"
+    ],
+    "platformsSource": "https://x.com/capcutapp/status/2127409900250861734",
+    "platformsChecked": "2026-12-01",
+    "dateAdded": "2026-12-01",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "name": "RoGenie",
+    "url": "https://rogenie.ai/",
+    "description": "AI agent that works inside Roblox Studio: describe a game in plain English and it plans the build, writes typed Luau, makes the map, UI and systems in your open place, then playtests as a player, diagnoses runtime failures and fixes them. Includes 120+ built-in models with no API keys needed (or bring your own keys/Claude account). An optional Windows Bridge adds Roblox's AI generators and Blender modelling and animation; paid plans add 3D models, rigs, animation, music and SFX at the providers' official prices.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan (250K tokens per 5 hours, 2M per month); Starter $5/month, Builder $19/month, Pro $49/month, Studio $99/month; Asset Tools charged at official prices",
+    "tags": [
+      "Roblox",
+      "Luau",
+      "playtesting",
+      "game agent",
+      "Blender"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "platformsSource": "https://rogenie.ai/",
+    "platformsChecked": "2026-12-01",
+    "dateAdded": "2026-12-01",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "name": "Game Forge",
+    "url": "https://github.com/npmiaman/game-forge",
+    "description": "Free, open-source (MIT) starter kit for vibe-coding browser games with Claude Code: describe a game and Claude scaffolds, builds, playtests it with a headless Chromium bot that captures screenshots, and fixes what broke. Ships six playable genre templates, Phaser for 2D and Three.js for 3D, a shared kit for game feel (camera effects, particles, menus, procedural art and sound) and a CC0 asset library of thousands of 3D models, ~1,900 sprites and 670 sound effects from Kenney, KayKit, Poly Haven and others.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); uses your own Claude Code subscription",
+    "tags": [
+      "Claude Code",
+      "agent skill",
+      "open source",
+      "Phaser",
+      "Three.js",
+      "browser games",
+      "playtesting"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/npmiaman/game-forge",
+    "platformsChecked": "2026-12-01",
+    "dateAdded": "2026-12-01",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "name": "Local Bakery",
+    "url": "https://localbakery.co/",
+    "description": "Desktop AI studio for making video, images, music and voice on your own GPU with open-weight models (such as Wan, LTX and MiniMax), on a rented cloud GPU that switches itself off when idle, or with your own keys across 14 providers. Text-, image- and reference-to-video, storyboard planning, a multi-track timeline, 4K upscaling, frame interpolation, sound effects, voiceover, voice cloning and lip sync, plus your own ComfyUI checkpoints, LoRAs and workflows. Handy for trailers and store-page clips without per-clip fees.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free app (exports watermarked after the first 14 days); watermark removal $12/month or $79/year; no credits, local generation isn't metered",
+    "tags": [
+      "local AI",
+      "open-weight models",
+      "text-to-video",
+      "ComfyUI",
+      "trailers",
+      "GPU"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://localbakery.co/features/ai-video-generator",
+    "platformsChecked": "2026-12-01",
+    "dateAdded": "2026-12-01",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "name": "Wisp",
+    "url": "https://sushilk1991.github.io/wisp/",
+    "description": "Free, open-source (MIT) interactive animation format built for coding agents, pitched as a Rive alternative: your agent writes one readable JSON file (artwork, clips, a state machine and pointer behaviour), checks it with a CLI after every edit, and the same file plays on the web via a 34 kB player and on iOS and Android via a Rust core. Good for game HUDs, mascots and menu animations. Run `npx wisp-anim skill` for the authoring guide; also works as an MCP server.",
+    "categories": [
+      "Game Art & Sprites"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT)",
+    "tags": [
+      "animation",
+      "agent skill",
+      "MCP",
+      "open source",
+      "Rive alternative",
+      "game UI"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "CLI"
+    ],
+    "platformsSource": "https://sushilk1991.github.io/wisp/",
+    "platformsChecked": "2026-12-01",
+    "dateAdded": "2026-12-01",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "name": "Spawn",
+    "url": "https://www.spawn.co/",
+    "description": "Browser platform for making multiplayer games by talking to Savi, an AI game designer who builds the terrain, lighting, characters, music and voices with you inside the live world. Side-scrolling, top-down or 3D; every game is multiplayer from the start and publishes in one click for players on desktop or phone browsers. Spawn 7, a rebuilt engine for new projects, was reported on 29 Nov 2026.",
+    "categories": [
+      "App Builders",
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free to make, free to play (per spawn.co)",
+    "tags": [
+      "multiplayer",
+      "browser games",
+      "no-code",
+      "game maker",
+      "AI game designer"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.spawn.co/",
+    "platformsChecked": "2026-12-01",
+    "dateAdded": "2026-12-01",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-01"
   }
 ]
