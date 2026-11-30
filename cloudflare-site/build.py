@@ -955,6 +955,8 @@ for t in tools:
     elif any("browser" in g for g in tags_lc(t)): sw["operatingSystem"] = "Web"
     if t["pricing"] in ("free", "freemium"):
         sw["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    elif t.get("offerPrice"):
+        sw["offers"] = {"@type": "Offer", "price": t["offerPrice"]["price"], "priceCurrency": t["offerPrice"]["currency"]}
     if t.get("spend"):
         sw["additionalProperty"] = {"@type": "PropertyValue", "name": "Estimated monthly spend (USD, rough estimate)", "value": spend_text(t),
                                     "description": f'Light {t["spend"]["light"]}, medium {t["spend"]["medium"]}, heavy {t["spend"]["heavy"] if t["spend"]["heavy"] is not None else "not listed"} USD/mo. {t["spend"]["basis"]}. {spend_caveat_for(t)}'}
@@ -1204,7 +1206,7 @@ page("/advertise/", "Advertise on ToolDrop | Featured listings and sponsorships"
 <div class="adv-note"><strong>Our promise:</strong> paid placements are always labelled. Payment never changes our descriptions, spend estimates, or whether a tool is listed.</div>
 <h2>How it works</h2>
 <p>Book through the secure Stripe checkout and tell us your tool&#39;s name and website. We&#39;ll email you within a couple of days to grab a logo and a short blurb (about 40 words), then put it live.</p>
-<p>Got something custom in mind? Email <a href="mailto:hello@trytooldrop.com">hello@trytooldrop.com</a>.</p>
+<p>Got something custom in mind? Email <!--email_off--><a href="mailto:hello@trytooldrop.com">hello@trytooldrop.com</a><!--/email_off-->.</p>
 </div></section>''', bcld)
 
 bc, bcld = crumbs([("Home", "/"), ("About", "/about/")])
@@ -1226,7 +1228,8 @@ L += ["## Categories", ""] + [f"- [{c}]({SITE}/category/{slug(c)}/): {len(in_cat
 L += ["## Comparisons", "", f"- [Compare AI tools]({SITE}/compare/): all comparison pages"] + [f"- [{cp['h1']}]({SITE}{cp['path']}): {cp['desc']}" for cp in COMPARISONS] + [""]
 L += ["## Reviews", "", f"- [Hands-on reviews]({SITE}/reviews/): first-hand tests of AI tools for indie game devs and vibe coders."] + [f"- [{r['headline']}]({SITE}{r['path']}): {r['desc']}" for r in REVIEWS] + [""]
 L += ["## About", "", f"- [About ToolDrop]({SITE}/about/): who runs the site and what it covers.",
-      f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.", ""]
+      f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.",
+      f"- [Advertise / featured listings]({SITE}/advertise/): paid options for extra visibility on ToolDrop, including featured badges, homepage spots and newsletter sponsorships. Listing is always free.", ""]
 L += ["## More", "", f"- [New releases]({SITE}/new-releases/): the newest tools added to the directory.",
       f"- [Newsletter]({SUB}): weekly ToolDrop newsletter on Substack.",
       f"- [Full tool data]({SITE}/llms-full.txt): every tool with all fields.", ""]
