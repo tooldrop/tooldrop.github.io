@@ -102,7 +102,11 @@
       "API"
     ],
     "platformsSource": "https://glasshand.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "60",
+      "currency": "USD"
+    }
   },
   {
     "name": "Rerun",
@@ -315,7 +319,11 @@
       "CLI"
     ],
     "platformsSource": "https://qualitylayer.dev",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "19",
+      "currency": "EUR"
+    }
   },
   {
     "name": "Xogot",
@@ -923,7 +931,11 @@
       "Linux"
     ],
     "platformsSource": "https://vibeide.dev",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "7.99",
+      "currency": "USD"
+    }
   },
   {
     "name": "SurgePix",
@@ -1071,7 +1083,7 @@
     "newRelease": true,
     "affiliateUrl": "",
     "spend": null,
-    "lastChecked": "2026-10-23",
+    "lastChecked": "2026-12-01",
     "platforms": []
   },
   {
@@ -1290,7 +1302,7 @@
   {
     "name": "Reticle",
     "url": "https://www.reticle.sh",
-    "description": "Makes your coding agent verify its own work: it drives the running app, reads network calls, app state and console, and returns a pass, fail or can't-tell verdict with the file and line to fix.",
+    "description": "AI verification for agent-written code: drives the running app, reads network calls, app state and console, and returns a pass or fail verdict with the file and line to fix. Run the open-source SDK locally, or let the hosted platform test every preview and PR in a real browser.",
     "categories": [
       "Code Review & Testing"
     ],
@@ -1307,7 +1319,7 @@
     "newRelease": true,
     "affiliateUrl": "",
     "spend": null,
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-01",
     "platforms": [
       "API",
       "CLI"
@@ -1946,7 +1958,11 @@
     "commercialUseSource": "https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service",
     "rightsChecked": "2026-11-11",
     "lastChecked": "2026-11-26",
-    "platforms": []
+    "platforms": [],
+    "offerPrice": {
+      "price": "10",
+      "currency": "USD"
+    }
   },
   {
     "name": "GPT Image 2.5 Sunburst",
@@ -2256,7 +2272,11 @@
       "API"
     ],
     "platformsSource": "https://lumalabs.ai",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "30",
+      "currency": "USD"
+    }
   },
   {
     "name": "Kaedim",
@@ -2298,7 +2318,11 @@
       "Web"
     ],
     "platformsSource": "https://www.kaedim3d.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "400",
+      "currency": "USD"
+    }
   },
   {
     "name": "Tripo AI",
@@ -2541,7 +2565,11 @@
       "API"
     ],
     "platformsSource": "https://soundraw.io",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "16.99",
+      "currency": "USD"
+    }
   },
   {
     "name": "ElevenLabs",
@@ -2765,7 +2793,11 @@
       "Web"
     ],
     "platformsSource": "https://novelai.net",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "10",
+      "currency": "USD"
+    }
   },
   {
     "name": "Sudowrite",
@@ -2795,7 +2827,11 @@
       "Web"
     ],
     "platformsSource": "https://www.sudowrite.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "19",
+      "currency": "USD"
+    }
   },
   {
     "name": "Runway",
@@ -2949,7 +2985,11 @@
       "API"
     ],
     "platformsSource": "https://www.synthesia.io",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "29",
+      "currency": "USD"
+    }
   },
   {
     "name": "Descript",
@@ -3026,7 +3066,11 @@
       "Chrome extension"
     ],
     "platformsSource": "https://www.jasper.ai/chrome-extension",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "69",
+      "currency": "USD"
+    }
   },
   {
     "name": "Copy.ai",
@@ -3088,7 +3132,11 @@
       "API"
     ],
     "platformsSource": "https://writesonic.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "99",
+      "currency": "USD"
+    }
   },
   {
     "name": "Hypotenuse AI",
@@ -3147,7 +3195,11 @@
       "Chrome extension"
     ],
     "platformsSource": "https://anyword.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "49",
+      "currency": "USD"
+    }
   },
   {
     "name": "LangChain",
@@ -3754,7 +3806,7 @@
   {
     "name": "NitroStack",
     "url": "https://nitrostack.ai",
-    "description": "Platform for building, testing and deploying MCP servers and AI apps, with open-source TypeScript and Python SDKs, a visual Studio and one-step cloud deploys.",
+    "description": "Full-stack MCP platform for building, testing and deploying MCP servers and AI apps, with open-source TypeScript and Python SDKs, NitroStudio desktop IDE for visual inspection and voice mode, and NitroCloud serverless hosting with sub-2s cold start and automatic scaling.",
     "categories": [
       "Agent Frameworks"
     ],
@@ -3771,7 +3823,7 @@
     "newRelease": true,
     "affiliateUrl": "",
     "spend": null,
-    "lastChecked": "2026-10-20",
+    "lastChecked": "2026-12-01",
     "platforms": [
       "API",
       "CLI"
@@ -4148,7 +4200,11 @@
       "Blender"
     ],
     "platformsSource": "https://www.3daistudio.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "offerPrice": {
+      "price": "19",
+      "currency": "USD"
+    }
   },
   {
     "name": "BAND",
@@ -5268,7 +5324,11 @@
       "CLI",
       "API"
     ],
-    "platformsSource": "https://letter.dev/pricing"
+    "platformsSource": "https://letter.dev/pricing",
+    "offerPrice": {
+      "price": "25",
+      "currency": "USD"
+    }
   },
   {
     "dateAdded": "2026-11-13",
@@ -5650,6 +5710,10 @@
       "heavy": 170,
       "basis": "Starter $19.99/mo; Pro $59.99/mo; heavy assumes Studio $169.99/mo (about 25% less billed annually)",
       "checked": "2026-11-18"
+    },
+    "offerPrice": {
+      "price": "19.99",
+      "currency": "USD"
     }
   },
   {
@@ -5721,6 +5785,10 @@
       "heavy": 99,
       "basis": "30-day free trial; Starter $10/mo per app; heavy assumes Professional $99/mo per app",
       "checked": "2026-11-18"
+    },
+    "offerPrice": {
+      "price": "10",
+      "currency": "USD"
     }
   },
   {
@@ -5892,6 +5960,10 @@
       "heavy": 79,
       "basis": "Pro $25/mo monthly ($20 billed yearly); heavy assumes Team $79/mo for 5 people",
       "checked": "2026-11-19"
+    },
+    "offerPrice": {
+      "price": "25",
+      "currency": "USD"
     }
   },
   {
@@ -6147,7 +6219,11 @@
       "CLI"
     ],
     "platformsSource": "https://www.shipyardmcp.com/docs",
-    "platformsChecked": "2026-11-23"
+    "platformsChecked": "2026-11-23",
+    "offerPrice": {
+      "price": "50",
+      "currency": "USD"
+    }
   },
   {
     "name": "Happy",
@@ -6221,7 +6297,11 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-11-24",
-    "platformsChecked": "2026-11-24"
+    "platformsChecked": "2026-11-24",
+    "offerPrice": {
+      "price": "18.99",
+      "currency": "USD"
+    }
   },
   {
     "name": "Hydrilla",
@@ -6343,7 +6423,11 @@
     "dateAdded": "2026-11-24",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-11-24"
+    "lastChecked": "2026-11-24",
+    "offerPrice": {
+      "price": "18",
+      "currency": "USD"
+    }
   },
   {
     "name": "Motionflare",
@@ -6435,7 +6519,11 @@
     "dateAdded": "2026-11-25",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-11-25"
+    "lastChecked": "2026-11-25",
+    "offerPrice": {
+      "price": "15",
+      "currency": "USD"
+    }
   },
   {
     "name": "tday.com",
@@ -6854,7 +6942,11 @@
     "dateAdded": "2026-11-30",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-11-30",
+    "offerPrice": {
+      "price": "5",
+      "currency": "USD"
+    }
   },
   {
     "name": "Voxelogue",
