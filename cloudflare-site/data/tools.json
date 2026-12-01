@@ -2220,7 +2220,7 @@
     "platformsSource": "https://www.meshy.ai/integrations",
     "platformsChecked": "2026-11-12",
     "deal": {
-      "label": "Black Friday deal",
+      "label": "Meshy deals",
       "items": [
         {
           "title": "70% off the first month",
@@ -2228,6 +2228,12 @@
           "code": "MESHYBF70",
           "starts": "2026-11-20",
           "ends": "2026-12-12"
+        },
+        {
+          "title": "50% off the first month",
+          "detail": "For new customers on Pro, Premium or Ultra monthly plans. Ongoing offer.",
+          "code": "NEW50",
+          "starts": "2026-12-02"
         },
         {
           "title": "Up to 50% off annual plans, plus 2 bonus months",
