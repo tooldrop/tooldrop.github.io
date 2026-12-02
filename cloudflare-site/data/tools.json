@@ -2412,7 +2412,7 @@
   {
     "name": "Tripo AI",
     "url": "https://www.tripo3d.ai",
-    "description": "Fast AI-powered text-to-3D and image-to-3D model generation with high quality output. New Nov 2 2026: Tripo Agentic Canvas (beta), an AI agent that builds node-based 3D workflows you can inspect and edit, chaining generation, texturing, retopology, Smart UV, PBR, segmentation, rigging and export, with reusable workflows and batch processing for game assets. New Nov 25 2026: H3.5 Preview, the new flagship H Series model, now the default in Tripo Studio. It turns text or images into high-fidelity triangle meshes of up to 5 million faces for 3D printing, visual art and game hero assets, and Studio adds a free Check Printability tool and Auto Fix (10 credits). Generation is open on all plans including free (30 credits during Preview); exporting needs a paid plan. New Nov 27 2026: Tripo Studio MCP, an official MCP server that lets Codex, Claude Code, Cursor, Manus and other MCP agents make and refine 3D models by chat (text or image to 3D, HD Model, Smart Mesh, Smart UV and texturing, rigging and animation). Sign in with OAuth, no API key; tasks use your Studio credits, Free accounts included, though free trials and retries don't apply through MCP.",
+    "description": "Fast AI-powered text-to-3D and image-to-3D model generation with high quality output. New Nov 2 2026: Tripo Agentic Canvas (beta), an AI agent that builds node-based 3D workflows you can inspect and edit, chaining generation, texturing, retopology, Smart UV, PBR, segmentation, rigging and export, with reusable workflows and batch processing for game assets. New Nov 25 2026: H3.5 Preview, the new flagship H Series model, now the default in Tripo Studio. It turns text or images into high-fidelity triangle meshes of up to 5 million faces for 3D printing, visual art and game hero assets, and Studio adds a free Check Printability tool and Auto Fix (10 credits). Generation is open on all plans including free (30 credits during Preview); exporting needs a paid plan. New Nov 27 2026: Tripo Studio MCP, an official MCP server that lets Codex, Claude Code, Cursor, Manus and other MCP agents make and refine 3D models by chat (text or image to 3D, HD Model, Smart Mesh, Smart UV and texturing, rigging and animation). Sign in with OAuth, no API key; tasks use your Studio credits, Free accounts included, though free trials and retries don't apply through MCP. New 2 Dec 2026: Tripo Studio MCP now also works with Google Antigravity and Gemini CLI, and supports the H3.5 Preview model.",
     "categories": [
       "3D & Models"
     ],
@@ -2450,7 +2450,7 @@
     ],
     "exportFormatsSource": "https://www.tripo3d.ai/product-doc/export-and-integration/export-dcc",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-30",
+    "lastChecked": "2026-12-03",
     "platforms": [
       "Web",
       "API",
@@ -3058,7 +3058,7 @@
   {
     "name": "HeyGen",
     "url": "https://www.heygen.com",
-    "description": "Create AI avatar videos with lifelike digital twins for marketing and training content. New Nov 17 2026: Avatar 6, an audio-driven avatar model that matches gestures to what's being said, with native 2K output and better lip sync; existing personal avatars upgrade automatically, on the web app and API.",
+    "description": "Create AI avatar videos with lifelike digital twins for marketing and training content. New Nov 17 2026: Avatar 6, an audio-driven avatar model that matches gestures to what's being said, with native 2K output and better lip sync; existing personal avatars upgrade automatically, on the web app and API. New 2 Dec 2026: Avatar 6 Fast Mode, a premium option that renders avatar videos up to 2.5x faster with no change in quality, in the HeyGen app and API for paid users.",
     "categories": [
       "Video & Trailers"
     ],
@@ -3083,7 +3083,7 @@
     "commercialUseNote": "Free plan output is licensed for personal, non-commercial and internal evaluation use only. Paid plans and the API allow commercial use.",
     "commercialUseSource": "https://www.heygen.com/terms",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-18",
+    "lastChecked": "2026-12-03",
     "platforms": [
       "Web",
       "API"
@@ -4317,7 +4317,7 @@
   {
     "name": "3D AI Studio",
     "url": "https://www.3daistudio.com",
-    "description": "Text- and image-to-3D studio that bundles several 3D models (including Meshy, Tripo and Rodin) with AI texturing, rigging, image editing and an MCP connector. Its Oct 20 2026 update added voice prompts to the Flow canvas.",
+    "description": "Text- and image-to-3D studio that bundles several 3D models (including Meshy, Tripo and Rodin) with AI texturing, rigging, image editing and an MCP connector. Its Oct 20 2026 update added voice prompts to the Flow canvas. New Nov 5 2026 (6.9.4): GPT Image 2.6 in Image Studio and the AI assistant connector, plus two new API endpoints: Image Edit (edits photos in about 7 to 12 seconds, up to 10 images) and UV Unwrap (a clean new UV layout for GLB, FBX, OBJ or STL models, keeping textures, rigging and animation). New Nov 24 2026 (6.9.5): Krea 3 Edit in Image Studio, the Canvas, the AI assistant connector and the API, for edits where the character, product and lighting stay the same.",
     "categories": [
       "3D & Models"
     ],
@@ -4353,7 +4353,7 @@
     ],
     "exportFormatsSource": "https://www.3daistudio.com/Pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-03",
     "platforms": [
       "Web",
       "API",
@@ -6577,7 +6577,7 @@
   {
     "name": "GLM Coding Plan",
     "url": "https://z.ai/subscribe",
-    "description": "Z.ai's subscription for using its GLM models inside coding agents such as Claude Code, Codex, OpenCode, Cline and its own ZCode, with usage limits that reset every 5 hours and weekly. New Nov 23 2026: GLM-5.4, Z.ai's first Loop Transformer model (it runs part of its layers twice for deeper reasoning, 1M context), is live for all plan subscribers. Z.ai pitches it at 'generalized coding': writing code that builds complete games, 3D scenes with custom shaders, videos and CAD models, with new vision input for visual coding. The public API and open weights are announced as coming later. All plans also include GLM-5.3, GLM-5.3-Flash and web search, web reader and Zread MCP tools.",
+    "description": "Z.ai's subscription for using its GLM models inside coding agents such as Claude Code, Codex, OpenCode, Cline and its own ZCode, with usage limits that reset every 5 hours and weekly. New Nov 23 2026: GLM-5.4, Z.ai's first Loop Transformer model (it runs part of its layers twice for deeper reasoning, 1M context), is live for all plan subscribers. Z.ai pitches it at 'generalized coding': writing code that builds complete games, 3D scenes with custom shaders, videos and CAD models, with new vision input for visual coding. The public API and open weights are announced as coming later. All plans also include GLM-5.3, GLM-5.3-Flash and web search, web reader and Zread MCP tools. New 2 Dec 2026: the GLM-5.4 API is now public on the Z.ai API Platform and partner platforms, at the same price as GLM-5.3 ($1.40 per 1M input tokens, $0.26 cached, $4.40 output).",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -6593,7 +6593,7 @@
     "dateAdded": "2026-11-24",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-11-24",
+    "lastChecked": "2026-12-03",
     "offerPrice": {
       "price": "18",
       "currency": "USD"
@@ -7948,5 +7948,212 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-02"
+  },
+  {
+    "name": "Gemini 4 Live",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "description": "Google's new real-time voice model for building talking assistants, companions and NPC-style voice agents with the Gemini Live API. Released 2 Dec 2026, it cuts time to first audio by over 3x versus Gemini 3.8 Live (Google quotes 0.39 seconds), adds an optional high thinking level for multi-step tasks and tool calls, 2,000+ preset voices, custom voice replication (Tier 3 API projects only, with consent checks) and proactive video, where it watches a live camera or screen feed and speaks up when something changes. A sibling model, Gemini 4 Live Translate, does live speech translation across 70+ languages. In preview in Google AI Studio, the Gemini Live API and Antigravity (where it powers hands-free voice mode); all output carries a SynthID watermark.",
+    "categories": [
+      "Voice"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free tier in the Gemini API. Paid tier per 1M tokens: input $0.75 text, $3.00 audio (or $0.005/min), $1.00 image/video; output $4.50 text, $12.00 audio (or $0.018/min), including thinking tokens",
+    "tags": [
+      "voice agents",
+      "real-time audio",
+      "Gemini API",
+      "voice cloning",
+      "NPC voices",
+      "proactive video"
+    ],
+    "platforms": [
+      "API",
+      "Web"
+    ],
+    "platformsSource": "https://ai.google.dev/gemini-api/docs/pricing",
+    "platformsChecked": "2026-12-03",
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "name": "Ming-Image-0.2-Design-Layer",
+    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+    "description": "Open-source (MIT) model from Ant Group's inclusionAI (Ant Ling) that splits a flat image into separate, editable transparent PNG layers. Version 0.2, open-sourced 2 Dec 2026, adds 2D character-rigging decomposition: it separates a character illustration into hair, face parts, limbs, garments and background in front-to-back order, ready for 2D rigging and animation. It can also pull out specific objects from bounding boxes you give it, and break posters and UI mock-ups into layers. Runs locally from the Ming-Image repo (Python) or vLLM-Omni; the validated setup is one 80 GB CUDA GPU, and community quantised versions are appearing.",
+    "categories": [
+      "Game Art & Sprites"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT licence); you supply the GPU",
+    "tags": [
+      "2D rigging",
+      "layers",
+      "open source",
+      "character art",
+      "animation",
+      "Hugging Face"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+    "platformsChecked": "2026-12-03",
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "name": "Kanbanq",
+    "url": "https://www.kanbanq.app/",
+    "description": "Simple real-time kanban board built for game teams, from a few friends to a studio. Plan one board, park feature creep in 'Tasks for later', and close a cycle when the milestone is done rather than on a date; Kanbanq then writes up what shipped. Version 0.4 (on Product Hunt 2 Dec 2026) adds an assistant that drafts your board from a pasted game design doc, AI agents you invite as teammates with their own profiles, an MCP server so Claude, ChatGPT, Cursor or Codex can read the board and its files (and update it on paid plans), GitHub commits that move cards, sound, video and 3D model previews on cards, and Spaces for separate games or clients.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free for unlimited people (3 boards, 250 active tasks, 20 assistant turns, read-only AI connections). Paid plans are flat per team, never per seat, billed in euros: Pro €9 a month (up to 10 people), Team €49 a month, Studio €200 a month",
+    "tags": [
+      "project management",
+      "game dev",
+      "MCP",
+      "kanban",
+      "GDD",
+      "AI agents"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.kanbanq.app/",
+    "platformsChecked": "2026-12-03",
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "name": "Friday",
+    "url": "https://www.tryfridaywork.com/",
+    "description": "Free, open-source (MIT) desktop app that runs Claude Code, Codex, Cursor, Gemini CLI, Antigravity CLI, OpenCode and about 20 other coding agents side by side on the subscriptions you already pay for. Hand it a job and the agents split it into a shared task board, work in their own git worktrees, message each other, and review each other's changes (a different model where one is free) before you read the diff; when one runs out of usage another picks up its task. Version 0.4 adds Friday IDE, VS Code (code-server) with every agent's chat beside your code, racing two or three agents on the same ask, and a self-review before the pull request. No account; it runs locally. On Product Hunt 2 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Code Review & Testing"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT), no account; you use your own coding-agent subscriptions or API keys. A hosted multiplayer Friday Team is in waitlist beta with no published price",
+    "tags": [
+      "Claude Code",
+      "Codex",
+      "multi-agent",
+      "code review",
+      "open source",
+      "worktrees"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://www.tryfridaywork.com/",
+    "platformsChecked": "2026-12-03",
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "name": "Phanera",
+    "url": "https://www.phanera.com/",
+    "description": "AI usability testing for your website or web game page: AI personas, each with its own goal, patience and browsing habits, visit your live site in real browsers and try a real task such as finding pricing or signing up. Every session is recorded step by step with screenshots and the persona's reasoning, an independent AI reviewer judges it, and Phanera writes up prioritised usability findings with suggested fixes. Handy as a first pass on a vibe-coded landing page before real players see it. Open source (MIT): self-host with your own Claude API key, or use the hosted version. On Product Hunt 2 Dec 2026.",
+    "categories": [
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Hosted: Free for your first 5 usability tests (up to 3 personas each); Startup £25 a month (10 tests a month, up to 10 personas); Enterprise custom. Self-hosting is free (MIT) with your own Claude API key",
+    "tags": [
+      "usability testing",
+      "AI personas",
+      "landing pages",
+      "open source",
+      "UX",
+      "browser agents"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.phanera.com/pricing",
+    "platformsChecked": "2026-12-03",
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "name": "Genex",
+    "url": "https://genex.games/desktop",
+    "description": "Free, open-source (MIT) desktop app for making games with AI agents in Unreal Engine, Unity, Godot, Roblox Studio or Three.js. Describe the game in a chat and the agents set up the engine for you, build the game, then play-test it with reviewers that look at screenshots and fix what they find. Pick a model per role (planner, workers, reviewers) from Claude Code, Codex, Grok Build, Cursor, OpenRouter, OpenCode, or local models via Ollama, LM Studio or llama.cpp. Built-in plugins cover Blender, and optional Genex Tools route asset jobs to Tripo, Meshy, Uthana, ElevenLabs and fal through one CLI and MCP server. Publishes to web, Mac, Windows and Linux. Early software (v0.2.x); widely shared on X on 2 Dec 2026.",
+    "categories": [
+      "Game Design & Narrative",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); runs on your existing Claude or ChatGPT subscription or a free local model. The only paid part is optional asset generation through the Genex plugin (credits)",
+    "tags": [
+      "Unreal",
+      "Unity",
+      "Godot",
+      "Roblox",
+      "multi-agent",
+      "playtesting"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Unity",
+      "Unreal",
+      "Godot"
+    ],
+    "platformsSource": "https://genex.games/docs/desktop",
+    "platformsChecked": "2026-12-03",
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "name": "Motion Clerk",
+    "url": "https://motionclerk.com",
+    "description": "Browser-based studio for rigging and animating 3D characters, in a free, invite-only private beta. Upload a character as a GLB and the Rig Desk fits a skeleton to it automatically in the browser, with no joint placement by hand (it matches your character to a rig template and fits the joints to the mesh, and keeps an existing rig). It does body rigging, plus face rigging on compatible characters. Then pick a motion from the library, play it on your character and export an animated GLB for your own project. Beta access is through the waitlist, with invites sent in waves of 25 people. Motion comes from the library, and prompt-based motion generation is switched off in the beta. Motion Clerk says your files are never used to train models.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free during the invite-only private beta (join the waitlist). No pricing has been published yet; Motion Clerk says it will set pricing before the beta opens to the public",
+    "tags": [
+      "rigging",
+      "automatic rigging",
+      "animation",
+      "GLB",
+      "browser",
+      "waitlist"
+    ],
+    "dateAdded": "2026-12-03",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "commercialUse": "yes",
+    "commercialUseNote": "Motion Clerk's press kit says testers can use rigged or animated files made from supplied test characters, and the characters they earn, in their own projects, including commercial ones. Earned character files can't be resold or redistributed on their own.",
+    "commercialUseSource": "https://motionclerk.com/press",
+    "exportFormats": [
+      "GLB"
+    ],
+    "exportFormatsSource": "https://motionclerk.com",
+    "rightsChecked": "2026-12-03",
+    "lastChecked": "2026-12-03",
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://motionclerk.com/press",
+    "platformsChecked": "2026-12-03"
   }
 ]
