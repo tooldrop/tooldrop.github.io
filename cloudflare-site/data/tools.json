@@ -1452,7 +1452,17 @@
       "CLI"
     ],
     "platformsSource": "https://cursor.com/download",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK",
+      "CLI"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "Cloud Agents API (beta, plans with Cloud Agents) plus official TypeScript and Python SDKs for all users, and a CLI. The Admin, Analytics and Bugbot APIs are Enterprise-only.",
+    "scriptingSource": "https://cursor.com/docs/api",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "GitHub Copilot",
@@ -1488,7 +1498,19 @@
       "JetBrains"
     ],
     "platformsSource": "https://github.com/features/copilot",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "Python SDK",
+      "JavaScript SDK",
+      "C# SDK",
+      "Go SDK",
+      "Java SDK",
+      "Rust SDK",
+      "CLI"
+    ],
+    "scriptingNote": "Official Copilot SDK (TypeScript, Python, Go, .NET, Java, Rust) and the Copilot CLI, which can run non-interactively from scripts. No separate HTTP API is documented.",
+    "scriptingSource": "https://docs.github.com/en/copilot/how-tos/copilot-sdk",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Zed",
@@ -1652,7 +1674,14 @@
       "API"
     ],
     "platformsSource": "https://v0.dev",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "v0 API v2 with a Bearer API key. No official SDK confirmed in the docs we read.",
+    "scriptingSource": "https://v0.app/docs/api/v2",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Lovable",
@@ -1725,7 +1754,13 @@
     ],
     "platformsSource": "https://claude.com/download",
     "platformsChecked": "2026-11-12",
-    "newRelease": true
+    "newRelease": true,
+    "scripting": [
+      "CLI"
+    ],
+    "scriptingNote": "Claude Code has a documented command-line interface that can run non-interactively. The Anthropic API is a separate product and isn't counted here.",
+    "scriptingSource": "https://code.claude.com/docs/en/cli-reference",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "ChatGPT",
@@ -1962,7 +1997,13 @@
     "offerPrice": {
       "price": "10",
       "currency": "USD"
-    }
+    },
+    "scripting": [
+      "None"
+    ],
+    "scriptingNote": "Midjourney says it does not provide an API (with a few rare exceptions it grants explicitly) and bans automating the service.",
+    "scriptingSource": "https://docs.midjourney.com/hc/en-us/articles/32013696484109-Community-Guidelines",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "GPT Image 2.5 Sunburst",
@@ -2027,7 +2068,16 @@
       "API"
     ],
     "platformsSource": "https://leonardo.ai",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "REST API with a Bearer API key and official Python and TypeScript SDKs.",
+    "scriptingSource": "https://docs.leonardo.ai/docs/getting-started",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Scenario",
@@ -2085,7 +2135,16 @@
       "Blender"
     ],
     "platformsSource": "https://www.scenario.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API",
+      "JavaScript SDK",
+      "Unity plugin"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "API with an official TypeScript SDK, plus a Unity editor plugin (Unity 6.0+) whose README documents a C# ScenarioApi.Generate call (github.com/scenario-labs/unity-plugin).",
+    "scriptingSource": "https://docs.scenario.com/api/",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Stable Diffusion",
@@ -2242,7 +2301,17 @@
           "ends": "2026-12-02"
         }
       ]
-    }
+    },
+    "scripting": [
+      "HTTP API",
+      "CLI",
+      "MCP server",
+      "Webhooks"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "REST API with Bearer keys (own API keys need a paid plan), an official CLI, an open-source MCP server and webhooks. No official language SDK, and the Unity plugin is an import bridge with no scripting API.",
+    "scriptingSource": "https://docs.meshy.ai/en/api",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Luma AI",
@@ -2282,7 +2351,17 @@
     "offerPrice": {
       "price": "30",
       "currency": "USD"
-    }
+    },
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK",
+      "Webhooks"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "Dream Machine API with a Bearer API key, official Python and JavaScript SDKs, and callback URLs for generation updates. Luma's newer Agents API docs are separate and aren't counted here.",
+    "scriptingSource": "https://docs.lumalabs.ai/docs/api",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Kaedim",
@@ -2401,7 +2480,24 @@
         }
       ]
     },
-    "editorsNote": "Tripo turns text or images into 3D models you can export as GLB, FBX or OBJ and drop into Unity, Unreal, Godot or Blender. Pro and above include commercial use and private models, and the Agentic Canvas (beta) can chain generation, texturing, retopology, rigging and export. There is a free tier (200 credits a month)."
+    "editorsNote": "Tripo turns text or images into 3D models you can export as GLB, FBX or OBJ and drop into Unity, Unreal, Godot or Blender. Pro and above include commercial use and private models, and the Agentic Canvas (beta) can chain generation, texturing, retopology, rigging and export. There is a free tier (200 credits a month).",
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK",
+      "Go SDK",
+      "Java SDK",
+      "Rust SDK",
+      "CLI",
+      "MCP server",
+      "Unity plugin",
+      "Unreal plugin",
+      "Godot plugin"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "API v3 with official SDKs, the tripo-cli (with an MCP mode) and plugins that document C# (Unity), Blueprint (Unreal) and GDScript (Godot) use. The Blender add-on is UI-only in the docs.",
+    "scriptingSource": "https://developers.tripo3d.ai/en/docs/introduction",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Spline AI",
@@ -2499,7 +2595,13 @@
       "Android"
     ],
     "platformsSource": "https://suno.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "MCP server"
+    ],
+    "scriptingNote": "Official MCP connector at api.suno.com/mcp, signed in with your Suno account (no API key). No public REST API docs found.",
+    "scriptingSource": "https://suno.com/mcp",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Udio",
@@ -2654,7 +2756,20 @@
           }
         }
       ]
-    }
+    },
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK",
+      "CLI",
+      "MCP server",
+      "Unity plugin",
+      "Webhooks"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "REST API with official Python and Node.js SDKs, a CLI, a hosted MCP server (OAuth sign-in), webhooks, and a Unity SDK for ElevenAgents.",
+    "scriptingSource": "https://elevenlabs.io/docs/eleven-api/resources/libraries/",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Murf AI",
@@ -2724,7 +2839,18 @@
       "CLI"
     ],
     "platformsSource": "https://docs.inworld.ai/introduction",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK",
+      "CLI",
+      "MCP server"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "TTS API with an API key, official Python and JavaScript SDKs, and the Inworld CLI, which also runs the Inworld MCP server.",
+    "scriptingSource": "https://docs.inworld.ai/tts/tts",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Resemble AI",
@@ -2880,7 +3006,14 @@
       "API"
     ],
     "platformsSource": "https://runway.com",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "Runway Dev API with Bearer API keys and a required version header. No official SDK confirmed in the docs we read.",
+    "scriptingSource": "https://docs.dev.runwayml.com/api/",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Pika",
@@ -3076,7 +3209,14 @@
     "offerPrice": {
       "price": "69",
       "currency": "USD"
-    }
+    },
+    "scripting": [
+      "HTTP API"
+    ],
+    "scriptingAuth": "mixed",
+    "scriptingNote": "Jasper API needs a Business plan and uses a workspace API key or user-level OAuth.",
+    "scriptingSource": "https://developers.jasper.ai/docs/getting-started-1",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Copy.ai",
@@ -3239,7 +3379,14 @@
       "CLI"
     ],
     "platformsSource": "https://docs.langchain.com/",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "Python SDK",
+      "JavaScript SDK"
+    ],
+    "scriptingNote": "Open-source agent framework used as a Python and JavaScript library. LangSmith platform APIs aren't counted here.",
+    "scriptingSource": "https://docs.langchain.com/",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "AutoGPT",
@@ -3598,7 +3745,16 @@
       "API"
     ],
     "platformsSource": "https://fish.audio",
-    "platformsChecked": "2026-11-12"
+    "platformsChecked": "2026-11-12",
+    "scripting": [
+      "HTTP API",
+      "Python SDK",
+      "JavaScript SDK"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "REST API with a Bearer API key and official Python and JavaScript/TypeScript SDKs.",
+    "scriptingSource": "https://docs.fish.audio/api-reference/introduction",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "Mirelo",
@@ -4210,7 +4366,15 @@
     "offerPrice": {
       "price": "19",
       "currency": "USD"
-    }
+    },
+    "scripting": [
+      "HTTP API",
+      "MCP server"
+    ],
+    "scriptingAuth": "api-key",
+    "scriptingNote": "REST API with a Bearer API key (two-factor sign-in needed to create one) and a hosted MCP server with OAuth sign-in. Docs show Python, JavaScript and cURL examples but no official SDK package. Webhooks aren't available yet, and there are no official engine plugins.",
+    "scriptingSource": "https://docs.3daistudio.com/api-reference",
+    "scriptingChecked": "2026-12-02"
   },
   {
     "name": "BAND",

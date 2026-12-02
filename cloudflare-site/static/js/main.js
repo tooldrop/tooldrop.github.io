@@ -4,11 +4,11 @@
   var search = document.getElementById('tool-search'), grid = document.getElementById('filtered-tools');
   if (!grid) return;
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.tool-card'));
-  var noRes = document.getElementById('no-results'), state = { category: 'all', pricing: 'all', q: '', usage: 'medium', budget: 'any', commercial: 'all', format: 'all', platform: 'all' };
+  var noRes = document.getElementById('no-results'), state = { category: 'all', pricing: 'all', q: '', usage: 'medium', budget: 'any', commercial: 'all', format: 'all', platform: 'all', scripting: 'all' };
   var countEl = document.getElementById('results-count'), total = cards.length;
-  var DEFAULTS = { category: 'all', pricing: 'all', usage: 'medium', budget: 'any', commercial: 'all', format: 'all', platform: 'all' };
+  var DEFAULTS = { category: 'all', pricing: 'all', usage: 'medium', budget: 'any', commercial: 'all', format: 'all', platform: 'all', scripting: 'all' };
   var browse = document.querySelectorAll('.section.browse');
-  var FILTER_PARAMS = ['cat', 'q', 'pricing', 'weight', 'price', 'licence', 'format', 'platform'];
+  var FILTER_PARAMS = ['cat', 'q', 'pricing', 'weight', 'price', 'licence', 'format', 'platform', 'scripting'];
   var BUDGET_TO_PARAM = { '0': 'free', '10': 'under-10', '25': 'under-25', '50': 'under-50' };
   var PARAM_TO_BUDGET = { 'free': '0', 'under-10': '10', 'under-25': '25', 'under-50': '50', '0': '0', '10': '10', '25': '25', '50': '50' };
   var syncing = false;
@@ -32,6 +32,10 @@
   function hasPlatform(c) {
     if (state.platform === 'all') return true;
     return (c.getAttribute('data-platforms') || 'unknown').split('|').indexOf(state.platform) !== -1;
+  }
+  function hasScripting(c) {
+    if (state.scripting === 'all') return true;
+    return (c.getAttribute('data-scripting') || '').split('|').indexOf(state.scripting) !== -1;
   }
   function updateCount(shown, filtering) {
     if (!countEl) return;
@@ -79,13 +83,14 @@
     if (state.commercial !== 'all') params.set('licence', state.commercial);
     if (state.format !== 'all') params.set('format', slugify(state.format));
     if (state.platform !== 'all') params.set('platform', slugify(state.platform));
+    if (state.scripting !== 'all') params.set('scripting', slugify(state.scripting));
     var qs = params.toString();
     var next = location.pathname + (qs ? '?' + qs : '') + location.hash;
     var cur = location.pathname + location.search + location.hash;
     if (next !== cur) history.replaceState(null, '', next);
   }
   function apply() {
-    var shown = 0, filtering = !!state.q || state.category !== 'all' || state.pricing !== 'all' || state.budget !== 'any' || state.commercial !== 'all' || state.format !== 'all' || state.platform !== 'all';
+    var shown = 0, filtering = !!state.q || state.category !== 'all' || state.pricing !== 'all' || state.budget !== 'any' || state.commercial !== 'all' || state.format !== 'all' || state.platform !== 'all' || state.scripting !== 'all';
     cards.forEach(function (c) {
       var hay = (c.dataset.name + ' ' + c.dataset.description + ' ' + c.dataset.categories + ' ' + c.dataset.tags).toLowerCase();
       var ok = (!state.q || hay.indexOf(state.q) !== -1) &&
@@ -93,7 +98,7 @@
         (state.pricing === 'all' || c.dataset.pricing === state.pricing) &&
         withinBudget(c) &&
         (state.commercial === 'all' || (c.getAttribute('data-commercial') || 'unknown') === state.commercial) &&
-        hasFormat(c) && hasPlatform(c);
+        hasFormat(c) && hasPlatform(c) && hasScripting(c);
       c.style.display = ok ? '' : 'none'; if (ok) shown++;
     });
     if (noRes) noRes.style.display = shown ? 'none' : 'block';
@@ -114,7 +119,8 @@
       ['price', 'budget'],
       ['licence', 'commercial'],
       ['format', 'format'],
-      ['platform', 'platform']
+      ['platform', 'platform'],
+      ['scripting', 'scripting']
     ];
     pairs.forEach(function (pair) {
       var raw = params.get(pair[0]);
