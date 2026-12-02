@@ -3,7 +3,7 @@
 
 Tool fields (data/tools.json): name, url, description, categories[], pricing (free|freemium|paid|unknown),
 pricingNote?, tags[], dateAdded, featured?, newRelease?, affiliateUrl? (optional, empty = not used),
-sponsored? (optional, renders a "Sponsored" label), deal? (optional; label, brand?, items[] with title, detail, code?, starts?, ends; hidden after ends at build time), planNote? (optional; Which plan? box: label, cta?, items[] with title, detail, offer? {text, ends?}), editorsNote? (optional string; a short factual Why we like it box on the tool page), commercialUse? (yes|paid|limited|no|unknown),
+sponsored? (optional, renders a "Sponsored" label and a labelled Sponsored card above the category list), deal? (optional; label, brand?, items[] with title, detail, code?, starts?, ends; hidden after ends at build time), planNote? (optional; Which plan? box: label, cta?, items[] with title, detail, offer? {text, ends?}), editorsNote? (optional string; a short factual Why we like it box on the tool page), commercialUse? (yes|paid|limited|no|unknown),
 commercialUseNote?, commercialUseSource?, exportFormats? [list], exportFormatsSource?, rightsChecked? (YYYY-MM-DD), lastChecked (YYYY-MM-DD), platforms? [fixed vocabulary, see PLATFORMS],
 platformsSource?, platformsChecked?, scripting? [fixed vocabulary, see SCRIPTING], scriptingAuth? (api-key|oauth|mixed; required with HTTP API), scriptingNote?, scriptingSource?, scriptingChecked?. See README.md. Scout and reviews must bump lastChecked whenever they touch a listing.
 """
@@ -178,7 +178,7 @@ def scripting_dd(t):
     sv = scripting_values(t)
     if not sv: return "Not verified yet. Check the vendor's docs for API, SDK, CLI or MCP access."
     out = " · ".join(e(scripting_item(t, v)) for v in sv)
-    if t.get("scriptingNote"): out += f' {e(t["scriptingNote"])}'
+    if t.get("scriptingNote"): out += f'<br><span class="scripting-note">{e(t["scriptingNote"])}</span>'
     out += f' {src_link(t["scriptingSource"])} <small class="muted">(checked {nicedate(t["scriptingChecked"])})</small>'
     return out
 def scripting_line(t):
@@ -468,10 +468,10 @@ def page(path, title, desc, body, jsonld="", lastmod=None, noindex=False, social
     <div class="footer-content">
       <div class="footer-brand"><span class="logo">🛠️ ToolDrop</span><p>AI tools for vibe coders and indie game devs</p></div>
       <div class="footer-links"><h4>Categories</h4><ul>{footer_cats}</ul></div>
-      <div class="footer-links"><h4>Pages</h4><ul><li><a href="/">Home</a></li><li><a href="/new-releases/">New Releases</a></li><li><a href="/compare/">Comparisons</a></li><li><a href="/reviews/">Reviews</a></li><li><a href="{SUB}" target="_blank" rel="noopener" data-goatcounter-click="newsletter-click" data-goatcounter-title="Newsletter link" data-goatcounter-referrer="__GC_PAGE__">Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/disclosure/">Disclosure</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="{XURL}" target="_blank" rel="noopener">X / Twitter</a></li></ul></div>
+      <div class="footer-links"><h4>Pages</h4><ul><li><a href="/">Home</a></li><li><a href="/new-releases/">New Releases</a></li><li><a href="/compare/">Comparisons</a></li><li><a href="/reviews/">Reviews</a></li><li><a href="{SUB}" target="_blank" rel="noopener" data-goatcounter-click="newsletter-click" data-goatcounter-title="Newsletter link" data-goatcounter-referrer="__GC_PAGE__">Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/disclosure/">Disclosure</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/how-we-make-money/">How we make money</a></li><li><a href="{XURL}" target="_blank" rel="noopener">X / Twitter</a></li></ul></div>
       <div class="footer-newsletter"><h4>Newsletter</h4><p>Get weekly AI tool updates</p><a href="{SUB}/subscribe" target="_blank" rel="noopener" class="btn btn-primary" data-goatcounter-click="subscribe-click" data-goatcounter-title="Subscribe on Substack" data-goatcounter-referrer="__GC_PAGE__">Subscribe on Substack →</a></div>
     </div>
-    <div class="footer-bottom"><p>&copy; 2026 ToolDrop. Built for the indie dev community. <a href="/disclosure/">Affiliate disclosure</a></p><p class="footer-disclosure">Some links are affiliate links; ToolDrop may earn a commission at no cost to you.</p></div>
+    <div class="footer-bottom"><p>&copy; 2026 ToolDrop. Built for the indie dev community. <a href="/disclosure/">Affiliate disclosure</a> &middot; <a href="/how-we-make-money/">How we make money</a></p><p class="footer-disclosure">Some links are affiliate links; ToolDrop may earn a commission at no cost to you.</p></div>
   </div></footer>
   <script src="{JS_SRC}"></script>
 </body>
@@ -942,8 +942,13 @@ for c,i in CATS:
     ts = in_cat(c)
     path = f"/category/{slug(c)}/"
     bc, bcld = crumbs([("Home", "/"), (c, path)])
+    sponsored_ts = [t for t in ts if t.get("sponsored")]
+    sponsored_block = (
+        '<div class="sponsored-spot" aria-label="Sponsored"><div class="section-header"><h2 class="section-title">Sponsored</h2></div>\n'
+        + grid(sponsored_ts) + "\n</div>"
+    ) if sponsored_ts else ""
     body = f'''<section class="hero hero-small"><div class="container">{bc}<h1>{i} {e(c)}</h1><p class="subtitle">{len(ts)} AI tools for {e(c.lower())}, picked for vibe coders and indie game devs.</p>{compare_links(comparisons_for_cat(c))}</div></section>
-<section class="section"><div class="container">{SPEND_FILTER}<p id="results-count" class="results-count" role="status" aria-live="polite" data-total="{len(ts)}">Showing all {len(ts)} tools</p>{grid(ts, "filtered-tools")}<div id="no-results" class="no-results" style="display: none;"><h3>No tools match</h3><p>Try a bigger budget, a lighter usage level, or a different licence, format, platform or scripting filter.</p><p><button type="button" class="btn btn-secondary" id="clear-filters">Clear filters</button></p></div></div></section>{SUBSCRIBE}'''
+<section class="section"><div class="container">{SPEND_FILTER}{sponsored_block}<p id="results-count" class="results-count" role="status" aria-live="polite" data-total="{len(ts)}">Showing all {len(ts)} tools</p>{grid(ts, "filtered-tools")}<div id="no-results" class="no-results" style="display: none;"><h3>No tools match</h3><p>Try a bigger budget, a lighter usage level, or a different licence, format, platform or scripting filter.</p><p><button type="button" class="btn btn-secondary" id="clear-filters">Clear filters</button></p></div></div></section>{SUBSCRIBE}'''
     title = f"Best AI Tools for {c} | ToolDrop"
     if len(title) > 60: title = f"AI Tools for {c} | ToolDrop"
     names = ", ".join(t["name"] for t in ts[:4])
@@ -1238,15 +1243,41 @@ page("/disclosure/", "Affiliate Disclosure | ToolDrop", "How ToolDrop handles af
      f'''<section class="hero hero-small"><div class="container">{bc}<h1>Affiliate disclosure</h1></div></section>
 <section class="section"><div class="container prose">
 <p><strong>Affiliate disclosure</strong><br>Some links on ToolDrop are affiliate links. If you sign up through them we may earn a commission at no extra cost to you. It never affects which tools we list or how we rank them.</p>
-<p><strong>Paid placements:</strong> any paid listing is clearly labelled "Featured (paid)" or "Sponsored" on the card.</p>
+<p><strong>Paid placements:</strong> paid spots (a category page, the homepage, or a newsletter issue) are always labelled "Sponsored". They sit apart from the directory list, which keeps its normal order. Payment never changes a tool's listing, its position, or whether it is Featured.</p>
+<p><strong>Featured:</strong> Featured Tools on the homepage are editorial picks. Featured is never paid.</p>
 <p><strong>Newsletter:</strong> sponsored issues say "This issue is sponsored by …" at the top of the slot.</p>
+<p>For a fuller picture of how ToolDrop stays free, including what payment never changes, see <a href="/how-we-make-money/">How ToolDrop makes money</a>.</p>
 <p>Questions? Reach us on X at <a href="{XURL}" target="_blank" rel="noopener">@trytooldrop</a>.</p>
+</div></section>''', bcld)
+
+# How we make money
+bc, bcld = crumbs([("Home", "/"), ("How we make money", "/how-we-make-money/")])
+page("/how-we-make-money/", "How ToolDrop makes money | ToolDrop",
+     "How ToolDrop stays free to use: labelled paid placements, disclosed affiliate links, and what money never changes.",
+     f'''<section class="hero hero-small"><div class="container">{bc}<h1>How ToolDrop makes money</h1></div></section>
+<section class="section"><div class="container prose">
+<p>ToolDrop is free to use, and listing a tool in the directory is always free.</p>
+<h2>How we cover costs</h2>
+<p>We earn money in two ways.</p>
+<p><strong>Labelled paid placements.</strong> Tool makers can book a sponsored category spot, a homepage spot, a newsletter sponsorship, or a sponsor bundle. Current options and prices are on our <a href="/advertise/">Advertise</a> page. These spots are always marked Sponsored, and they sit apart from the directory listings themselves.</p>
+<p><strong>Affiliate links.</strong> Some Visit buttons are affiliate links. If you sign up through one, we may earn a commission at no extra cost to you. Those links are disclosed on the tool page: you'll see an "Affiliate link" note next to them. See our <a href="/disclosure/">affiliate disclosure</a>.</p>
+<h2>What money never changes</h2>
+<p>Paying us, or an affiliate commission, never changes:</p>
+<ul>
+<li>a tool's listing: the description, pricing, spend estimates or other facts</li>
+<li>its order or position in the directory</li>
+<li>whether it is Featured (an editor's pick)</li>
+<li>a review</li>
+</ul>
+<p>Featured Tools on the homepage are editorial. We don't trade a listing, a ranking or Featured (editor's pick) status for affiliate commission.</p>
+<h2>If something looks off</h2>
+<p>If a listing, label or placement looks wrong, please tell us. Email <!--email_off--><a href="mailto:hello@trytooldrop.com">hello@trytooldrop.com</a><!--/email_off--> or reach us on X at <a href="{XURL}" target="_blank" rel="noopener">@trytooldrop</a>.</p>
 </div></section>''', bcld)
 
 # About
 # ---- advertise page (LIVE Stripe links, acct Tool Drop) ----
 ADV_LINKS = {
-    "featured": "https://buy.stripe.com/3cI6oHbXu9Y468l5AP6Na00",
+    "category": "https://buy.stripe.com/3cI6oHbXu9Y468l5AP6Na00",
     "homepage": "https://buy.stripe.com/14A8wP1iQ2vCbsFfbp6Na01",
     "homepage_monthly": "https://buy.stripe.com/eVq5kD7He1ry0O11kz6Na02",
     "newsletter": "https://buy.stripe.com/14A00j4v2gms9kx8N16Na03",
@@ -1255,17 +1286,17 @@ ADV_LINKS = {
 def adv_card(key, name, price, per, blurb):
     return f'''<div class="adv-card"><h3>{name}</h3><div class="adv-price">from NZ${price}<span>{per}</span></div><p>{blurb}</p><a class="btn btn-primary" href="{ADV_LINKS[key]}" target="_blank" rel="noopener" data-goatcounter-click="advertise-{key}" data-goatcounter-title="Advertise: {name}">Book now →</a></div>'''
 bc, bcld = crumbs([("Home", "/"), ("Advertise", "/advertise/")])
-page("/advertise/", "Advertise on ToolDrop | Featured listings and sponsorships", "Featured listings, homepage spots and newsletter sponsorships for AI tool makers on ToolDrop. Listing is always free.",
+page("/advertise/", "Advertise on ToolDrop | Sponsored spots and sponsorships", "Sponsored category and homepage spots, plus newsletter sponsorships, for AI tool makers on ToolDrop. Listing is always free.",
      f'''<style>.adv-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:1.5rem 0}}.adv-card{{border:1px solid rgba(127,127,127,.3);border-radius:10px;padding:1.2rem;display:flex;flex-direction:column}}.adv-card p{{flex:1}}.adv-price{{font-size:1.5rem;font-weight:700;margin:.3rem 0}}.adv-price span{{font-size:.9rem;font-weight:400;opacity:.75}}.adv-note{{border-left:4px solid #888;padding:.8rem 1rem;margin:1.5rem 0;background:rgba(127,127,127,.08)}}</style>
 <section class="hero hero-small"><div class="container">{bc}<h1>Advertise on ToolDrop</h1><p>ToolDrop is a free directory of AI tools for vibe coders and indie game devs. Listing is always free. These options just give your tool extra visibility.</p></div></section>
 <section class="section"><div class="container">
 <div class="adv-grid">
-{adv_card("featured","Featured listing",29,"/month","Featured badge and top placement in your tool&#39;s category. Cancel anytime.")}
+{adv_card("category","Sponsored category spot",29,"/month","A clearly labelled Sponsored spot on your tool&#39;s category page, separate from the directory list, which keeps its normal order. It doesn&#39;t change the listing or Featured (editor&#39;s pick) status. Cancel anytime.")}
 <div class="adv-card"><h3>Homepage spot</h3><div class="adv-price">from NZ$49<span>/week</span></div><p>Your tool in the sponsored spot on the ToolDrop homepage. Or NZ$79/month to save. Cancel anytime.</p><a class="btn btn-primary" href="{ADV_LINKS['homepage']}" target="_blank" rel="noopener" data-goatcounter-click="advertise-homepage" data-goatcounter-title="Advertise: Homepage weekly">NZ$49/week →</a><a class="btn btn-primary" style="margin-top:8px" href="{ADV_LINKS['homepage_monthly']}" target="_blank" rel="noopener" data-goatcounter-click="advertise-homepage-monthly" data-goatcounter-title="Advertise: Homepage monthly">NZ$79/month →</a></div>
 {adv_card("newsletter","Newsletter sponsorship",39," one-off","A labelled sponsor blurb in one issue of our weekly newsletter.")}
-{adv_card("bundle","Sponsor bundle",119,"/month","Featured listing, a month on the homepage and a newsletter slot. About 20% off.")}
+{adv_card("bundle","Sponsor bundle",119,"/month","A sponsored category spot, a month on the homepage and a newsletter slot. About 20% off.")}
 </div>
-<div class="adv-note"><strong>Our promise:</strong> paid placements are always labelled. Payment never changes our descriptions, spend estimates, or whether a tool is listed.</div>
+<div class="adv-note"><strong>Our promise:</strong> paid placements are always labelled Sponsored. Payment never changes our descriptions, spend estimates, whether a tool is listed, its place in the directory, or Featured (editor&#39;s pick) status. Read <a href="/how-we-make-money/">How ToolDrop makes money</a>.</div>
 <h2>How it works</h2>
 <p>Book through the secure Stripe checkout and tell us your tool&#39;s name and website. We&#39;ll email you within a couple of days to grab a logo and a short blurb (about 40 words), then put it live.</p>
 <p>Got something custom in mind? Email <!--email_off--><a href="mailto:hello@trytooldrop.com">hello@trytooldrop.com</a><!--/email_off-->.</p>
@@ -1276,7 +1307,7 @@ page("/about/", "About ToolDrop – AI tools directory for vibe coders & game de
      f'''<section class="hero hero-small"><div class="container">{bc}<h1>About ToolDrop</h1><p class="subtitle">A directory of AI tools for vibe coders and indie game devs, sorted by the job you need done.</p></div></section>
 <section class="section"><div class="container prose"><p>A new AI tool seems to launch every hour. ToolDrop cuts through the noise with a curated list of {len(tools)} tools across coding agents, app builders, code review, game art, 3D, audio, voice, narrative, trailers, store-page copy and agent frameworks.</p>
 <p>Every week the <a href="{SUB}" target="_blank" rel="noopener" data-goatcounter-click="newsletter-click" data-goatcounter-title="Newsletter link" data-goatcounter-referrer="__GC_PAGE__">ToolDrop newsletter</a> brings you the short version: the best new releases and practical tips. You can also follow <a href="{XURL}" target="_blank" rel="noopener">@trytooldrop on X</a>.</p>
-<p>Some links may be affiliate links; see our <a href="/disclosure/">disclosure</a>.</p></div></section>{SUBSCRIBE}''', bcld)
+<p>Some links may be affiliate links; see our <a href="/disclosure/">disclosure</a>. You can also read <a href="/how-we-make-money/">how ToolDrop makes money</a>.</p></div></section>{SUBSCRIBE}''', bcld)
 
 # 404
 page("/404.html", "Page not found | ToolDrop", "Page not found.", '<section class="hero"><div class="container"><h1>Page not found</h1><p class="subtitle">That page doesn\'t exist. <a href="/">Browse all tools →</a> or <a href="/compare/">see our comparisons</a>.</p></div></section>', noindex=True)
@@ -1291,13 +1322,14 @@ L += ["## Comparisons", "", f"- [Compare AI tools]({SITE}/compare/): all compari
 L += ["## Reviews", "", f"- [Hands-on reviews]({SITE}/reviews/): first-hand tests of AI tools for indie game devs and vibe coders."] + [f"- [{r['headline']}]({SITE}{r['path']}): {r['desc']}" for r in REVIEWS] + [""]
 L += ["## About", "", f"- [About ToolDrop]({SITE}/about/): who runs the site and what it covers.",
       f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.",
-      f"- [Advertise / featured listings]({SITE}/advertise/): paid options for extra visibility on ToolDrop, including featured badges, homepage spots and newsletter sponsorships. Listing is always free.", ""]
+      f"- [How ToolDrop makes money]({SITE}/how-we-make-money/): how the site stays free, including labelled paid placements, affiliate links, and what money never changes.",
+      f"- [Advertise]({SITE}/advertise/): paid options for extra visibility on ToolDrop, including labelled sponsored category and homepage spots and newsletter sponsorships. Featured Tools are editorial and never paid. Listing is always free.", ""]
 L += ["## More", "", f"- [New releases]({SITE}/new-releases/): the newest tools added to the directory.",
       f"- [Newsletter]({SUB}): weekly ToolDrop newsletter on Substack.",
       f"- [Full tool data]({SITE}/llms-full.txt): every tool with all fields.", ""]
 open(f"{OUT}/llms.txt", "w").write("\n".join(L))
 F = ["# ToolDrop: full tool list", "", f"> Every tool in the ToolDrop directory ({len(tools)} tools), with all fields, grouped by category. Generated {TODAY} from tools.json. Tools in more than one category appear under each.", "",
-     f"Site: {SITE}/  ", f"Newsletter: {SUB}  ", f"Disclosure: {SITE}/disclosure/", ""]
+     f"Site: {SITE}/  ", f"Newsletter: {SUB}  ", f"Disclosure: {SITE}/disclosure/", f"How we make money: {SITE}/how-we-make-money/", ""]
 for c,_ in CATS:
     F += [f"## {c}", ""]
     for t in in_cat(c):
@@ -1316,7 +1348,8 @@ F += ["## Categories", ""] + [f"- [{c}]({SITE}/category/{slug(c)}/): {len(in_cat
 F += ["## Comparisons", "", f"- [Compare AI tools]({SITE}/compare/): all comparison pages"] + [f"- [{cp['h1']}]({SITE}{cp['path']}): {cp['desc']}" for cp in COMPARISONS] + [""]
 F += ["## Reviews", "", f"- [Hands-on reviews]({SITE}/reviews/): first-hand tests of AI tools for indie game devs and vibe coders."] + [f"- [{r['headline']}]({SITE}{r['path']}): {r['desc']}" for r in REVIEWS] + [""]
 F += ["## About", "", f"- [About ToolDrop]({SITE}/about/): who runs the site and what it covers.",
-      f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.", ""]
+      f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.",
+      f"- [How ToolDrop makes money]({SITE}/how-we-make-money/): how the site stays free, including labelled paid placements, affiliate links, and what money never changes.", ""]
 open(f"{OUT}/llms-full.txt", "w").write("\n".join(F))
 
 # sitemap, robots, headers

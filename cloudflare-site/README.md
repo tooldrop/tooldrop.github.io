@@ -11,7 +11,7 @@
   `rel="sponsored nofollow noopener"` and a small "Affiliate link" note, and any page showing that link gets a one-line
   disclosure linked to `/disclosure/`. JSON-LD and llms files always keep the official `url`.
   To add one: set `"affiliateUrl": "https://vendor.com/?ref=tooldrop"` on the tool and rebuild.
-- `sponsored` (optional): `true` renders a "Sponsored" label. `featured` is editorial only and is never shown as paid.
+- `sponsored` (optional): `true` renders a "Sponsored" label on the tool card and tool page, and a labelled Sponsored card above the list on that tool's category pages (the tool also stays in its normal place in the list). `featured` is editorial only and is never paid.
 
 - `deal` (optional): a time-limited offer shown as a "Black Friday deal" box on the tool page and a "Deal" badge on cards.
   Shape: `{ "label": "Black Friday deal", "brand": "Tripo", "items": [ { "title", "detail", "code?", "starts?", "ends" } ] }`.
