@@ -5,7 +5,7 @@ Tool fields (data/tools.json): name, url, description, categories[], pricing (fr
 pricingNote?, tags[], dateAdded, featured?, newRelease?, affiliateUrl? (optional, empty = not used),
 sponsored? (optional, renders a "Sponsored" label), deal? (optional; label, brand?, items[] with title, detail, code?, starts?, ends; hidden after ends at build time), planNote? (optional; Which plan? box: label, cta?, items[] with title, detail, offer? {text, ends?}), editorsNote? (optional string; a short factual Why we like it box on the tool page), commercialUse? (yes|paid|limited|no|unknown),
 commercialUseNote?, commercialUseSource?, exportFormats? [list], exportFormatsSource?, rightsChecked? (YYYY-MM-DD), lastChecked (YYYY-MM-DD), platforms? [fixed vocabulary, see PLATFORMS],
-platformsSource?, platformsChecked?. See README.md. Scout and reviews must bump lastChecked whenever they touch a listing.
+platformsSource?, platformsChecked?, scripting? [fixed vocabulary, see SCRIPTING], scriptingAuth? (api-key|oauth|mixed; required with HTTP API), scriptingNote?, scriptingSource?, scriptingChecked?. See README.md. Scout and reviews must bump lastChecked whenever they touch a listing.
 """
 import json, os, re, shutil, html, hashlib
 from datetime import date
@@ -128,6 +128,66 @@ def platforms_dd(t):
 def platform_line(t):
     ps = plats(t)
     return f'\n  <p class="platform-line">Platforms: {e(", ".join(plat_label(p) for p in ps))}</p>' if ps else ""
+
+# ---- scripting / API access (staged 2 Dec 2026) ----
+# Fixed vocabulary, in display order. Only values from the vendor's own docs. Missing or empty = not verified yet.
+# "JSON export only" and "None" are verified negatives: they never count as scriptable and must stand alone.
+SCRIPTING = ["HTTP API", "Python SDK", "JavaScript SDK", "C# SDK", "Go SDK", "Java SDK", "Rust SDK", "CLI", "MCP server",
+             "Unity plugin", "Unreal plugin", "Godot plugin", "Blender addon", "Webhooks", "JSON export only", "None"]
+SCRIPTING_NEGATIVE = ("JSON export only", "None")
+SCRIPTING_ENGINE = ("Unity plugin", "Unreal plugin", "Godot plugin", "Blender addon")
+SCRIPTING_AUTH = {"api-key": "API key", "oauth": "OAuth", "mixed": "API key or OAuth"}
+# filter pills: (label, token in data-scripting)
+SCRIPTING_PILLS = [("Scriptable", "scriptable"), ("Has API", "has-api"), ("SDK", "sdk"), ("CLI", "cli"), ("MCP", "mcp"),
+                   ("Engine plugin", "engine"), ("Webhooks", "webhooks"), ("No API", "no-api")]
+SCRIPTING_CAVEAT = "Scripting and API details come from each vendor's own docs. \u201cHas API\u201d means a documented HTTP API with authentication, not a JSON file export. Docs change, so check the current docs before you build against them."
+for t in tools:
+    sv = t.get("scripting", [])
+    bad = [v for v in sv if v not in SCRIPTING]
+    assert not bad, (t["name"], bad)
+    assert len(set(sv)) == len(sv), ("duplicate scripting value", t["name"])
+    if sv:
+        assert t.get("scriptingSource", "").startswith("https://"), ("scriptingSource missing", t["name"])
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", t.get("scriptingChecked", "")), ("scriptingChecked missing", t["name"])
+    neg = [v for v in sv if v in SCRIPTING_NEGATIVE]
+    assert not neg or len(sv) == 1, ("JSON export only / None must stand alone", t["name"])
+    if "HTTP API" in sv:
+        assert t.get("scriptingAuth") in SCRIPTING_AUTH, ("scriptingAuth required with HTTP API", t["name"])
+    else:
+        assert "scriptingAuth" not in t, ("scriptingAuth only with HTTP API", t["name"])
+def scripting_values(t): return sorted(t.get("scripting", []), key=SCRIPTING.index)
+def scripting_real(t): return [v for v in scripting_values(t) if v not in SCRIPTING_NEGATIVE]
+def scripting_tokens(t):
+    """Filter tokens for a card. Unverified tools get none, so they only show under Any."""
+    sv = scripting_values(t)
+    if not sv: return []
+    real = scripting_real(t)
+    if not real: return ["no-api"]
+    tok = ["scriptable"]
+    if "HTTP API" in real: tok.append("has-api")
+    if any(v.endswith(" SDK") for v in real): tok.append("sdk")
+    if "CLI" in real: tok.append("cli")
+    if "MCP server" in real: tok.append("mcp")
+    if any(v in SCRIPTING_ENGINE for v in real): tok.append("engine")
+    if "Webhooks" in real: tok.append("webhooks")
+    return tok
+def scripting_attr(t): return "|".join(scripting_tokens(t))
+def scripting_item(t, v):
+    return f"{v} ({SCRIPTING_AUTH[t['scriptingAuth']]})" if v == "HTTP API" else v
+def scripting_dd(t):
+    sv = scripting_values(t)
+    if not sv: return "Not verified yet. Check the vendor's docs for API, SDK, CLI or MCP access."
+    out = " · ".join(e(scripting_item(t, v)) for v in sv)
+    if t.get("scriptingNote"): out += f' {e(t["scriptingNote"])}'
+    out += f' {src_link(t["scriptingSource"])} <small class="muted">(checked {nicedate(t["scriptingChecked"])})</small>'
+    return out
+def scripting_line(t):
+    """Short line on cards; only shown for verified data (including a checked negative)."""
+    sv = scripting_values(t)
+    if not sv: return ""
+    items = [scripting_item(t, v) if v == "HTTP API" else v for v in sv]
+    txt = ", ".join(items[:4]) + ("…" if len(items) > 4 else "")
+    return f'\n  <p class="scripting-line">Scriptable via: {e(txt)}</p>'
 
 # ---- outbound links (affiliate-aware) ----
 def visit_link(t, label, where, cls="btn btn-primary"):
@@ -297,7 +357,7 @@ def card(t, show_date=False):
         badge = f'\n    <span class="card-badges">{badge}\n    </span>'
     dt = f'\n  <p class="date-added">Added {nicedate(t["dateAdded"])}</p>' if show_date else ""
     tags = "".join(f'\n    <span class="tag category">{e(c)}</span>' for c in t["categories"])
-    return f'''<div class="tool-card" data-tool="{t["slug"]}" data-name="{e(t["name"])}" data-description="{e(t["description"])}" data-categories="{e(cats)}" data-pricing="{e(t["pricing"])}" data-tags="{e(",".join(t.get("tags",[])))}" data-spend-light="{spend_attr(t,"light")}" data-spend-medium="{spend_attr(t,"medium")}" data-spend-heavy="{spend_attr(t,"heavy")}" data-commercial="{cu(t)}" data-formats="{e(fmt_attr(t))}" data-platforms="{e(plat_attr(t))}">
+    return f'''<div class="tool-card" data-tool="{t["slug"]}" data-name="{e(t["name"])}" data-description="{e(t["description"])}" data-categories="{e(cats)}" data-pricing="{e(t["pricing"])}" data-tags="{e(",".join(t.get("tags",[])))}" data-spend-light="{spend_attr(t,"light")}" data-spend-medium="{spend_attr(t,"medium")}" data-spend-heavy="{spend_attr(t,"heavy")}" data-commercial="{cu(t)}" data-formats="{e(fmt_attr(t))}" data-platforms="{e(plat_attr(t))}" data-scripting="{e(scripting_attr(t))}">
   <div class="tool-card-header">
     <h3><a href="{tool_path(t)}">{e(t["name"])}</a></h3>{badge}
   </div>
@@ -305,7 +365,7 @@ def card(t, show_date=False):
   <div class="meta">{tags}
     <span class="tag pricing {pc}">{e(t["pricing"])}</span>
   </div>
-  <p class="spend-est" title="{e(SPEND_CAVEAT)}">Est. monthly spend: {e(spend_text(t))}</p>{rights_line(t)}{platform_line(t)}
+  <p class="spend-est" title="{e(SPEND_CAVEAT)}">Est. monthly spend: {e(spend_text(t))}</p>{rights_line(t)}{platform_line(t)}{scripting_line(t)}
   <p class="last-checked">Last checked {nicedate(t["lastChecked"])}</p>
   <div class="actions">
     {visit_link(t, "Visit →", "card")}
@@ -832,7 +892,8 @@ def pill_group(label, gid, pills):
 RIGHTS_FILTER = (pill_group("Commercial use:", "commercial", [("Any", "all"), ("Allowed", "yes"), ("Paid plans only", "paid"), ("Allowed with limits", "limited"), ("Not allowed", "no"), ("Not verified", "unknown")]) +
                  pill_group("Export format:", "format", [("Any", "all")] + FORMAT_PILLS) +
                  pill_group("Platform:", "platform", [("Any", "all")] + [(plat_label(p), p.lower()) for p in PLATFORMS if any(p in t.get("platforms", []) for t in tools)]) +
-                 f'  <p class="spend-caveat">{e(RIGHTS_CAVEAT)} Tools we haven\'t checked yet show as "Not verified" and are hidden when you pick a format or platform. Platforms come from each vendor\'s site, checked 12 Nov 2026.</p>\n')
+                 pill_group("Scripting / API:", "scripting", [("Any", "all")] + [(l, v) for l, v in SCRIPTING_PILLS if any(v in scripting_tokens(t) for t in tools)]) +
+                 f'  <p class="spend-caveat">{e(RIGHTS_CAVEAT)} Tools we haven\'t checked yet show as "Not verified" and are hidden when you pick a format, platform or scripting filter. Platforms come from each vendor\'s site, checked 12 Nov 2026. {e(SCRIPTING_CAVEAT)}</p>\n')
 
 # ================= build =================
 shutil.rmtree(OUT, ignore_errors=True); shutil.copytree("static", OUT)
@@ -882,7 +943,7 @@ for c,i in CATS:
     path = f"/category/{slug(c)}/"
     bc, bcld = crumbs([("Home", "/"), (c, path)])
     body = f'''<section class="hero hero-small"><div class="container">{bc}<h1>{i} {e(c)}</h1><p class="subtitle">{len(ts)} AI tools for {e(c.lower())}, picked for vibe coders and indie game devs.</p>{compare_links(comparisons_for_cat(c))}</div></section>
-<section class="section"><div class="container">{SPEND_FILTER}<p id="results-count" class="results-count" role="status" aria-live="polite" data-total="{len(ts)}">Showing all {len(ts)} tools</p>{grid(ts, "filtered-tools")}<div id="no-results" class="no-results" style="display: none;"><h3>No tools match</h3><p>Try a bigger budget, a lighter usage level, or a different licence, format or platform filter.</p><p><button type="button" class="btn btn-secondary" id="clear-filters">Clear filters</button></p></div></div></section>{SUBSCRIBE}'''
+<section class="section"><div class="container">{SPEND_FILTER}<p id="results-count" class="results-count" role="status" aria-live="polite" data-total="{len(ts)}">Showing all {len(ts)} tools</p>{grid(ts, "filtered-tools")}<div id="no-results" class="no-results" style="display: none;"><h3>No tools match</h3><p>Try a bigger budget, a lighter usage level, or a different licence, format, platform or scripting filter.</p><p><button type="button" class="btn btn-secondary" id="clear-filters">Clear filters</button></p></div></div></section>{SUBSCRIBE}'''
     title = f"Best AI Tools for {c} | ToolDrop"
     if len(title) > 60: title = f"AI Tools for {c} | ToolDrop"
     names = ", ".join(t["name"] for t in ts[:4])
@@ -967,8 +1028,8 @@ for t in tools:
 <h1>{e(t["name"])}{' <span class="new-badge">New</span>' if t.get("newRelease") else ""}{sponsored}{deal_b}</h1><p class="subtitle">{e(t["description"])}</p>
 <p>{visit_link(t, f"Visit {e(t['name'])} →", "tool page button")}</p></div></section>
 {deal_box(t)}{plan_note_box(t)}{editors_note_box(t)}{review_teaser_box(t)}<section class="section"><div class="container"><div class="tool-details">
-<dl><dt>Categories</dt><dd>{cats}</dd><dt>Pricing</dt><dd><span class="tag pricing">{e(PRICE_LABEL.get(t["pricing"], t["pricing"]))}</span> {e(t.get("pricingNote",""))}</dd><dt>Est. monthly spend</dt><dd>{spend_dd(t)}</dd><dt>Commercial use</dt><dd>{cu_dd(t)}</dd><dt>Export formats</dt><dd>{formats_dd(t)}</dd><dt>Platforms</dt><dd>{platforms_dd(t)}</dd><dt>Website</dt><dd>{visit_link(t, e(t["url"]), "tool page link", cls="")}</dd><dt>Added</dt><dd>{nicedate(t["dateAdded"])}</dd><dt>Last checked</dt><dd>{nicedate(t["lastChecked"])} <small class="muted">(the last time we reviewed or updated this listing)</small></dd></dl>
-<p class="spend-caveat">{e(RIGHTS_CAVEAT)}</p>
+<dl><dt>Categories</dt><dd>{cats}</dd><dt>Pricing</dt><dd><span class="tag pricing">{e(PRICE_LABEL.get(t["pricing"], t["pricing"]))}</span> {e(t.get("pricingNote",""))}</dd><dt>Est. monthly spend</dt><dd>{spend_dd(t)}</dd><dt>Commercial use</dt><dd>{cu_dd(t)}</dd><dt>Export formats</dt><dd>{formats_dd(t)}</dd><dt>Platforms</dt><dd>{platforms_dd(t)}</dd><dt>Scriptable via</dt><dd>{scripting_dd(t)}</dd><dt>Website</dt><dd>{visit_link(t, e(t["url"]), "tool page link", cls="")}</dd><dt>Added</dt><dd>{nicedate(t["dateAdded"])}</dd><dt>Last checked</dt><dd>{nicedate(t["lastChecked"])} <small class="muted">(the last time we reviewed or updated this listing)</small></dd></dl>
+<p class="spend-caveat">{e(RIGHTS_CAVEAT)}{" " + e(SCRIPTING_CAVEAT) if scripting_values(t) else ""}</p>
 <div class="tags">{tags}</div>{compare_links(in_cmp)}</div></div></section>
 <section class="section"><div class="container"><div class="section-header"><h2 class="section-title">Similar tools</h2></div>{grid(sim)}</div></section>{TOOL_SUBSCRIBE}'''
     title = f"{t['name']}: pricing, features & alternatives | ToolDrop"
@@ -1245,6 +1306,7 @@ for c,_ in CATS:
               f"- Commercial use: {CU_LABEL[cu(t)]}" + (f" ({t['commercialUseNote']})" if t.get('commercialUseNote') else "") + (f" Source: {t['commercialUseSource']}" if t.get('commercialUseSource') else ""),
               f"- Export formats: " + (", ".join(t['exportFormats']) + (f" (source: {t['exportFormatsSource']})" if t.get('exportFormatsSource') else "") if t.get('exportFormats') else "not verified"),
               f"- Platforms: " + (", ".join(plat_label(p) for p in plats(t)) + (f" (source: {t['platformsSource']})" if t.get('platformsSource') else "") if plats(t) else "not verified"),
+              f"- Scriptable via: " + (", ".join(scripting_item(t, v) for v in scripting_values(t)) + (f" ({t['scriptingNote']})" if t.get('scriptingNote') else "") + f" (source: {t['scriptingSource']}; checked {t['scriptingChecked']})" if scripting_values(t) else "not verified"),
               f"- Tags: {', '.join(t.get('tags', []))}", f"- Date added: {t['dateAdded']}", f"- Last checked: {t['lastChecked']}"]
         if t.get("newRelease"): F.append("- New release: yes")
         if t.get("editorsNote"): F.append(f"- Why we like it: {t['editorsNote']}")

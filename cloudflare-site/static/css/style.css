@@ -82,6 +82,7 @@ a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
 /* 12 Nov 2026: live results count, platforms, last checked */
 .results-count{font-size:.9rem;color:var(--muted);margin:0 0 12px}
 .platform-line{font-size:.85rem;opacity:.8;margin:.25rem 0 0}
+.scripting-line{font-size:.85rem;opacity:.8;margin:.25rem 0 0}
 .last-checked{font-size:.75rem;color:var(--muted);margin:.25rem 0 0}
 .results-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 12px}
 .results-bar .results-count{margin:0}
