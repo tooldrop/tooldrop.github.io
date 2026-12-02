@@ -7784,5 +7784,31 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-02"
+  },
+  {
+    "name": "Orkas",
+    "url": "https://orkas.ai/use/build-apps/?source=gh_trytooldrop",
+    "description": "A desktop AI workspace for turning a brief and project files into an editable app prototype, then publishing compatible apps on eligible plans.",
+    "categories": [
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free desktop download. Model use and optional services may cost extra.",
+    "tags": [
+      "app prototypes",
+      "desktop AI",
+      "local-first",
+      "open source"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "platformsSource": "https://github.com/Orkas-AI/Orkas/releases",
+    "platformsChecked": "2026-12-02",
+    "dateAdded": "2026-12-02",
+    "newRelease": false,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-02"
   }
 ]
