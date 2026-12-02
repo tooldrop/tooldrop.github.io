@@ -1233,6 +1233,7 @@ page("/reviews/", "Hands-on AI tool reviews | ToolDrop",
 
 # Disclosure
 bc, bcld = crumbs([("Home", "/"), ("Disclosure", "/disclosure/")])
+
 page("/disclosure/", "Affiliate Disclosure | ToolDrop", "How ToolDrop handles affiliate links, paid placements and sponsored newsletter issues.",
      f'''<section class="hero hero-small"><div class="container">{bc}<h1>Affiliate disclosure</h1></div></section>
 <section class="section"><div class="container prose">
