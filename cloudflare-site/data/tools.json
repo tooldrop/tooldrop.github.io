@@ -1417,15 +1417,17 @@
     "platformsChecked": "2026-11-12"
   },
   {
-    "name": "Cursor",
+    "name": "Grok Build",
+    "slug": "grok-build",
     "url": "https://cursor.com",
-    "description": "AI-first code editor built on VS Code with intelligent autocomplete, chat, and code generation capabilities. New Nov 2026: realtime voice chat with its agents, available in the Agents Window, IDE, web and iOS. New Nov 11 2026: Projects multiplayer beta for all users, where teammates' coordinator agents share project context and a task board and can talk to each other to sort out overlapping work.",
+    "description": "AI-first code editor and agent app, formerly Cursor, with intelligent autocomplete, chat, and code generation capabilities. Renamed Nov 30 2026: Cursor is now Grok Build, after SpaceX's acquisition of Cursor in August. The desktop app becomes the Grok Build app with a rewritten Agents Window (open beta, about 3x more responsive, no longer built on VS Code internals), the IDE and your agent sessions work as before, and the Grok Build TUI replaces the Cursor CLI with Cursor's agent harness and third-party models. From 7 Dec, tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira. New Dec 2 2026: OpenAI models, including Astra, are available in Grok Build under a new OpenAI and SpaceX agreement. New Nov 2026: realtime voice chat with its agents, available in the Agents Window, IDE, web and iOS. New Nov 11 2026: Projects multiplayer beta for all users, where teammates' coordinator agents share project context and a task board and can talk to each other to sort out overlapping work. The cursor.com site still loads under the Cursor name.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
     "pricing": "freemium",
     "pricingNote": "Free tier; Premium $30/mo; Super $100/mo (Plus $8, Ultra $200 also listed)",
     "tags": [
+      "Cursor",
       "code editor",
       "autocomplete",
       "chat",
@@ -1444,7 +1446,7 @@
       "checked": "2026-10-28"
     },
     "newRelease": true,
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-04",
     "platforms": [
       "Windows",
       "macOS",
@@ -2082,7 +2084,7 @@
   {
     "name": "Scenario",
     "url": "https://www.scenario.com",
-    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show. New 1 Dec 2026: the Scenario plugin for ChatGPT is live, so you can make images, video and 3D from a ChatGPT chat (for example a script into a storyboard with shots, voiceover and score, or a sketch into a rigged 3D character).",
+    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show. New 1 Dec 2026: the Scenario plugin for ChatGPT is live, so you can make images, video and 3D from a ChatGPT chat (for example a script into a storyboard with shots, voiceover and score, or a sketch into a rigged 3D character). New 3 Dec 2026: GPT-6.2 Astra 3D is on Scenario; it can add new parts to an existing 3D model, each as its own named part.",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -2128,7 +2130,7 @@
     ],
     "exportFormatsSource": "https://www.scenario.com/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-02",
+    "lastChecked": "2026-12-04",
     "platforms": [
       "Web",
       "API",
@@ -4317,7 +4319,7 @@
   {
     "name": "3D AI Studio",
     "url": "https://www.3daistudio.com",
-    "description": "Text- and image-to-3D studio that bundles several 3D models (including Meshy, Tripo and Rodin) with AI texturing, rigging, image editing and an MCP connector. Its Oct 20 2026 update added voice prompts to the Flow canvas. New Nov 5 2026 (6.9.4): GPT Image 2.6 in Image Studio and the AI assistant connector, plus two new API endpoints: Image Edit (edits photos in about 7 to 12 seconds, up to 10 images) and UV Unwrap (a clean new UV layout for GLB, FBX, OBJ or STL models, keeping textures, rigging and animation). New Nov 24 2026 (6.9.5): Krea 3 Edit in Image Studio, the Canvas, the AI assistant connector and the API, for edits where the character, product and lighting stay the same.",
+    "description": "Text- and image-to-3D studio that bundles several 3D models (including Meshy, Tripo and Rodin) with AI texturing, rigging, image editing and an MCP connector. Its Oct 20 2026 update added voice prompts to the Flow canvas. New Nov 5 2026 (6.9.4): GPT Image 2.6 in Image Studio and the AI assistant connector, plus two new API endpoints: Image Edit (edits photos in about 7 to 12 seconds, up to 10 images) and UV Unwrap (a clean new UV layout for GLB, FBX, OBJ or STL models, keeping textures, rigging and animation). New Nov 24 2026 (6.9.5): Krea 3 Edit in Image Studio, the Canvas, the AI assistant connector and the API, for edits where the character, product and lighting stay the same. New Dec 1 2026 (6.9.6): two new 3D models in beta, Prism 3.5 and Hunyuan 3.6, in Image to 3D, Text to 3D and the AI assistant connector. Prism 3.5 makes more detailed meshes than Prism 3.1, with finer shapes and sharper edges, up to 2 million faces (5 million with Ultra mesh quality), plus a new Upscale Input setting for small or blurry photos at no extra cost; 45 credits per model, and Prism 3.1 stays the default. Hunyuan 3.6 (HY3D 3.6) is Tencent's newest Hunyuan model, a new model rather than an update of 3.1: up to 2 million faces and 8K PBR textures from a text prompt, one image or up to 8 photos, for 70 credits from one image or 100 from text or multi-view photos.",
     "categories": [
       "3D & Models"
     ],
@@ -4353,7 +4355,7 @@
     ],
     "exportFormatsSource": "https://www.3daistudio.com/Pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-03",
+    "lastChecked": "2026-12-04",
     "platforms": [
       "Web",
       "API",
@@ -8155,5 +8157,149 @@
     ],
     "platformsSource": "https://motionclerk.com/press",
     "platformsChecked": "2026-12-03"
+  },
+  {
+    "name": "FLUX 3.1 Image",
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "description": "Black Forest Labs' fastest image model for generating and editing images, released 3 Dec 2026: 1 MP images in about 3 seconds and up to 4K (16 MP) in under 15 seconds. Handy for concept art, storyboards, key art and store-page images: it keeps characters and objects consistent across several reference images, lets you brush a mask over the part to change, place objects with bounding boxes, set exact hex colours, change weather, season or lighting, copy a style from a reference image, and rewrite text on signs in matching lettering. Two modes with the same features: fast for volume, quality for typography and fine detail. Available in BFL's Image Studio and through the BFL API.",
+    "categories": [
+      "Game Art & Sprites"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Pay as you go, no subscription: Fast $0.015 per image at 1K up to $0.11 at 4K; Quality $0.03 per image at 1K up to $0.28 at 4K (input images included). Both 50% off until 17 Dec 2026",
+    "tags": [
+      "image generation",
+      "image editing",
+      "concept art",
+      "consistent characters",
+      "API",
+      "FLUX"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "platformsSource": "https://bfl.ai/blog/flux-3-1",
+    "platformsChecked": "2026-12-04",
+    "dateAdded": "2026-12-04",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-04"
+  },
+  {
+    "name": "MiniMax M4",
+    "url": "https://www.minimax.io/blog/m4",
+    "description": "MiniMax's new flagship model, announced 3 Dec 2026: natively multimodal, 2.74 trillion parameters (66 billion active per token) and a 1M-token context window, aimed at long-running coding and agent work. MiniMax says it leads open-weight models on most of its own evaluations, including coding, computer use and design tasks such as 3D modelling, game development and video production, though independent reports note it trails the top closed models on coding. Available through the MiniMax API, MiniMax's M Plan subscriptions and MiniMax Code, and also on OpenRouter and OpenCode Go. MiniMax calls it open-weight, but the weights and licence haven't been released yet (\"open weights to follow\", no date).",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Usage-based MiniMax API: $0.80 per 1M input tokens ($0.05 cached), $3.10 per 1M output tokens. Also included in MiniMax's M Plan subscriptions",
+    "tags": [
+      "LLM",
+      "coding model",
+      "MiniMax",
+      "1M context",
+      "multimodal",
+      "API"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "platformsSource": "https://platform.minimax.io/docs/pricing/overview",
+    "platformsChecked": "2026-12-04",
+    "dateAdded": "2026-12-04",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-04"
+  },
+  {
+    "name": "Dark Studio",
+    "url": "https://darkstud.io/",
+    "description": "Mac video editor driven by your own AI agent: drop in your raw footage, connect Claude, Codex or any agent that can use an MCP server, and ask for a draft. The agent picks the best takes, cuts silences, retakes and filler words, adds word-timed captions, overlays and punch-in zooms, and checks its own draft before you see it. You then pin notes on the video player (\"zoom in here\") and get a new version that changes only that moment. Exports 1080p or 4K in 16:9, 9:16 or 1:1, or hands the edit to Final Cut Pro, Premiere Pro or Resolve on paid plans. Good for devlogs, game trailers you've filmed and launch videos. It edits what you filmed and doesn't generate footage; raw footage stays on your Mac. On Product Hunt 3 Dec 2026.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "paid",
+    "pricingNote": "First project free (small watermark). Then pay once or monthly, VAT included, at the price step you buy in: Founding £99 once or £9 a month (10 places), Early £129 or £12, Launch £179 or £15, List £299 once or £19 a month. Full refund within 14 days. Uses your own agent subscription",
+    "tags": [
+      "video editing",
+      "MCP",
+      "Claude",
+      "captions",
+      "devlogs",
+      "trailers"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://darkstud.io/",
+    "platformsChecked": "2026-12-04",
+    "dateAdded": "2026-12-04",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-04"
+  },
+  {
+    "name": "Forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "description": "Free, open-source (GPL-3.0) 3D modelling engine built for AI agents, written in Rust as a tiny replacement for scripting headless Blender. Your agent writes a short Forma-Pipe script (boxes, cylinders, booleans, bevels, shells, threads, sweeps, 3D text and patterns, picked with named selectors like top_rim instead of vertex numbers) and gets back a watertight model plus a 4-view preview image rendered without a GPU and a dimensioned SVG blueprint. Exports GLB (with PBR materials and UVs), OBJ, STL, 3MF and STEP, and can import GLB, OBJ and STL. Comes as a CLI, an npm/WebAssembly package (forma-3d), an MCP server with four tools, and a SKILL.md for coding agents. Best for hard-surface props and printable parts rather than characters. Repo created 2 Dec 2026; several releases on 3 Dec.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (GPL-3.0); runs locally with your own coding agent",
+    "tags": [
+      "agent skill",
+      "MCP",
+      "procedural 3D",
+      "open source",
+      "CAD",
+      "GLB export"
+    ],
+    "platforms": [
+      "CLI",
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://github.com/wrong-nebula/forma",
+    "platformsChecked": "2026-12-04",
+    "dateAdded": "2026-12-04",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-04"
+  },
+  {
+    "name": "Rex",
+    "url": "https://www.superlogical.com/rex",
+    "description": "Free native terminal and multiplexer from Superlogical, built for juggling coding agents across machines; out of waitlist and open to everyone on 3 Dec 2026. Sessions run on a Rex server, so your editor, REPL or agent keeps going when you disconnect and comes back after a crash or reboot, and you can pick it up from your Mac, iPhone or iPad (handy for answering an agent that's waiting on you). Activity Mode groups processes into working, waiting on you and done, with notifications. The Rex CLI lets agents and scripts open panes on any host, wait for commands, read the screen and type into it, instead of screen scraping. Mac app (macOS 15+), iPhone and iPad (iOS 18+), and Rex Server for Linux, Windows and FreeBSD over SSH or Tailscale; a native Windows app is in alpha.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free (Superlogical says it always will be), no account needed, can be self-hosted, no telemetry",
+    "tags": [
+      "terminal",
+      "multiplexer",
+      "agents",
+      "remote sessions",
+      "CLI",
+      "iOS"
+    ],
+    "platforms": [
+      "macOS",
+      "iOS",
+      "Linux",
+      "Windows",
+      "CLI"
+    ],
+    "platformsSource": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "platformsChecked": "2026-12-04",
+    "dateAdded": "2026-12-04",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-04"
   }
 ]
