@@ -2151,14 +2151,14 @@
   {
     "name": "Stable Diffusion",
     "url": "https://stability.ai",
-    "description": "Open-source image generation model that can run locally with various fine-tuned versions.",
+    "description": "Open-weight image generation model that can run locally with various fine-tuned versions.",
     "categories": [
       "Game Art & Sprites"
     ],
     "pricing": "free",
-    "pricingNote": "Open source, self-hosted",
+    "pricingNote": "Open weights (Stability AI Community Licence), self-hosted",
     "tags": [
-      "open source",
+      "open weights",
       "local",
       "customizable"
     ],
@@ -2168,7 +2168,7 @@
       "light": 0,
       "medium": 0,
       "heavy": 0,
-      "basis": "Open source; self-hosting needs your own GPU/compute",
+      "basis": "Open weights; self-hosting needs your own GPU/compute",
       "checked": "2026-10-28"
     },
     "commercialUse": "yes",

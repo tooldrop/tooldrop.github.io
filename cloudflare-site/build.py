@@ -628,6 +628,19 @@ def sel_agent_skills():
 def sel_agent_frameworks():
     return [t for t in tools if "Agent Frameworks" in t["categories"]]
 
+
+def sel_open_source():
+    """Open-source and open-weight tools: tagged 'open source' / 'open-source' / 'open weights'.
+
+    Open status is checked per tool: the licence is in the tools.json listing and/or confirmed
+    against the official repository or model card. Tools that only USE open models, or are a
+    closed platform with one open-weights model, are excluded.
+    """
+    tags = ("open source", "open-source", "open weights")
+    # Pika: closed creative platform; only H3 Flex is open-weights.
+    exclude = {"Pika"}
+    return [t for t in tools if tagged(t, *tags) and t["name"] not in exclude]
+
 COMPARISONS = [
  dict(path="/compare/ai-pixel-art-tools/", h1="Best AI pixel art and sprite tools for indie game devs",
       title="Best AI Pixel Art & Sprite Tools for Game Devs | ToolDrop",
@@ -761,6 +774,12 @@ COMPARISONS = [
       cats=["Game Design & Narrative", "AI Coding Agents & IDEs"], select=sel_agent_skills, group_by="category",
       faq_topic="agent skills",
       intro="""Agent skills are short playbooks your coding agent loads for one job. That is a different idea from MCP servers, which connect an agent to a tool or an API — some products offer both, and those can appear on both pages. These are the skill packs and skill libraries in the ToolDrop directory. Awesome Game Dev Agent Skills is a free, open-source (Apache-2.0) set of 79 game-dev skills plus a router for Godot, Unity, Unreal and nine other engines. Claude Code Game Studios is a free, open-source (MIT) project template that turns Claude Code into a studio workflow, with dozens of agents and slash-command skills, and starts by building a playable browser game. godogen (free, MIT) adds engine-guide and asset-gen skills for Claude Code, Codex and Antigravity. Agent Sprite Forge (free, MIT) turns one approved still into a game-ready 2D sprite set for Godot, Aseprite or the web. The table also includes individual skills such as Lumina SFX, riffsheet, Stageshow, App Store Screenshots, Clayzo and SurgePix, and libraries or platform tooling such as Skillbox, Beacon, Unity CLI, ngrok, UI SDK by Vercel and Appxiom. Prices are as listed by each vendor and can change."""),
+ dict(path="/compare/open-source-ai-tools-for-indie-devs/", h1="Best open-source AI tools for indie game devs",
+      title="Best Open-Source AI Tools for Indie Game Devs | ToolDrop",
+      desc="Compare open-source and open-weight AI tools for indie game devs and vibe coders: coding agents, local art and 3D, voice, frameworks and skills, with licences.",
+      cats=["AI Coding Agents & IDEs", "Agent Frameworks", "Game Design & Narrative", "Game Art & Sprites", "Video & Trailers", "Code Review & Testing"], select=sel_open_source, group_by="category",
+      faq_topic="open-source AI",
+      intro="""Want AI tools whose code or weights you can read, run and change? These are the tools in the ToolDrop directory tagged open source or open weights, where each listing names the licence or points to the source. This is a different filter from the free-tools page: a free tier is about price, while open source is about the licence. An open-source app can still need a paid model, and a free hosted tool can be closed source. Open source also does not automatically mean the model weights, or the assets you generate, are free to ship in a commercial game, so check the licence of each model you use. For coding, OpenCode is an open-source terminal, desktop and IDE agent with free models included or your own provider, Aider is a free open-source (Apache-2.0) terminal coding assistant, Qwen Code is Alibaba's open-source terminal coding agent, and Pax is Pydantic's open-source terminal coding agent (beta). Ollama (MIT) runs open models on your own hardware, and ComfyUI is a free, open-source (GPL-3.0) node-based visual AI app you can run locally. For game art and 3D, Effigy (MIT) is a local pipeline for textured, rigged 3D and sprite sheets, and Stable Diffusion's open-weight image models are self-hostable under Stability AI's own licence terms, so read them before you ship commercially. For game-dev workflows, Awesome Game Dev Agent Skills (Apache-2.0), Claude Code Game Studios (MIT), godogen (MIT) and Godot AI Assistant Hub (MIT) add engine knowledge to the coding agent you already use. For building your own AI features, LangChain and Haystack are open-source frameworks. The table is grouped by category and also includes voice, video, testing, hosting and agent tools. Prices are as listed by each vendor and can change."""),
 
 
 ]
@@ -774,10 +793,13 @@ def generate_faqs(ts, cp):
     faqs = []
     category_name = cp.get("faq_topic") or (cp["cats"][0].lower() if cp["cats"] else "tools")
     
+    open_source_page = "/open-source-ai-tools-for-indie-devs/" in cp["path"]
     # Q1: What is the best free X tool?
     free_tools = [t for t in ts if t["pricing"] == "free"]
     freemium_tools = [t for t in ts if t["pricing"] == "freemium" and has_free_way_in(t)]
-    if free_tools or freemium_tools:
+    if open_source_page:
+        pass  # custom FAQs below: generic "best free" / "cheapest" wording is misleading here
+    elif free_tools or freemium_tools:
         if free_tools:
             names = ", ".join(t["name"] for t in free_tools[:3])
             answer = f"The completely free options in this comparison are {names}."
@@ -790,7 +812,7 @@ def generate_faqs(ts, cp):
     
     # Q2: Which tool is cheapest?
     priced_tools = [(t, t.get("spend", {}).get("medium") or 999) for t in ts if t.get("spend") and t["spend"].get("medium") is not None]
-    if priced_tools:
+    if priced_tools and not open_source_page:
         priced_tools.sort(key=lambda x: x[1])
         cheapest = [p for p in priced_tools if p[1] == priced_tools[0][1]]
         if priced_tools[0][1] == 0:
@@ -814,6 +836,11 @@ def generate_faqs(ts, cp):
         faqs.append(("How does this compare to the MCP tools page?", "Some tools appear on both pages if they are in the Agent Frameworks category and tagged MCP, including AgentKit by Scalekit, Composio, OpenMail, NitroStack and Runpod for Agents. This page is the full Agent Frameworks category. The MCP tools page lists every tool tagged MCP, grouped by category."))
     elif "/agent-skills-for-game-dev/" in cp["path"]:
         faqs.append(("How does this compare to the MCP tools page?", "This page lists installable agent skills and skill libraries (playbooks your coding agent loads for one job). The MCP tools page lists every tool tagged MCP, which are servers or connectors, grouped by category. A tool can appear on both pages if it offers skills and an MCP server."))
+    elif "/open-source-ai-tools-for-indie-devs/" in cp["path"]:
+        shown = [n for n in ("OpenCode", "Aider", "Qwen Code", "Effigy", "Godot AI Assistant Hub") if any(t["name"] == n and t["pricing"] == "free" for t in ts)]
+        faqs.append(("Which open-source AI tools are completely free?", f"{len(free_tools)} of the {len(ts)} tools on this page are listed as free, including {', '.join(shown[:-1])} and {shown[-1]}. Free here means the software costs nothing: many still need your own model subscription or API key, and freemium listings such as ComfyUI and Ollama charge only for optional cloud plans."))
+        faqs.append(("How is this different from the free AI tools page?", "The free-tools page is about price (free or a free tier). This page is about the licence: tools tagged open source or open weights, with the licence named in each listing or checked against the official repository. An open-source tool can still need a paid model, and a free hosted tool can be closed source."))
+        faqs.append(("Can I use these tools and their output in a commercial game?", "Not automatically. A software licence such as MIT, Apache-2.0, GPL-3.0 or AGPL-3.0 covers the code, not necessarily the model weights or the assets you generate. For example, Phonon's 31m English model is Apache-2.0, but its 40m and multilingual models are CC BY-NC, and Stable Diffusion's models come under Stability AI's own licence terms. Check the licence of each model and asset before you ship."))
     elif "/local-offline-ai-tools-for-indie-devs/" in cp["path"]:
         faqs.append(("How is this different from the free AI tools page?", "The free-tools page is about price (free or a free tier). This page is about where the work runs: on your machine, offline, or on a server you host. An open-source or local tool can still need a paid model, and a free hosted tool can be closed source."))
     elif "/ai-tools-for-browser-games/" in cp["path"]:
