@@ -2084,7 +2084,7 @@
   {
     "name": "Scenario",
     "url": "https://www.scenario.com",
-    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show. New 1 Dec 2026: the Scenario plugin for ChatGPT is live, so you can make images, video and 3D from a ChatGPT chat (for example a script into a storyboard with shots, voiceover and score, or a sketch into a rigged 3D character). New 3 Dec 2026: GPT-6.2 Astra 3D is on Scenario; it can add new parts to an existing 3D model, each as its own named part.",
+    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show. New 1 Dec 2026: the Scenario plugin for ChatGPT is live, so you can make images, video and 3D from a ChatGPT chat (for example a script into a storyboard with shots, voiceover and score, or a sketch into a rigged 3D character). New 3 Dec 2026: GPT-6.2 Astra 3D is on Scenario; it can add new parts to an existing 3D model, each as its own named part. New 4 Dec 2026: Black Forest Labs' FLUX 3.1, Fast, Edit and Fast Edit are on Scenario, including drawing boxes on the canvas and naming them in the prompt to place objects exactly where you want them.",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -2130,7 +2130,7 @@
     ],
     "exportFormatsSource": "https://www.scenario.com/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-04",
+    "lastChecked": "2026-12-07",
     "platforms": [
       "Web",
       "API",
@@ -4280,7 +4280,7 @@
   {
     "name": "Kling AI",
     "url": "https://klingai.com",
-    "description": "AI video generator whose Kling 4.0 model makes native 30-second clips with up to 10 keyframes, multimodal references, stereo sound effects and multilingual lip sync. The 4.0 API opened to developers on Oct 21 2026. Good for trailers and cutscenes. New Nov 18 2026: Kling Image 4.0, its new image model, is live for all users in Kling's creative studio and via API, with native 8K output, sharper realism, text rendering of up to 2,000 characters in an image, and consistent sets of up to 10 images from one prompt (handy for storyboards and key art). New Nov 19 2026: Kling 4.0 now outputs native 4K, plus 10-bit HDR at 1080p and 4K, for richer colour in backlit, night and neon scenes; in the API HDR adds a per-second fee.",
+    "description": "AI video generator whose Kling 4.0 model makes native 30-second clips with up to 10 keyframes, multimodal references, stereo sound effects and multilingual lip sync. The 4.0 API opened to developers on Oct 21 2026. Good for trailers and cutscenes. New Nov 18 2026: Kling Image 4.0, its new image model, is live for all users in Kling's creative studio and via API, with native 8K output, sharper realism, text rendering of up to 2,000 characters in an image, and consistent sets of up to 10 images from one prompt (handy for storyboards and key art). New Nov 19 2026: Kling 4.0 now outputs native 4K, plus 10-bit HDR at 1080p and 4K, for richer colour in backlit, night and neon scenes; in the API HDR adds a per-second fee. New 1 Dec 2026: Dolby Vision HDR, a first for an AI video platform, is on the Premier, Ultra+ and Team plans, for brighter highlights, deeper blacks and richer colour on HDR screens (videos posted to social sites may be flattened to SDR).",
     "categories": [
       "Video & Trailers"
     ],
@@ -4308,7 +4308,7 @@
     "commercialUseNote": "Free plan outputs can't be used commercially without written permission; paid members can use outputs commercially.",
     "commercialUseSource": "https://kling.ai/docs/user-policy",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-20",
+    "lastChecked": "2026-12-07",
     "platforms": [
       "Web",
       "API"
@@ -8301,5 +8301,156 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-04"
+  },
+  {
+    "name": "Pillowfort",
+    "url": "https://labs.google/pillowfort",
+    "description": "Experimental game creation canvas from Google Labs, launched 3 Dec 2026 and built with the Gemini 4 model family. Start from an idea, your own sketches and art, or by remixing a showcase game, and it builds a playable 2D or 3D browser game with generated characters, animations, backgrounds, music and sound effects. Guided Creation asks about your concept, mechanics, player and visual style first. Instead of only chatting, you can pause the live game and circle, sketch or pin comments on the screen to show what to change, then switch back to Play mode to test. Share a link others can play or remix, or export the whole project as a ZIP to keep working on it yourself. Your uploads aren't used for training. Early experiment, so expect bugs and playtest before sharing. Available to adults (18+) in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines, with a waitlist elsewhere (including New Zealand and Australia for now).",
+    "categories": [
+      "App Builders",
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free during the preview, with weekly and per-session limits on game generation; needs a personal Google Account and a supported country",
+    "tags": [
+      "game maker",
+      "browser games",
+      "Gemini",
+      "Google Labs",
+      "no-code",
+      "remix",
+      "prototyping"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://labs.google.com/pillowfort/help",
+    "platformsChecked": "2026-12-07",
+    "dateAdded": "2026-12-07",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "Propello",
+    "url": "https://propello.app",
+    "description": "Turns the AI subscription you already pay for (Claude, Codex, Cursor, Antigravity or another tool with remote MCP) into a Lovable-style app builder; launched on Product Hunt on 4 Dec 2026. Connect Propello once, describe a website or web app in your AI chat, and your AI builds it in an isolated cloud workspace with sign-in, a database, file storage and private preview links. Say \"launch it\" and Propello checks mobile layout, SEO, speed, accessibility and security, tests a private copy, then puts it live on your own domain, with automatic rollback if a launch fails its health check. Live Stripe, email and API keys are entered in Propello rather than in chat or code. No credits: your AI plan pays for the building, so fix loops cost nothing extra, and you can download a ZIP or clone with Git on paid plans. Handy for game landing pages, waitlists, wikis and small web tools.",
+    "categories": [
+      "App Builders",
+      "Deploy & Hosting"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free: build and preview up to 3 projects with test data, 4 workspace hours a month, no card. Build $5/mo per account (100 workspace hours). Launch $8/mo per live project (40 hours, 500,000 visits, own domain); Launch Pro $25/mo per project (100 hours, 2M visits). Needs your own AI plan; no usage or overage charges",
+    "tags": [
+      "app builder",
+      "MCP",
+      "Claude",
+      "Codex",
+      "hosting",
+      "custom domain",
+      "no credits"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://propello.app",
+    "platformsChecked": "2026-12-07",
+    "dateAdded": "2026-12-07",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-07",
+    "offerPrice": {
+      "price": "5",
+      "currency": "USD"
+    }
+  },
+  {
+    "name": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "description": "The first open-weight model in Alibaba's Qwen4 series, released in early Dec 2026 (Hugging Face, 3 Dec UTC) and aimed at local, self-hosted setups. A mixture-of-experts model with 35B parameters but only 3B active per token (plus n-gram embeddings), a native 1M-token context window, and a hybrid linear and sparse attention design for fast inference and a small cache. Qwen says it is much stronger at long-running agent work and at coding visual and creative deliverables such as front ends, 3D modelling and game development. Runs in llama.cpp, Ollama, Unsloth and MLX as well as vLLM and SGLang, so you can point a local coding agent at it; Hugging Face's own community runs rank it first under 128B on its DeepSWE board. Also served on Qwen Cloud as qwen4-35b-a3b.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free open weights under Apache-2.0; run it on your own hardware. Hosted Qwen Cloud API pricing not checked",
+    "tags": [
+      "LLM",
+      "open weights",
+      "local model",
+      "coding model",
+      "Qwen",
+      "1M context",
+      "Ollama"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "API"
+    ],
+    "platformsSource": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "platformsChecked": "2026-12-07",
+    "dateAdded": "2026-12-07",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "CybeDefend",
+    "url": "https://www.cybedefend.com/",
+    "description": "Open-source (AGPL-3.0) security platform for code written by AI agents, billed as an open-source Snyk alternative; its open-source launch hit Product Hunt on 5 Dec 2026. The /cybedefend skill gives Claude Code, Cursor, Codex and other coding agents a full audit in one command: open-source scanners cover code, dependencies, leaked secrets, infrastructure as code, CI/CD and containers, then your own agent acts as an AI scanner that hunts for business-logic and access-control flaws and proves each with an exploit test. VibeDefend (installed with one npx command) sits inside your agents while they write, serving your team's rules at the line being edited and refusing dangerous actions such as a DROP TABLE before they run. Self-host the Community Edition dashboard for triage, CI policies and OWASP/CWE reports, or use CybeDefend Cloud. Useful for a security pass before shipping a vibe-coded game backend or web app.",
+    "categories": [
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Community Edition free and open source on your own servers (no user limit). VibeDefend free up to a monthly free tier, then usage-based up to a monthly cap. Cloud Pro (up to 5 seats) and Team (up to 25) priced per seat with a free trial; Enterprise on quote",
+    "tags": [
+      "security",
+      "SAST",
+      "secrets scanning",
+      "agent skill",
+      "open source",
+      "Claude Code",
+      "guardrails"
+    ],
+    "platforms": [
+      "CLI",
+      "Web"
+    ],
+    "platformsSource": "https://www.cybedefend.com/en/pricing",
+    "platformsChecked": "2026-12-07",
+    "dateAdded": "2026-12-07",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "Juice-1",
+    "url": "https://tryjuice.ai/",
+    "description": "A \"design taste\" model from MagicPath, launched 4 Dec 2026 by CEO Pietro Schirano. Give it a brief (from one line up to fonts, hex colours and layout, plus up to 4 mood-board images) and it returns a finished HTML page for a landing page, web app, mobile screen or slides, with its own generated photos. It's meant to be the design layer under your coding agent: install the plugin (MCP server plus SKILL.md) in Claude, Claude Code, ChatGPT, Codex and others and they ask Juice for the design before building, or use the research-preview web app (3 designs per prompt) or the API. MagicPath's own Slop Off benchmark claims 92% of its pages are free of generic AI look against 67% for the next-best model, but the judge and prompts are its own. Each design takes a couple of minutes and output varies a lot between runs. Handy for a game's landing page or press kit page.",
+    "categories": [
+      "App Builders",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "unknown",
+    "pricingNote": "Credit-based (web app, API and plugin share the same credits); no public price list, billing shown after sign-in",
+    "tags": [
+      "web design",
+      "landing pages",
+      "MCP",
+      "agent skill",
+      "HTML",
+      "Claude Code"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "platformsSource": "https://tryjuice.ai/platform/docs/agents",
+    "platformsChecked": "2026-12-07",
+    "dateAdded": "2026-12-07",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-07"
   }
 ]
