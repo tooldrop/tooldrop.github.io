@@ -8452,5 +8452,38 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "Mistral Vibe",
+    "url": "https://mistral.ai/products/vibe",
+    "description": "Mistral's AI chat assistant and coding agent, formerly Le Chat. Vibe for work is the chat assistant; Vibe for code is a coding agent you can run in the terminal (CLI), in VS Code, JetBrains or Zed via ACP, or as remote agents in the Vibe app, then teleport back to the CLI. It connects to 100+ tools including GitHub, Slack and Jira, and is MCP-compatible. The web app is at chat.mistral.ai, with desktop downloads for macOS and Windows and mobile apps for iOS and Android. Existing Le Chat conversations, settings and plans carry over.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan (limited messages, web searches and coding sessions; web and mobile). Pro $14.99/mo USD excl. tax (all-day coding in the CLI, IDE or on the web). Team $24.99/user/mo USD excl. tax. Verified students can get Pro for $5.99/mo. Enterprise custom (contact sales).",
+    "tags": [
+      "chat",
+      "coding agent",
+      "CLI",
+      "MCP",
+      "Mistral",
+      "Le Chat"
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "CLI",
+      "VS Code",
+      "JetBrains"
+    ],
+    "platformsSource": "https://mistral.ai/products/vibe/",
+    "platformsChecked": "2026-12-07",
+    "dateAdded": "2026-12-07",
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-07"
   }
 ]
