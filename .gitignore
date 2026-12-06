@@ -4,3 +4,4 @@ cloudflare-site/dist/
 .DS_Store
 *.log
 .env
+cloudflare-site/indexnow-state/
