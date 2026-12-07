@@ -8647,5 +8647,34 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-08"
+  },
+  {
+    "name": "Orkas",
+    "url": "https://orkas.ai/",
+    "description": "Open-source (MIT), local-first desktop app where a Commander agent turns your goal into to-dos and coordinates 16 built-in specialist agents, plus coding agents you already use such as Claude Code, Codex and OpenCode, to deliver research, documents, slides, videos, code and websites. Projects keep goals, memory and files between conversations, and scheduled automations repeat routine work. It can also build small local apps such as calculators, forms and trackers; publishing one as a public web app needs a paid plan.",
+    "categories": [
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free download with 500 welcome credits for the built-in Orkas model; you can also use your own API keys (billed by your provider). Paid plans: Lite $5.99/mo (1,000 credits), Pro $16.99/mo (5,000 credits), Max $29.99/mo (10,000 credits); publishing web apps needs a paid plan. The MIT-licensed source build lacks the packaged app's cloud sync, shared projects and web-app publishing",
+    "tags": [
+      "multi-agent",
+      "desktop app",
+      "local-first",
+      "open source",
+      "Claude Code",
+      "Codex",
+      "automation"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "platformsSource": "https://github.com/Orkas-AI/Orkas/releases",
+    "platformsChecked": "2026-12-08",
+    "dateAdded": "2026-12-08",
+    "newRelease": false,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-08"
   }
 ]
