@@ -2039,7 +2039,7 @@
   {
     "name": "Leonardo AI",
     "url": "https://leonardo.ai",
-    "description": "AI image generation platform tailored for game assets, characters, and concept art.",
+    "description": "AI image generation platform tailored for game assets, characters, and concept art. New 3 Dec 2026: the Leonardo.Ai MCP connects Claude, ChatGPT, Claude Code, Codex, Cursor, Copilot and other remote-MCP assistants to Leonardo's image, video, 3D and audio models, so you can generate from a chat and the results land in your Leonardo account using your tokens (choosing a specific model needs paid tokens; the Leonardo Agent needs a paid plan).",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -2064,7 +2064,7 @@
     "commercialUseNote": "Paid plans: you own your images and can use them commercially. Free plan: Leonardo owns the images but grants you a non-exclusive, royalty-free licence for commercial use.",
     "commercialUseSource": "https://leonardo.ai/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-08",
     "platforms": [
       "Web",
       "API"
@@ -2084,7 +2084,7 @@
   {
     "name": "Scenario",
     "url": "https://www.scenario.com",
-    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show. New 1 Dec 2026: the Scenario plugin for ChatGPT is live, so you can make images, video and 3D from a ChatGPT chat (for example a script into a storyboard with shots, voiceover and score, or a sketch into a rigged 3D character). New 3 Dec 2026: GPT-6.2 Astra 3D is on Scenario; it can add new parts to an existing 3D model, each as its own named part. New 4 Dec 2026: Black Forest Labs' FLUX 3.1, Fast, Edit and Fast Edit are on Scenario, including drawing boxes on the canvas and naming them in the prompt to place objects exactly where you want them.",
+    "description": "AI-powered creative production platform with 650+ models for game art, video, 3D, and audio. New Nov 2026: text-to-motion (NVIDIA Kimodo Text to Motion) turns a prompt into a 3D skeleton animation, up to 10 seconds at 30fps, with BVH export. New Nov 19 2026: Scenario for Photoshop, a free, open-source (MIT) Photoshop plug-in that runs Scenario generations from a panel and lands results as editable layers, or lets Claude Code, Codex, Cursor or Claude Desktop drive it through a local MCP server, asking you to approve each credit spend. Version 0.8.0: installed from a .ccx download (not on the Adobe marketplace yet) and tested on macOS. New Nov 24 2026: Scenario Claude Fable 5.2 3D builds editable 3D objects from text or up to 8 reference images (named parts, per-part materials, often rigged, up to 2M triangles, Blender file included); best for props and hard-surface subjects, not characters. New Nov 27 2026: Tencent's Hunyuan 3D 3.6 Pro and Multiview are on Scenario: one image becomes a model of up to about 2M triangles with 4K PBR maps, and extra views fill in the sides the front image doesn't show. New 1 Dec 2026: the Scenario plugin for ChatGPT is live, so you can make images, video and 3D from a ChatGPT chat (for example a script into a storyboard with shots, voiceover and score, or a sketch into a rigged 3D character). New 3 Dec 2026: GPT-6.2 Astra 3D is on Scenario; it can add new parts to an existing 3D model, each as its own named part. New 4 Dec 2026: Black Forest Labs' FLUX 3.1, Fast, Edit and Fast Edit are on Scenario, including drawing boxes on the canvas and naming them in the prompt to place objects exactly where you want them. New 7 Dec 2026: Scenario relaunched its free, open-source (GPL-3.0) Blender extension as Blender OS by Scenario: from one tab in the viewport (Blender 5.0+) you can rig a selected character, make motion from a prompt, block out a layout from a description, set a 360 sky as the World, make props from text or a photo, remesh, retexture or split meshes, make seamless PBR materials, plan camera paths, turn a playblast into a finished shot, and drop music, dialogue and sound effects onto the sequencer, with prices shown before you generate. A local MCP server lets Claude Code, Codex, Cursor or Claude Desktop drive it inside your open scene.",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -2130,7 +2130,7 @@
     ],
     "exportFormatsSource": "https://www.scenario.com/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-08",
     "platforms": [
       "Web",
       "API",
@@ -2970,7 +2970,7 @@
   {
     "name": "Runway",
     "url": "https://runway.com",
-    "description": "AI-powered creative platform for video generation, editing, and real-world intelligence research. New in Oct 2026: App Studio lets you describe a custom image, video or audio app in plain words and Runway builds and hosts it for you or your team, no coding needed (paid plans). New Nov 12 2026: native 3D generation with Tripo H3.1 in Tool mode turns a prompt or photos into a textured .glb you can download, or frame from any angle as a reference for an image or a video's first frame (10 to 50 credits per model).",
+    "description": "AI-powered creative platform for video generation, editing, and real-world intelligence research. New in Oct 2026: App Studio lets you describe a custom image, video or audio app in plain words and Runway builds and hosts it for you or your team, no coding needed (paid plans). New Nov 12 2026: native 3D generation with Tripo H3.1 in Tool mode turns a prompt or photos into a textured .glb you can download, or frame from any angle as a reference for an image or a video's first frame (10 to 50 credits per model). New 7 Dec 2026: Alibaba's HappyWan video model (up to 45-second clips in one pass, up to 70 references) is available in Runway.",
     "categories": [
       "Video & Trailers",
       "3D & Models"
@@ -3000,7 +3000,7 @@
     "commercialUseNote": "You own what you make on every plan, including Free, with no non-commercial restrictions. Free-plan videos carry a watermark.",
     "commercialUseSource": "https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-16",
+    "lastChecked": "2026-12-08",
     "platforms": [
       "Web",
       "iOS",
@@ -8485,5 +8485,167 @@
     "dateAdded": "2026-12-07",
     "affiliateUrl": "",
     "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "HappyWan",
+    "url": "https://docs.qwencloud.com/models/happywan",
+    "description": "Alibaba's next-generation video model, launched 7 Dec 2026. One model handles text-to-video, image-to-video (first frame, last frame or both), reference-to-video, editing an existing clip with a text prompt, and extending a clip, with output up to 45 seconds in a single pass at 480p, 720p or 1080p, with or without audio. You can feed it up to 70 references (images, video and audio) to keep characters, scenes and visual style consistent, and it handles dozens of languages and dialects. Use it through the API on QwenCloud or Alibaba Cloud Model Studio, or inside apps that added it on launch day, including Runway, CapCut and Magnific. Useful for longer game trailers, story cutscenes and teaser shots where the same character has to hold up across a whole sequence.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "paid",
+    "pricingNote": "API billed per second of video (input and output video charged separately; rate set by output resolution). International (Singapore) list price: 480p $0.05/s, 720p $0.10/s, 1080p $0.20/s each for input and output. No free quota for this model. Prices inside Runway, CapCut and other apps follow those apps' own plans",
+    "tags": [
+      "video generation",
+      "AI video",
+      "Alibaba",
+      "reference-to-video",
+      "video editing",
+      "trailers",
+      "API"
+    ],
+    "platforms": [
+      "API",
+      "Web"
+    ],
+    "platformsSource": "https://docs.qwencloud.com/models/happywan",
+    "platformsChecked": "2026-12-08",
+    "dateAdded": "2026-12-08",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-08"
+  },
+  {
+    "name": "Motn",
+    "url": "https://www.motn.ai/",
+    "description": "An AI motion designer and video ad canvas; Motn 2.0 hit Product Hunt on 7 Dec 2026 with an MCP connector, so you can ask Claude or ChatGPT (or Claude Code and Codex) for a video ad and get a finished ad plus an editable canvas back. Bring your own gameplay capture, footage, screen recordings and Figma frames, generate shots with models such as Kling, Seedance, Veo and MiniMax, add music, and have titles, HUD text and motion graphics written as code, so you can change a word or price without regenerating the shot. One master ad can be re-laid out for every placement (9:16, 4:5, 1:1, YouTube) and translated into other languages. Exports MP4, or HTML, React and Framer code. Its pricing page walks through a 25-second game trailer and a set of card-battler install ads, which makes it a good fit for indie studios making trailers and user-acquisition ads; simple playable ads are listed as coming soon.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Credits, not seats (1 credit = 1 US cent, shared by up to 15 team members). Starter $20/mo (2,000 credits); Pro $100/mo (10,500 credits); Scale $500/mo (55,000 credits); Enterprise custom. Unused credits roll over while subscribed; annual billing adds 10% credits. A $10 try option is offered; no free plan listed",
+    "offerPrice": {
+      "price": "20",
+      "currency": "USD"
+    },
+    "tags": [
+      "video ads",
+      "game trailers",
+      "motion graphics",
+      "MCP",
+      "Claude",
+      "localisation",
+      "user acquisition"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.motn.ai/",
+    "platformsChecked": "2026-12-08",
+    "dateAdded": "2026-12-08",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-08"
+  },
+  {
+    "name": "OpenPencil",
+    "url": "https://openpencil.dev/",
+    "description": "Open-source (MIT) design editor that opens and saves Figma .fig files (plus Sketch, FigJam boards and Figma Slides) and runs locally with no account; it reached #3 on Product Hunt on 7 Dec 2026. You get auto layout, components, variables as design tokens, shader fills and Motion timelines, and every selection exports as React or Vue components, HTML or Tailwind. The built-in agent edits the canvas with your own API key, or you can bring Claude Code, Cursor, Codex, Gemini CLI or any MCP client (120 MCP tools, plus a CLI that works on files with no app open); Claude and ChatGPT can also connect to the hosted MCP address. Real-time peer-to-peer collaboration with comments and voice is built in. Handy for vibe coders mocking up a game's menus, HUD, landing page or press kit without a Figma subscription.",
+    "categories": [
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Editor, engine and CLI free and open source (MIT), local-first, no account. OpenPencil Cloud: Free $0 (sync, share links, version history, AI with your own keys, 300 MB). Pro $10/mo with 5 editors included, then $2 per editor (hosted AI agents, 1,000 credits per editor per month, 2 GB per editor). Team from $35/mo (20+ editors). Prices in USD plus tax",
+    "offerPrice": {
+      "price": "10",
+      "currency": "USD"
+    },
+    "tags": [
+      "design editor",
+      "Figma alternative",
+      "open source",
+      "MCP",
+      "UI design",
+      "React export",
+      "Claude Code"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://openpencil.dev/",
+    "platformsChecked": "2026-12-08",
+    "dateAdded": "2026-12-08",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-08"
+  },
+  {
+    "name": "Axel",
+    "url": "https://axel.md/",
+    "description": "Open-source (Apache-2.0) agent orchestration for the terminal, built for the Rex terminal; it launched on Product Hunt on 7 Dec 2026. You type a task, a named agent picks it up and works on it in a thread that outlives the window, the process and even the machine. Axel drives the coding agents you already use as their real CLIs (Claude Code, Codex, OpenCode, Goose, Cursor, Antigravity, Hermes or any Agent Client Protocol agent) and adds the layer around them: each named agent has its own skills, key, permissions and daily budget, a guard refuses irreversible commands, and token use is counted per thread and per agent. Run an agent on another machine on your Tailscale network (for example your desktop at home) and its work comes back when you reconnect. Outside Rex it runs inline in a normal terminal. Good for solo devs juggling several agents on a game project.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache-2.0). You pay for the coding agents and model plans it runs (Claude Code, Codex and so on); Rex itself is free",
+    "tags": [
+      "agent orchestration",
+      "terminal",
+      "Claude Code",
+      "Codex",
+      "open source",
+      "multi-agent",
+      "ACP"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://axel.md/docs/installation",
+    "platformsChecked": "2026-12-08",
+    "dateAdded": "2026-12-08",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-08"
+  },
+  {
+    "name": "Game Asset Studio",
+    "url": "https://github.com/JaySpiffy/GameAssetStudio",
+    "description": "Free, open-source (MIT) 2D and 2.5D game asset studio that runs on your own NVIDIA GPU; shared as a Show HN on 7 Dec 2026. Generate a hero sprite from text, clean it into a transparent, palette-locked pixel sprite, build pose kits and 4 or 8-direction turnarounds, then animate walk cycles and VFX with Wan 2.2 image-to-video. It also makes 47-tile autotiles, 2D normal maps for lighting, modular bone rigs, and game audio (sound effects, voice lines and music loops), then exports SpriteFrames, atlases and TileSets straight to Godot 4 (with live sync) or Unity, plus LDtk, Tiled and Aseprite. A 126-tool MCP server and bundled skills let Claude Code, Cursor, Codex or Antigravity drive the whole pipeline. A young one-developer project: needs Windows (WSL2) or Linux with Docker and a 12 to 16 GB+ NVIDIA card (Mac and AMD users can run the UI against a remote ComfyUI server), and some optional models carry non-commercial or regional licences, so check the licence table before shipping assets.",
+    "categories": [
+      "Game Art & Sprites",
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT code), runs locally with no subscription. Downloaded model weights keep their own licences: the default sprite and animation models are Apache 2.0 or MIT, but some optional audio and video models are non-commercial or exclude some regions",
+    "tags": [
+      "sprites",
+      "pixel art",
+      "sprite animation",
+      "tilesets",
+      "Godot",
+      "local AI",
+      "MCP",
+      "open source"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Godot",
+      "Unity"
+    ],
+    "platformsSource": "https://github.com/JaySpiffy/GameAssetStudio",
+    "platformsChecked": "2026-12-08",
+    "dateAdded": "2026-12-08",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-08"
   }
 ]
