@@ -48,12 +48,54 @@ def price_text(t):
     lab = PRICE_LABEL.get(t["pricing"], t["pricing"])
     note = t.get("pricingNote", "")
     return f"{lab} ({note})" if note and note != lab else lab
-SPEND_CAVEAT = "Rough estimates from vendors' public pricing, checked 28 Oct 2026. Not exact — always check the vendor."
+def _derive_date_ranges():
+    """Compute date ranges from tools.json for site-wide caveats."""
+    spend_dates = [t['spend']['checked'] for t in tools if t.get('spend') and t['spend'].get('checked')]
+    rights_dates = [t.get('rightsChecked') for t in tools if t.get('rightsChecked')]
+    platforms_dates = [t.get('platformsChecked') for t in tools if t.get('platformsChecked')]
+    return {
+        'spend': (min(spend_dates), max(spend_dates)) if spend_dates else (None, None),
+        'rights': (min(rights_dates), max(rights_dates)) if rights_dates else (None, None),
+        'platforms': (min(platforms_dates), max(platforms_dates)) if platforms_dates else (None, None),
+    }
+DATE_RANGES = _derive_date_ranges()
+def _range_text(lo, hi):
+    """Format a date range as 'between 28 Oct and 27 Nov 2026' or just '28 Oct 2026' if the same."""
+    if lo == hi:
+        return nicedate(lo)
+    lo_y, lo_m, lo_d = map(int, lo.split("-"))
+    hi_y, hi_m, hi_d = map(int, hi.split("-"))
+    lo_dt, hi_dt = date(lo_y, lo_m, lo_d), date(hi_y, hi_m, hi_d)
+    if lo_dt.year == hi_dt.year:
+        return f"between {lo_dt.strftime('%-d %b')} and {hi_dt.strftime('%-d %b %Y')}"
+    return f"between {nicedate(lo)} and {nicedate(hi)}"
+def _spend_range_text():
+    lo, hi = DATE_RANGES['spend']
+    if lo is None:
+        return "checked at various times"
+    return f"checked {_range_text(lo, hi)}"
+def _rights_range_text():
+    lo, hi = DATE_RANGES['rights']
+    if lo is None:
+        return "checked at various times"
+    return f"checked {_range_text(lo, hi)}"
+def _platforms_range_text():
+    lo, hi = DATE_RANGES['platforms']
+    if lo is None:
+        return "checked at various times"
+    return f"checked {_range_text(lo, hi)}"
+SPEND_CAVEAT = f"Rough estimates from vendors' public pricing, {_spend_range_text()}. Not exact — always check the vendor."
 def spend_caveat_for(t):
-    """Return SPEND_CAVEAT with tool-specific date if available."""
+    """Return SPEND_CAVEAT with tool-specific date if available, formatted nicely."""
     sp = t.get("spend")
     if sp and sp.get("checked"):
-        return f"Rough estimates from vendors' public pricing, checked {sp['checked']}. Not exact — always check the vendor."
+        return f"Rough estimates from vendors' public pricing, checked {nicedate(sp['checked'])}. Not exact — always check the vendor."
+    return SPEND_CAVEAT
+def spend_tooltip_for(t):
+    """Return the spend caveat for use in card tooltips (tool-specific date when available)."""
+    sp = t.get("spend")
+    if sp and sp.get("checked"):
+        return f"Rough estimates from vendors' public pricing, checked {nicedate(sp['checked'])}. Not exact — always check the vendor."
     return SPEND_CAVEAT
 def money(v): return "Free" if v == 0 else f"${v:g}"
 def spend_text(t):
@@ -80,7 +122,12 @@ def tool_path(t): return f"/tool/{t['slug']}/"
 
 # ---- commercial use + export formats (from vendors' own pages; see data/tools.json) ----
 CU_LABEL = {"yes": "Allowed", "paid": "Paid plans only", "limited": "Allowed with limits", "no": "Not allowed", "unknown": "Not verified"}
-RIGHTS_CAVEAT = "Commercial-use and export details come from each vendor's own pages, checked 11 Nov 2026. Terms change, and this isn't legal advice, so check the current terms before you ship."
+RIGHTS_CAVEAT = f"Commercial-use and export details come from each vendor's own pages, {_rights_range_text()}. Terms change, and this isn't legal advice, so check the current terms before you ship."
+def rights_caveat_for(t):
+    """Return RIGHTS_CAVEAT with tool-specific date if available, formatted nicely."""
+    if t.get('rightsChecked'):
+        return f"Commercial-use and export details come from each vendor's own pages, checked {nicedate(t['rightsChecked'])}. Terms change, and this isn't legal advice, so check the current terms before you ship."
+    return RIGHTS_CAVEAT
 # filter pills: (label, comma-separated lowercase formats that count as a match)
 FORMAT_PILLS = [("GLB / glTF", "glb,gltf"), ("FBX", "fbx"), ("OBJ", "obj"), ("USDZ", "usdz"), ("PNG", "png"), ("Sprite sheet", "sprite sheet"),
                 ("WAV", "wav"), ("MP3", "mp3"), ("MP4", "mp4")]
@@ -365,7 +412,7 @@ def card(t, show_date=False):
   <div class="meta">{tags}
     <span class="tag pricing {pc}">{e(t["pricing"])}</span>
   </div>
-  <p class="spend-est" title="{e(SPEND_CAVEAT)}">Est. monthly spend: {e(spend_text(t))}</p>{rights_line(t)}{platform_line(t)}{scripting_line(t)}
+  <p class="spend-est" title="{e(spend_tooltip_for(t))}">Est. monthly spend: {e(spend_text(t))}</p>{rights_line(t)}{platform_line(t)}{scripting_line(t)}
   <p class="last-checked">Last checked {nicedate(t["lastChecked"])}</p>
   <div class="actions">
     {visit_link(t, "Visit →", "card")}
@@ -788,6 +835,39 @@ def names_list(ts):
     links = [f'<a href="{tool_path(t)}">{e(t["name"])}</a>' for t in ts]
     return links[0] if len(links) == 1 else ", ".join(links[:-1]) + " and " + links[-1]
 
+def at_a_glance(ts):
+    """Generate a data-derived 'At a glance' paragraph for compare pages."""
+    total = len(ts)
+    free_count = sum(1 for t in ts if t["pricing"] == "free")
+    freemium_count = sum(1 for t in ts if t["pricing"] == "freemium")
+    paid_count = sum(1 for t in ts if t["pricing"] == "paid")
+    commercial_yes = sum(1 for t in ts if cu(t) == "yes")
+    commercial_checked = sum(1 for t in ts if cu(t) != "unknown")
+    plat_counts = {}
+    for t in ts:
+        for p in plats(t):
+            plat_counts[p] = plat_counts.get(p, 0) + 1
+    top_plats = sorted(plat_counts.items(), key=lambda x: -x[1])[:3]
+    lines = [f"This comparison lists {total} tools."]
+    pricing_parts = []
+    if free_count:
+        pricing_parts.append(f"{free_count} free")
+    if freemium_count:
+        pricing_parts.append(f"{freemium_count} freemium")
+    if paid_count:
+        pricing_parts.append(f"{paid_count} paid")
+    if pricing_parts:
+        lines.append(f"Pricing: {', '.join(pricing_parts)}.")
+    if commercial_checked:
+        if commercial_yes:
+            lines.append(f"Commercial use: {commercial_yes} of {commercial_checked} verified tools allow commercial use.")
+        else:
+            lines.append(f"Commercial use: {commercial_checked} tools have verified commercial-use status.")
+    if top_plats:
+        plat_strs = [f"{plat_label(p)} ({c})" for p, c in top_plats]
+        lines.append(f"Most common platforms: {', '.join(plat_strs)}.")
+    return " ".join(lines)
+
 def generate_faqs(ts, cp):
     """Generate 2-3 FAQ Q&A pairs from tools data for a compare page."""
     faqs = []
@@ -920,7 +1000,7 @@ RIGHTS_FILTER = (pill_group("Commercial use:", "commercial", [("Any", "all"), ("
                  pill_group("Export format:", "format", [("Any", "all")] + FORMAT_PILLS) +
                  pill_group("Platform:", "platform", [("Any", "all")] + [(plat_label(p), p.lower()) for p in PLATFORMS if any(p in t.get("platforms", []) for t in tools)]) +
                  pill_group("Scripting / API:", "scripting", [("Any", "all")] + [(l, v) for l, v in SCRIPTING_PILLS if any(v in scripting_tokens(t) for t in tools)]) +
-                 f'  <p class="spend-caveat">{e(RIGHTS_CAVEAT)} Tools we haven\'t checked yet show as "Not verified" and are hidden when you pick a format, platform or scripting filter. Platforms come from each vendor\'s site, checked 12 Nov 2026. {e(SCRIPTING_CAVEAT)}</p>\n')
+                 f'  <p class="spend-caveat">{e(RIGHTS_CAVEAT)} Tools we haven\'t checked yet show as "Not verified" and are hidden when you pick a format, platform or scripting filter. Platforms come from each vendor\'s site, {_platforms_range_text()}. {e(SCRIPTING_CAVEAT)}</p>\n')
 
 # ================= build =================
 shutil.rmtree(OUT, ignore_errors=True); shutil.copytree("static", OUT)
@@ -1042,7 +1122,7 @@ for t in tools:
     bc, bcld = crumbs([("Home", "/"), (c0, f"/category/{slug(c0)}/"), (t["name"], path)])
     in_cmp = [cp for cp in COMPARISONS if t in cp["select"]()]
     sw = {"@type": "SoftwareApplication", "name": t["name"], "url": t["url"], "description": t["description"],
-          "applicationCategory": APPCAT.get(c0, "BusinessApplication")}
+          "applicationCategory": APPCAT.get(c0, "BusinessApplication"), "dateModified": t["lastChecked"]}
     os_list = [p for p in plats(t) if p in ("Web", "Windows", "macOS", "Linux", "iOS", "Android")]
     if os_list: sw["operatingSystem"] = ", ".join(os_list)
     elif any("browser" in g for g in tags_lc(t)): sw["operatingSystem"] = "Web"
@@ -1059,10 +1139,10 @@ for t in tools:
     body = f'''<section class="hero hero-small"><div class="container">{bc}
 <h1>{e(t["name"])}{' <span class="new-badge">New</span>' if t.get("newRelease") else ""}{sponsored}{deal_b}</h1><p class="subtitle">{e(t["description"])}</p>
 <p>{visit_link(t, f"Visit {e(t['name'])} →", "tool page button")}</p></div></section>
-{deal_box(t)}{plan_note_box(t)}{editors_note_box(t)}{review_teaser_box(t)}<section class="section"><div class="container"><div class="tool-details">
+{deal_box(t)}{plan_note_box(t)}{editors_note_box(t)}{review_teaser_box(t)}<section class="section"><div class="container"><article class="tool-details">
 <dl><dt>Categories</dt><dd>{cats}</dd><dt>Pricing</dt><dd><span class="tag pricing">{e(PRICE_LABEL.get(t["pricing"], t["pricing"]))}</span> {e(t.get("pricingNote",""))}</dd><dt>Est. monthly spend</dt><dd>{spend_dd(t)}</dd><dt>Commercial use</dt><dd>{cu_dd(t)}</dd><dt>Export formats</dt><dd>{formats_dd(t)}</dd><dt>Platforms</dt><dd>{platforms_dd(t)}</dd><dt>Scriptable via</dt><dd>{scripting_dd(t)}</dd><dt>Website</dt><dd>{visit_link(t, e(t["url"]), "tool page link", cls="")}</dd><dt>Added</dt><dd>{nicedate(t["dateAdded"])}</dd><dt>Last checked</dt><dd>{nicedate(t["lastChecked"])} <small class="muted">(the last time we reviewed or updated this listing)</small></dd></dl>
-<p class="spend-caveat">{e(RIGHTS_CAVEAT)}{" " + e(SCRIPTING_CAVEAT) if scripting_values(t) else ""}</p>
-<div class="tags">{tags}</div>{compare_links(in_cmp)}</div></div></section>
+<p class="spend-caveat">{e(rights_caveat_for(t))}{" " + e(SCRIPTING_CAVEAT) if scripting_values(t) else ""}</p>
+<div class="tags">{tags}</div>{compare_links(in_cmp)}</article></div></section>
 <section class="section"><div class="container"><div class="section-header"><h2 class="section-title">Similar tools</h2></div>{grid(sim)}</div></section>{TOOL_SUBSCRIBE}'''
     title = f"{t['name']}: pricing, features & alternatives | ToolDrop"
     if len(title) > 65: title = f"{t['name']}: pricing & alternatives | ToolDrop"
@@ -1102,8 +1182,10 @@ for cp in COMPARISONS:
     faqs = generate_faqs(ts, cp)
     faq_section = faq_html(faqs) if faqs else ""
     faq_ld = faqpage_ld(faqs) if faqs else ""
+    glance = at_a_glance(ts)
     body = f'''<section class="hero hero-small"><div class="container">{bc}<h1>{e(cp["h1"])}</h1></div></section>
 <section class="section"><div class="container prose prose-wide"><p>{e(cp["intro"])}</p>
+<p><strong>At a glance:</strong> {e(glance)}</p>
 <p class="muted">Prices and details come from the ToolDrop directory and are as listed by each vendor. They can change, so check each tool's site.</p></div></section>
 <section class="section"><div class="container"><h2 class="section-title">Side by side <span class="count-pill">{len(ts)} tools</span></h2>
 {tables}</div></section>
@@ -1372,7 +1454,7 @@ for c,_ in CATS:
         if t.get("editorsNote"): F.append(f"- Why we like it: {t['editorsNote']}")
         F.append("")
 F += ["## Categories", ""] + [f"- [{c}]({SITE}/category/{slug(c)}/): {len(in_cat(c))} tools" for c,_ in CATS] + [""]
-F += ["## Comparisons", "", f"- [Compare AI tools]({SITE}/compare/): all comparison pages"] + [f"- [{cp['h1']}]({SITE}{cp['path']}): {cp['desc']}" for cp in COMPARISONS] + [""]
+F += ["## Comparisons", "", f"- [Compare AI tools]({SITE}/compare/): all comparison pages"] + [f"- [{cp['h1']}]({SITE}{cp['path']}): {cp['desc']} At a glance: {at_a_glance(cp['select']())}" for cp in COMPARISONS] + [""]
 F += ["## Reviews", "", f"- [Hands-on reviews]({SITE}/reviews/): first-hand tests of AI tools for indie game devs and vibe coders."] + [f"- [{r['headline']}]({SITE}{r['path']}): {r['desc']}" for r in REVIEWS] + [""]
 F += ["## About", "", f"- [About ToolDrop]({SITE}/about/): who runs the site and what it covers.",
       f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.",
