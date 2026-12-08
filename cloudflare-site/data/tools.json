@@ -1647,7 +1647,7 @@
   {
     "name": "v0",
     "url": "https://v0.dev",
-    "description": "AI-powered UI generation tool by Vercel that creates React components from text prompts.",
+    "description": "AI-powered UI generation tool by Vercel that creates React components from text prompts. New 8 Dec 2026: v0 CMS (beta) adds a CMS tab next to your preview for editing a site's posts, products and articles without code; content is saved as Markdown in your repo and committed to a working branch on every save.",
     "categories": [
       "App Builders"
     ],
@@ -1669,7 +1669,7 @@
       "basis": "Free tier; Plus $30/user/mo (Premium $20 closed to new users); top-ups extra",
       "checked": "2026-10-28"
     },
-    "lastChecked": "2026-10-28",
+    "lastChecked": "2026-12-09",
     "platforms": [
       "Web",
       "iOS",
@@ -2970,7 +2970,7 @@
   {
     "name": "Runway",
     "url": "https://runway.com",
-    "description": "AI-powered creative platform for video generation, editing, and real-world intelligence research. New in Oct 2026: App Studio lets you describe a custom image, video or audio app in plain words and Runway builds and hosts it for you or your team, no coding needed (paid plans). New Nov 12 2026: native 3D generation with Tripo H3.1 in Tool mode turns a prompt or photos into a textured .glb you can download, or frame from any angle as a reference for an image or a video's first frame (10 to 50 credits per model). New 7 Dec 2026: Alibaba's HappyWan video model (up to 45-second clips in one pass, up to 70 references) is available in Runway.",
+    "description": "AI-powered creative platform for video generation, editing, and real-world intelligence research. New in Oct 2026: App Studio lets you describe a custom image, video or audio app in plain words and Runway builds and hosts it for you or your team, no coding needed (paid plans). New Nov 12 2026: native 3D generation with Tripo H3.1 in Tool mode turns a prompt or photos into a textured .glb you can download, or frame from any angle as a reference for an image or a video's first frame (10 to 50 credits per model). New 7 Dec 2026: Alibaba's HappyWan video model (up to 45-second clips in one pass, up to 70 references) is available in Runway. New 8 Dec 2026: Google's Nano Banana 3 image model is available in Runway, with up to 8K images, transparent backgrounds, mask edits, layers and editable SVG designs.",
     "categories": [
       "Video & Trailers",
       "3D & Models"
@@ -3000,7 +3000,7 @@
     "commercialUseNote": "You own what you make on every plan, including Free, with no non-commercial restrictions. Free-plan videos carry a watermark.",
     "commercialUseSource": "https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-08",
+    "lastChecked": "2026-12-09",
     "platforms": [
       "Web",
       "iOS",
@@ -3020,7 +3020,7 @@
   {
     "name": "Pika",
     "url": "https://pika.art",
-    "description": "AI creative platform with multiple models for video generation, image editing, and audio scoring. New Oct 29 2026: Pika H3 Flex, an open-weights video model that generates up to 4K faster than real time and can return five separate audio stems (dialogue, score, SFX, foley, ambience) for editing trailers. It's available in the Pika API, ComfyUI and Diffusers.",
+    "description": "AI creative platform with multiple models for video generation, image editing, and audio scoring. New Oct 29 2026: Pika H3 Flex, an open-weights video model that generates up to 4K faster than real time and can return five separate audio stems (dialogue, score, SFX, foley, ambience) for editing trailers. It's available in the Pika API, ComfyUI and Diffusers. New 7 Dec 2026: Alibaba's HappyWan video model is on Pika with up to 10 free generations a day: 45-second clips in one pass, up to 70 references, element, lighting and dialogue edits, and extending videos in both directions.",
     "categories": [
       "Video & Trailers"
     ],
@@ -3048,7 +3048,7 @@
     "commercialUseNote": "Free plan: no commercial licence. Starter and above include a commercial licence.",
     "commercialUseSource": "https://pika.art/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-09",
     "platforms": [
       "Web",
       "iOS",
@@ -7378,7 +7378,7 @@
   {
     "name": "ComfyUI",
     "url": "https://www.comfy.org/",
-    "description": "Open-source (GPL-3.0) node-based app for image, video, 3D and other visual AI workflows: you connect models, processing steps and outputs on a graph you can inspect and adjust, and run it on your own hardware with Comfy Desktop, or on optional Comfy Cloud GPUs. Official materials highlight use in gaming as well as VFX, advertising and other studios, and a Comfy Agent can build and run a workflow from a description. The GitHub project (Comfy-Org/ComfyUI) is the same open-source engine; www.comfy.org is the current product site.",
+    "description": "Open-source (GPL-3.0) node-based app for image, video, 3D and other visual AI workflows: you connect models, processing steps and outputs on a graph you can inspect and adjust, and run it on your own hardware with Comfy Desktop, or on optional Comfy Cloud GPUs. Official materials highlight use in gaming as well as VFX, advertising and other studios, and a Comfy Agent can build and run a workflow from a description. The GitHub project (Comfy-Org/ComfyUI) is the same open-source engine; www.comfy.org is the current product site. New Dec 2026: Comfy Agent now runs in local ComfyUI Desktop (1.2.4+, Windows and Apple Silicon Macs), using your own GPU, models and custom nodes; locally it can write a custom node you ask for, install it and wire it into your graph, it checks your VRAM so workflows fit your machine, and it offers to download missing models. Agent chats use Comfy Credits even when workflows run locally for free. New 8 Dec 2026: Google's Nano Banana 3 image model is available as a Partner Node.",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -7403,7 +7403,7 @@
     "dateAdded": "2026-11-30",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-12-09"
   },
   {
     "name": "Ollama",
@@ -8676,5 +8676,153 @@
     "newRelease": false,
     "affiliateUrl": "",
     "lastChecked": "2026-12-08"
+  },
+  {
+    "name": "Nano Banana 3",
+    "url": "https://deepmind.google/models/nano-banana/",
+    "description": "Google DeepMind's newest image model, released 8 Dec 2026 and built for step-by-step editing rather than starting over. Tap, doodle or describe any object to edit just that part while the rest of the scene stays put, split a flat image into separate background, object and text layers (it fills in what was hidden behind each piece), recolour with exact hex codes, restyle text by naming a font, and export on a transparent background, which suits sprites, icons, UI pieces and logos. It also keeps characters consistent across scenes, holds up over many rounds of edits, renders and translates text inside images, makes native 1K and 2K images with upscaling to 4K and 8K, and can return layered SVG files with editable text through the API and Google Flow. Available in the Gemini app, Google Flow, Google AI Studio and the Gemini API, and inside Google Antigravity's image subagent, with partner integrations in ComfyUI, Runway, fal, Adobe, Figma Weave and Unreal Engine rolling out. Every image carries a SynthID watermark and C2PA Content Credentials.",
+    "categories": [
+      "Game Art & Sprites",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free to try in the Gemini app (some products 18+); extra Flow tools with Google AI Pro and Ultra. Gemini API is paid tier only: $1.50 per 1M input tokens, $30 per 1M image output tokens, about $0.034 per 1K image, $0.050 per 2K, $0.113 per 4K and $0.34 per 8K (Batch half price); AI Studio needs a paid API key or an AI Pro/Ultra plan",
+    "tags": [
+      "image generation",
+      "image editing",
+      "transparent backgrounds",
+      "layers",
+      "consistent characters",
+      "Gemini",
+      "API"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "API"
+    ],
+    "platformsSource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "platformsChecked": "2026-12-09",
+    "dateAdded": "2026-12-09",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-09"
+  },
+  {
+    "name": "Roblox Build",
+    "url": "https://create.roblox.com/docs/ai/build",
+    "description": "Roblox's AI game maker inside the Roblox mobile app: describe a game in plain words and a team of AI agents builds the world, 3D assets, music, sound effects, animations, gameplay logic and thumbnails, then you keep refining by chat ('make the coins bigger', 'add a timer') and publish it to Roblox with one tap after a quick safety check. Published games are real Roblox experiences that other players can find, set to ages 16+ by default. It works best for simpler 2D and 2.5D games today (clickers, arcade, collect-and-score, side-scrollers, puzzles), with 3D and more genres promised; private playtest links for up to 10 friends are listed as coming soon. Editing a Build game in Roblox Studio permanently turns it into a normal Studio game. In public alpha since July 2026 in New Zealand, Canada, Singapore, Serbia and Thailand (1.3 million players, 300,000+ games published, per Roblox), it began rolling out across the US on 8 Dec 2026, with a global rollout planned for 2027. Needs an age-checked account aged 9 or older in a supported region.",
+    "categories": [
+      "App Builders",
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free daily prompts (every message counts as one prompt; Roblox doesn't publish the number), then buy more credits with Robux inside Build; purchased credits don't expire. Roblox's help centre describes a weekly usage allowance instead, so the exact limits may vary",
+    "tags": [
+      "game maker",
+      "Roblox",
+      "no-code",
+      "mobile",
+      "multi-agent",
+      "publishing"
+    ],
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "platformsSource": "https://create.roblox.com/docs/ai/build",
+    "platformsChecked": "2026-12-09",
+    "dateAdded": "2026-12-09",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-09"
+  },
+  {
+    "name": "Magenta RealTime 3",
+    "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+    "description": "Google Magenta's open-weights live accompaniment model, released 8 Dec 2026. Feed it any live audio (an instrument, humming or your DAW output) and it plays along in real time, following your harmony and tempo with no click track or MIDI, while you steer its style and role (bass, drums and so on) with text or audio prompts. It runs locally: a C++/MLX streaming engine keeps up in real time on Apple Silicon Macs with a Pro or Max chip, and the Python library can also render an accompaniment for a finished track offline on any Apple Silicon Mac or an NVIDIA GPU. Handy for jamming out loops, layering ideas and sketching game music without a band. The repo also ships Magenta RealTime 2, a MIDI- and text-steered model with a DAW plugin and standalone Mac app.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source: code Apache-2.0, model weights CC BY 4.0 on Hugging Face. Runs on your own Mac or GPU, no account needed",
+    "tags": [
+      "music generation",
+      "live accompaniment",
+      "open source",
+      "local",
+      "Apple Silicon",
+      "open weights"
+    ],
+    "platforms": [
+      "macOS",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/magenta/magenta-realtime",
+    "platformsChecked": "2026-12-09",
+    "dateAdded": "2026-12-09",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-09"
+  },
+  {
+    "name": "Mo by Momentic",
+    "url": "https://momentic.ai/mo",
+    "description": "Momentic's AI QA engineer: describe a flow and the expected result in plain words and Mo plans test cases, runs them in parallel in hosted browsers (including larger WebGL browsers), iOS simulators or Android emulators, and files bugs with repro steps and recordings. A second agent must reproduce each suspected functional bug from a clean session before it's reported, and cases blocked by a missing test account are marked as blocked rather than passed. Mo for Pull Requests (Product Hunt, 8 Dec 2026) lets you ask Mo in a pull request comment to test the preview URL and post results back, and it can turn a confirmed bug into a regression test and open a draft PR. Start from the CLI or the web app; your coding agent can read the exported report to work on a fix. Useful for vibe coders and web game devs who ship without a QA team.",
+    "categories": [
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Usage-based, no seat fees. Free $0 with $50 of usage a month (no card; runs pause at $0); Scale $500/mo with $500 of usage plus top-ups; Enterprise custom. Mo sessions bill agent runtime, hosted runtime and inference from that balance (e.g. hosted browser $0.005/min, Android emulator $0.10/min, iOS simulator $0.1875/min)",
+    "tags": [
+      "QA",
+      "AI testing",
+      "PR testing",
+      "end-to-end testing",
+      "mobile testing",
+      "CLI"
+    ],
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://momentic.ai/mo",
+    "platformsChecked": "2026-12-09",
+    "dateAdded": "2026-12-09",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-09"
+  },
+  {
+    "name": "Magic Patterns",
+    "url": "https://www.magicpatterns.com/",
+    "description": "AI design and prototyping tool that turns a spec, PRD or screenshot into interactive UI prototypes on an infinite, multiplayer canvas. MagicOS, its new version (#4 on Product Hunt on 8 Dec 2026, pitched as a Claude Design alternative), lets you compare variants side by side, import your design system so components and tokens stay on brand, connect a GitHub repo, and go back and forth with Claude Code, Cursor or Codex through its MCP server. Handy for mocking up a game's menus, launcher, companion app or landing page before your coding agent builds it.",
+    "categories": [
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free tier with limited monthly credits (no card). Starter $20/mo billed monthly (1,000 credits; a 2,500-credit tier is also offered); Business $100/mo (5,000 credits, larger tiers available); Enterprise custom. Unlimited seats on every plan, unused monthly credits roll over for one month, on-demand credits on paid plans",
+    "offerPrice": {
+      "price": "20",
+      "currency": "USD"
+    },
+    "tags": [
+      "UI design",
+      "prototyping",
+      "design systems",
+      "MCP",
+      "Claude Code",
+      "multiplayer"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.magicpatterns.com/pricing",
+    "platformsChecked": "2026-12-09",
+    "dateAdded": "2026-12-09",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-09"
   }
 ]
