@@ -328,7 +328,7 @@
   {
     "name": "Xogot",
     "url": "https://xogot.com",
-    "description": "Apple-native Godot editor for iPad, iPhone and Mac (beta). New Nov 3 2026: a built-in AI agent writes and edits code, debugs and refactors scenes directly in your Godot project, keeps running in the background with Live Activities, and supports skills and MCP. Bring your own Claude, ChatGPT, Copilot, API key or local model.",
+    "description": "Apple-native Godot editor for iPad, iPhone and Mac (beta). New Nov 3 2026: a built-in AI agent writes and edits code, debugs and refactors scenes directly in your Godot project, keeps running in the background with Live Activities, and supports skills and MCP. Bring your own Claude, ChatGPT, Copilot, API key or local model. New 9 Dec 2026: Xogot AI: Tools for Coding Agents is free and open source (MIT) for regular Godot 4.4+ on Windows and Linux, from the Godot Asset Store. The addon plus the `xo` command-line tool and bundled agent skills let Claude Code, Codex, OpenCode or Antigravity work inside the running Godot editor: inspect and change scenes, take screenshots, block out 3D levels, paint TileMaps, build menus and HUDs, make animations and use the debugger.",
     "categories": [
       "AI Coding Agents & IDEs",
       "Game Design & Narrative"
@@ -357,7 +357,7 @@
     "commercialUseNote": "Built on Godot; Xogot says you can distribute games with a runtime free from commercial redistribution restrictions.",
     "commercialUseSource": "https://xogot.com",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-10",
     "platforms": [
       "macOS",
       "iOS",
@@ -1719,7 +1719,7 @@
   {
     "name": "Claude",
     "url": "https://claude.ai",
-    "description": "Advanced AI assistant by Anthropic with strong coding capabilities and long context windows. New Nov 9 2026: Claude Fable 5.2, Anthropic's model for the hardest long-running coding work, is available to all users in the Claude apps and Claude Code and on the API, faster and cheaper than Fable 5.1 (Anthropic suggests starting with Opus 5.5 for everyday coding). New Nov 23 2026: Claude Ship (beta, Team and Enterprise plans, GitHub repos) takes a pull request through Code Review, PR Steward (fixes failing CI, merge conflicts and review comments, but doesn't merge) and Claude Approvals (approves routine changes allowed by a policy file in your repo); developers can run /ship in Claude Code.",
+    "description": "Advanced AI assistant by Anthropic with strong coding capabilities and long context windows. New Nov 9 2026: Claude Fable 5.2, Anthropic's model for the hardest long-running coding work, is available to all users in the Claude apps and Claude Code and on the API, faster and cheaper than Fable 5.1 (Anthropic suggests starting with Opus 5.5 for everyday coding). New Nov 23 2026: Claude Ship (beta, Team and Enterprise plans, GitHub repos) takes a pull request through Code Review, PR Steward (fixes failing CI, merge conflicts and review comments, but doesn't merge) and Claude Approvals (approves routine changes allowed by a policy file in your repo); developers can run /ship in Claude Code. New 9 Dec 2026: Explore (beta, web and desktop) is a page for finding artifacts people have shared and choosing Make your own to get a private copy you can change with Claude; Team and Enterprise get a company page, and anyone can browse a public page (not in the EU or UK).",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -1742,7 +1742,7 @@
       "basis": "Free tier; Pro $20/mo ($17 annual); heavy assumes Max from $100/mo",
       "checked": "2026-10-28"
     },
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-12-10",
     "platforms": [
       "Web",
       "Windows",
@@ -1967,7 +1967,7 @@
   {
     "name": "Midjourney",
     "url": "https://www.midjourney.com",
-    "description": "Leading AI image generator known for artistic, high-quality visuals through Discord. New Nov 24 2026: Niji 8, the anime model made with Spellbrush, is faster and follows prompts more closely, can draw simple comic pages, and adds an edit feature that puts a character from a reference sheet into a new scene or pose while keeping them consistent (useful for character art and portraits). Use --niji 8 in Discord or pick Niji 8 in the web version menu.",
+    "description": "Leading AI image generator known for artistic, high-quality visuals through Discord. New Nov 24 2026: Niji 8, the anime model made with Spellbrush, is faster and follows prompts more closely, can draw simple comic pages, and adds an edit feature that puts a character from a reference sheet into a new scene or pose while keeping them consistent (useful for character art and portraits). Use --niji 8 in Discord or pick Niji 8 in the web version menu. New 9 Dec 2026: V9 image models are live, with live image previews as you type, a 4K upscaler, a new edit model, better typography, and a \"thinking mode\" for longer, more complex prompts.",
     "categories": [
       "Game Art & Sprites"
     ],
@@ -1994,7 +1994,7 @@
     "commercialUseNote": "Paid-only tool. You own the assets you create; companies earning over US$1M a year need a Pro or Mega plan to own their assets.",
     "commercialUseSource": "https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-26",
+    "lastChecked": "2026-12-10",
     "platforms": [],
     "offerPrice": {
       "price": "10",
@@ -8824,5 +8824,151 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-09"
+  },
+  {
+    "name": "Ideogram",
+    "url": "https://ideogram.ai/",
+    "description": "AI image generator and editor known for accurate text and typography in images, with a web app, MCP, CLI and API. New 9 Dec 2026: Ideogram 4.6 Dev, an open-weights 9.3B model you can download and run on your own GPU (fits on one 24 GB card with the fp8 or nf4 weights; NVIDIA, AMD, Apple silicon or CPU). Describe one change in a sentence and it edits just that part while keeping the rest of the image, it also makes images from text, follows JSON prompts, and can be fine-tuned with a LoRA on your own characters or style; ComfyUI added it with open weights on launch day. Handy for iterating on key art, capsule images, character portraits and in-game posters where the lettering has to be right. The hosted Ideogram 4.6 in the app and API adds Precise Edit features that aren't in the open release.",
+    "categories": [
+      "Game Art & Sprites",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan (your images are public). Plus $20/mo billed monthly ($16/mo yearly, $24 in credits/mo); Pro $60/mo; Max $125/mo; Team $30 per user/mo; pay-as-you-go credits at 1 cent each from $10 with no subscription. API billed per image (Ideogram 4.6 from $0.008). Ideogram 4.6 Dev weights are free under Ideogram's non-commercial licence, which also allows commercial use if your (and any client's or employer's) annual revenue is under US$1M; offering it as a hosted service needs a separate agreement",
+    "offerPrice": {
+      "price": "20",
+      "currency": "USD"
+    },
+    "tags": [
+      "image generation",
+      "image editing",
+      "typography",
+      "open weights",
+      "key art",
+      "LoRA"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "CLI"
+    ],
+    "platformsSource": "https://ideogram.ai/pricing",
+    "platformsChecked": "2026-12-10",
+    "dateAdded": "2026-12-10",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-10"
+  },
+  {
+    "name": "FLUX 3.1 Video",
+    "url": "https://bfl.ai/blog/flux-3-1-video",
+    "description": "Black Forest Labs' reference-to-video model, generally available from 9 Dec 2026. Mix up to 8 references (images, video clips and audio) in one request to keep characters, products, motion, voices and music consistent, or animate a start frame, generate from text, or edit an existing clip with a prompt (swap a character, change in-scene text, reframe or relight). Clips run 5 to 20 seconds at 24 fps with synchronised audio included, from HD up to 4K across 8 aspect ratios, in a quality mode or a faster mode with the same features. BFL suggests building scenes one short shot at a time with one to three references. Useful for trailer shots, previs and storyboards where the same character needs to hold up across cuts. Use it in FLUX Studio or through the BFL API.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Pay as you go per second of output video, no subscription or seat fees; audio included and references not billed. List rates: Quality text/image-to-video $0.12/s (HD) to $0.41/s (4K), reference-to-video and edits $0.13/s to $0.44/s; Fast mode slightly cheaper ($0.10/s to $0.42/s). 50% off until 23 Dec 2026, then 25% off until 6 Jan 2027",
+    "tags": [
+      "video generation",
+      "reference-to-video",
+      "video editing",
+      "trailers",
+      "API",
+      "FLUX"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "platformsSource": "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+    "platformsChecked": "2026-12-10",
+    "dateAdded": "2026-12-10",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-10"
+  },
+  {
+    "name": "Hy3D PolyGen 3.0",
+    "url": "https://3d.hunyuan.tencent.com/",
+    "description": "Tencent Hunyuan's AI retopology model, launched 9 Dec 2026 in a Pro version and a faster Flash version. Give it a concept image or an existing high-poly sculpt or scan (GLB, OBJ or FBX) and it returns a clean, engine-ready low-poly mesh with mostly quad faces, automatic part splitting and a face count you choose (100 to 60,000), so you can make several LODs from one asset. Flash returns a result in as little as 15 seconds for trying ideas; Pro unlocks the full 4K geometric precision and 60,000-face limit in about 30 seconds. Exports FBX, OBJ and GLB. Use it in Tencent Hy 3D Studio on the web or through the Tencent Cloud API. Handy for turning AI-generated or sculpted models into game-ready props and characters without hours of manual retopology.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Tencent Cloud API (mainland China site, priced in yuan): 10 credits per Pro task and 8 per Flash task at CNY 0.12 per credit (about CNY 1.20 and 0.96 per model). New Tencent Cloud users get 500 free credits to try Hy3D. Pricing for Tencent Hy 3D Studio on the web and for regions outside China isn't clearly published",
+    "tags": [
+      "retopology",
+      "low poly",
+      "quad mesh",
+      "LOD",
+      "3D models",
+      "API"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "platformsSource": "https://cloud.tencent.com/act/pro/hy3d",
+    "platformsChecked": "2026-12-10",
+    "dateAdded": "2026-12-10",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-10"
+  },
+  {
+    "name": "Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Free, open-source (MIT) harness from the University of Hong Kong's HKUDS lab that has your coding agent turn any topic into a playable browser game whose rules teach it (sorting algorithms, music theory, courtroom evidence and more). One install adds the skills and the `ga` CLI to Codex, Claude Code, Gemini CLI, Cursor, OpenCode, GitHub Copilot and others; the skills cover design, narrative, art, audio, UI, accessibility, localisation, playtesting and release. The agent asks one round of questions, shows a style mock-up, builds from a genre template, then you playtest and revise; `ga verify` checks the game runs, newcomers understand it and the rules are right, and `ga pack` makes store media. Every game doubles as an environment for training AI agents. Released 6 Dec 2026 and picked up more than 4,500 GitHub stars in its first few days.",
+    "categories": [
+      "Game Design & Narrative",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT). Needs Node.js 20.10+ and your own coding agent and model plan",
+    "tags": [
+      "agent skills",
+      "browser games",
+      "educational games",
+      "Claude Code",
+      "Codex",
+      "open source"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/HKUDS/Game-Anything",
+    "platformsChecked": "2026-12-10",
+    "dateAdded": "2026-12-10",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-10"
+  },
+  {
+    "name": "fal MCP",
+    "url": "https://fal.ai/mcp",
+    "description": "fal's hosted MCP server, relaunched 9 Dec 2026, that connects your AI assistant or coding agent to more than 1,000 generative models on fal for images, video, audio and 3D. Sign in with your fal account in the browser (no API key); your agent can search and compare models, check the price before it runs anything, chain steps such as generate, edit, animate, upscale and add sound with up to eight jobs in parallel, and save results to your fal media library. Setup steps for ChatGPT, Claude, Claude Code, Codex, Cursor and Replit, plus a one-line installer that adds it to most coding agents on macOS and Linux. Useful when your agent is building a game and needs placeholder art, sound effects or a quick trailer shot without leaving the chat.",
+    "categories": [
+      "Agent Frameworks",
+      "Game Art & Sprites"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Connecting to the MCP server is free; every generation is billed at standard fal per-model rates from your fal credits (the agent can check the price first)",
+    "tags": [
+      "MCP",
+      "generative media",
+      "image generation",
+      "video generation",
+      "3D",
+      "Claude Code"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "platformsSource": "https://fal.ai/mcp",
+    "platformsChecked": "2026-12-10",
+    "dateAdded": "2026-12-10",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-10"
   }
 ]
