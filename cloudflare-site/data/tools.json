@@ -8970,5 +8970,155 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-10"
+  },
+  {
+    "name": "Unreal Canvas",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/getting-started-with-unreal-canvas-in-unreal-engine?application_version=5.9",
+    "description": "Epic's experimental AI asset workspace inside the Unreal Editor, shipped with Unreal Engine 5.9 on 10 Dec 2026. Generate concept art, images, 3D meshes and video from text prompts, reference images or your own scene, keep your composition and camera angle while you iterate, then drop the results straight into your project. You bring your own provider API keys (fal, Scenario, Luma and World Labs at launch, plus local models on your GPU for segmentation and depth), and you can connect Claude Code or Codex so an agent reads the canvas and does the work you describe. The same release adds Unreal Assistant (formerly Epic Developer Assistant), which connects Claude Code, Codex, Cursor or OpenCode to the editor, an always-on Unreal MCP server, expanded Python APIs, experimental web export and a new EULA that lets you share engine source publicly. Needs an NVIDIA GPU with at least 8 GB of video memory; Epic says to use caution when shipping with experimental features.",
+    "categories": [
+      "3D & Models",
+      "Game Art & Sprites"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plugin in Unreal Engine 5.9 (Unreal Engine itself is free to use, with a 5% royalty after a product's first $1M in lifetime gross revenue). Generation is billed by the providers you connect with your own API keys; Epic doesn't provide or pay for the models",
+    "tags": [
+      "Unreal Engine",
+      "asset generation",
+      "3D models",
+      "concept art",
+      "BYOK",
+      "coding agents"
+    ],
+    "platforms": [
+      "Unreal",
+      "Windows"
+    ],
+    "platformsSource": "https://dev.epicgames.com/documentation/unreal-engine/getting-started-with-unreal-canvas-in-unreal-engine?application_version=5.9",
+    "platformsChecked": "2026-12-11",
+    "dateAdded": "2026-12-11",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-11"
+  },
+  {
+    "name": "Linear Workbench",
+    "url": "https://linear.app/workbench",
+    "description": "Linear's cloud IDE for coding agents, launched 9 Dec 2026 (US time) as part of 'the new Linear'. Plan the work in Linear issues and projects, then run Linear Code (Linear's own cloud coding agent), cloud agents such as Codex, Cursor or Devin, or local agents on the subscription you already pay for, all in one place. Sessions start with the issue context, sit under their project, can be steered mid-run, and show a live preview, diffs and screenshots next to the conversation, on desktop, web or your phone. The same launch added a Review Agent that checks pull requests against your own review criteria and past product decisions, and Signals for spotting recurring customer problems; Autopilot (bug report to pull request) is listed as coming soon. Handy for small game or app teams that already track work in Linear and want their agents working from the same backlog.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Workbench is included on every plan, including Free ($0); Linear's cloud coding agent is usage-based (or bring your own API key) and the Review Agent is usage-based on Basic ($10 per user/month) and above",
+    "tags": [
+      "cloud IDE",
+      "coding agents",
+      "code review",
+      "Linear",
+      "live preview",
+      "project management"
+    ],
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows",
+      "iOS",
+      "Android"
+    ],
+    "platformsSource": "https://linear.app/download",
+    "platformsChecked": "2026-12-11",
+    "dateAdded": "2026-12-11",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-11"
+  },
+  {
+    "name": "Lumo Code",
+    "url": "https://proton.me/lumo/code",
+    "description": "Proton's open-source, privacy-first coding agent for the terminal, launched 10 Dec 2026 alongside the new Lumo API. It reads your project, edits files, runs commands and tests, and asks before doing anything risky, with Plan and Ask modes, a Ctrl+R review of every change with line comments, skills, memory and MCP connections (Slack, Jira, GitHub, Sentry and more). Use Proton's Lumo models (encrypted requests, no server logs, never used for training), connect Anthropic, OpenAI or another compatible provider, or run a local model through Ollama or LM Studio fully offline. Privacy mode swaps emails, keys and terms you choose for placeholders before a request leaves your computer, saved sessions use zero-access encryption, and every session is a signed record you can check with lumo verify. Licensed GPLv3; building from source isn't possible yet because some Proton crates aren't public, so install a release.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free, open-source (GPLv3) agent; bring an API key from a supported provider or run a local model. Lumo API access comes with Lumo Ultra (from $39.99/mo, includes $50 of API credits a month) and some Proton business plans; extra credits from $20",
+    "tags": [
+      "coding agent",
+      "CLI",
+      "open source",
+      "privacy",
+      "local models",
+      "MCP"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://proton.me/lumo/code",
+    "platformsChecked": "2026-12-11",
+    "dateAdded": "2026-12-11",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-11"
+  },
+  {
+    "name": "MiniMax Code",
+    "url": "https://code.minimax.io/",
+    "description": "MiniMax's coding agent: an MIT-licensed terminal harness (mcode) with a headless CLI for CI, TypeScript and Python SDKs and an ACP server for editors, plus a desktop app. It launched on Product Hunt on 10 Dec 2026 after MiniMax's technical report, which ran the same MiniMax M4 model through eight coding harnesses on 230 tasks and found MiniMax Code within 0.6 points of Claude Code while using 57% fewer tokens (MiniMax's own numbers). Features include sandboxed JavaScript tool batching to keep context small, plan and review modes, subagents and 24-hour background tasks, side questions while a long turn runs, plugins, hooks, remote MCP with OAuth, and the Bunny coordinator (preview) for running parallel worklines from one conversation. Sign in with a MiniMax account or bring your own OpenAI, Anthropic or Gemini-compatible key.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free, open-source (MIT) harness and app; model usage through a MiniMax account or plan, or your own OpenAI, Anthropic or Gemini-compatible API key at that provider's rates",
+    "tags": [
+      "coding agent",
+      "CLI",
+      "open source",
+      "token efficiency",
+      "SDK",
+      "MiniMax"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/MiniMax-AI/minimax-code",
+    "platformsChecked": "2026-12-11",
+    "dateAdded": "2026-12-11",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-11"
+  },
+  {
+    "name": "Kilo Desktop",
+    "url": "https://kilo.ai/desktop",
+    "description": "Kilo's desktop app for running coding agents side by side, built with Anaconda. Each task gets its own Git worktree so several agents can edit the same repo at once, a sidebar shows which session is working and which needs your approval, and a Workspace Board lets you drag sessions between columns across projects. Keep the diff beside the chat, run tests in the terminal, try changes in the built-in browser, rewind a conversation together with its file changes, and use Commit, push and PR to draft the commit message and pull request. It also runs Python notebooks and Conda environments, and local models from the Anaconda catalog or a GGUF file. Use 500+ models through Kilo Gateway, a ChatGPT, Z.ai or Kimi Code subscription, your own API key, or local models. Generally available since 17 Nov 2026; version 1.0.1 (full-window plan view, context-left meter, forking a chat) was #1 on Product Hunt on 10 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free app for macOS, Windows and Linux; use free or local models, your own API keys or a supported subscription, or pay-as-you-go Kilo credits at providers' token rates (5% card processing fee). Kilo Pass plans from $19/month add bonus credits",
+    "tags": [
+      "coding agents",
+      "desktop app",
+      "parallel agents",
+      "worktrees",
+      "local models",
+      "notebooks"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://kilo.ai/desktop",
+    "platformsChecked": "2026-12-11",
+    "dateAdded": "2026-12-11",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-11"
   }
 ]
