@@ -2464,9 +2464,15 @@
     "platformsSource": "https://www.tripo3d.ai",
     "platformsChecked": "2026-11-12",
     "deal": {
-      "label": "Black Friday deal",
+      "label": "Tripo deals",
       "brand": "Tripo",
       "items": [
+        {
+          "title": "Up to 60% off + 50,000 bonus credits",
+          "detail": "Christmas Creator Sale: up to 60% off 1-year and 2-year plans, plus up to 50,000 bonus credits. Applied automatically on Tripo's pricing page; no code needed.",
+          "starts": "2026-12-09",
+          "ends": "2026-12-26"
+        },
         {
           "title": "Annual and two-year plans",
           "detail": "Annual plans: 50% off Pro and 60% off Max, each with 1 extra month of credits. Two-year plans: 55% off Pro and 65% off Max, each with 2 extra months of credits.",
