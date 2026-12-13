@@ -1767,7 +1767,7 @@
   {
     "name": "ChatGPT",
     "url": "https://chat.openai.com",
-    "description": "OpenAI's conversational AI with code interpreter, image generation, and plugin ecosystem. New Nov 17 2026: GPT-6.2 Astra, OpenAI's frontier model for the hardest projects (OpenAI says it writes cleaner code and better frontends, especially for websites, games and 3D), and GPT-6.2 Sol, its efficient everyday model, are available to Plus, Pro, Enterprise and Edu users in ChatGPT and Codex, and in the API. New 30 Nov 2026: Codex can use a browser and desktop inside Codex Cloud to build and test features or reproduce bugs; you can try the app through a private preview link or connect over SSH.",
+    "description": "OpenAI's conversational AI with code interpreter, image generation, and plugin ecosystem. New Nov 17 2026: GPT-6.2 Astra, OpenAI's frontier model for the hardest projects (OpenAI says it writes cleaner code and better frontends, especially for websites, games and 3D), and GPT-6.2 Sol, its efficient everyday model, are available to Plus, Pro, Enterprise and Edu users in ChatGPT and Codex, and in the API. New 30 Nov 2026: Codex can use a browser and desktop inside Codex Cloud to build and test features or reproduce bugs; you can try the app through a private preview link or connect over SSH. New 11 Dec 2026: GPT-6.3 Astra, OpenAI's new flagship, is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with 3x the GPT-6.2 Astra usage on Plus, Pro and Business. It can understand audio and video you drop in, Codex gains a persistent mode for long tasks, and OpenAI says its frontends are more creative (an early tester used it to build a tool that translates game shaders from DirectX and Vulkan to Metal); API prices are unchanged.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -1792,7 +1792,7 @@
     "commercialUseNote": "OpenAI's Terms of Use say you own the output and OpenAI assigns you its rights in it.",
     "commercialUseSource": "https://openai.com/policies/row-terms-of-use/",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-02",
+    "lastChecked": "2026-12-14",
     "platforms": [
       "Web",
       "iOS",
@@ -4100,12 +4100,12 @@
   {
     "name": "Railway",
     "url": "https://railway.com",
-    "description": "Deploy backends, databases, workers and full-stack apps from a repo or Docker image, billed per second for what you use.",
+    "description": "Deploy backends, databases, workers and full-stack apps from a repo or Docker image, billed per second for what you use. New 10 Dec 2026: Railway Websites serve static sites free on every plan from Railway's own CDN (28 edge locations, no bandwidth or request metering; 25 MiB per file and 1 GiB per release), with zero-config builds for Vite, Astro, Next.js and more, pull request previews and instant rollbacks; deploy from GitHub, your coding agent or `railway up --website`. Server-rendered sites bill at normal usage rates.",
     "categories": [
       "Deploy & Hosting"
     ],
     "pricing": "freemium",
-    "pricingNote": "Free plan with $1/mo usage credit (plus a $5 30-day trial); Hobby $5/mo, Pro $20/mo",
+    "pricingNote": "Free plan with $5/mo usage credit (plus a $5 30-day trial) and free static websites; Hobby $5/mo, Pro $20/mo",
     "tags": [
       "hosting",
       "backend",
@@ -4123,7 +4123,7 @@
       "basis": "Hobby $5/mo incl. $5 usage; Pro $20/mo incl. $20 usage",
       "checked": "2026-10-28"
     },
-    "lastChecked": "2026-10-28",
+    "lastChecked": "2026-12-14",
     "platforms": [
       "Web",
       "iOS",
@@ -5355,7 +5355,7 @@
   {
     "name": "ACE Music",
     "url": "https://acemusic.ai",
-    "description": "Browser-based AI song generator from ACE Studio. Its ACE Music v1 model, which topped Artificial Analysis's blind vocal-music leaderboard ahead of Suno v6 in Nov 2026, makes full songs with vocals or instrumentals from a text description or your own lyrics, with performance cues in brackets. Songs can be converted to MIDI and split into stems for your DAW, and the open ACE-Step v1.5 model is free with unlimited generations.",
+    "description": "Browser-based AI song generator from ACE Studio. Its ACE Music v1 model, which topped Artificial Analysis's blind vocal-music leaderboard ahead of Suno v6 in Nov 2026, makes full songs with vocals or instrumentals from a text description or your own lyrics, with performance cues in brackets. Songs can be converted to MIDI and split into stems for your DAW, and the open ACE-Step v1.5 model is free with unlimited generations. New 11 Dec 2026: ACE Music v1 Flash, an open-source edition of v1 built to run on your own computer (code Apache-2.0, weights under the ACE Music v1 Flash Community License). It streams songs of up to 10 minutes faster than they play, needs from 8 GB of GPU memory (Apple silicon, NVIDIA, AMD, Vulkan or CPU), can write melody and chords in ABC notation first, and runs as a desktop app for macOS, Windows and Linux, a local web page, a command line, an HTTP API or an agent skill.",
     "categories": [
       "Audio, Music & SFX"
     ],
@@ -5375,12 +5375,17 @@
     "commercialUseNote": "ACE Music v1 songs made on a paid plan have commercial rights; free-plan v1 songs don't. ACE-Step v1.5 songs include commercial use on the free plan.",
     "commercialUseSource": "https://acemusic.ai/acemusic-v1/",
     "rightsChecked": "2026-11-12",
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-14",
     "platforms": [
-      "Web"
+      "Web",
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI",
+      "API"
     ],
-    "platformsSource": "https://acemusic.ai",
-    "platformsChecked": "2026-11-12"
+    "platformsSource": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "platformsChecked": "2026-12-14"
   },
   {
     "dateAdded": "2026-11-13",
@@ -9119,5 +9124,160 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-11"
+  },
+  {
+    "name": "Crush",
+    "url": "https://github.com/charmbracelet/crush",
+    "description": "Charm's terminal coding agent: a single small binary that runs in a full-screen TUI or headless, and works with almost any model. Pick a model from Charm's Hyper service, paste an Anthropic, OpenAI, Gemini, OpenRouter or Bedrock key, add any OpenAI- or Anthropic-compatible API, or run local models, and switch models mid-session without losing context. It keeps separate sessions per project, uses LSPs for extra code context, and adds tools through MCP servers, agent skills, hooks and plugins. Version 1.0 (released 10 Dec 2026) adds a real interactive terminal docked above the editor that the agent can drive while you watch, or hand back to you for commit messages, passwords and 2FA prompts (ctrl+t to swap); smarter compaction that keeps the recent conversation word for word; a mode picker; and a new docs site at crush.charm.land.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free, source-available (FSL-1.1-MIT); bring your own API key or local models, or use Charm's Hyper model service (subscription or prepaid)",
+    "tags": [
+      "terminal agent",
+      "TUI",
+      "CLI",
+      "multi-model",
+      "local models",
+      "MCP",
+      "LSP"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/charmbracelet/crush",
+    "platformsChecked": "2026-12-14",
+    "dateAdded": "2026-12-14",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-14"
+  },
+  {
+    "name": "Ivy by FLORA",
+    "url": "https://flora.ai/ivy",
+    "description": "FLORA's creative assistant for Mac that does the work inside the apps you already use, then lays the results out on an infinite canvas for you to compare, mark up and send back for changes. Describe what you're making, add references or circle something on screen, and Ivy opens the app, works in it and leaves each change on its own layer, so you can keep, tweak or undo it and finish by hand. It works in Figma, Photoshop, Illustrator, After Effects, Premiere Pro, DaVinci Resolve and Blender (it installs its own Blender add-on, and can block out a 3D model from a few photos or build a storyboarded scene with camera moves), plus Notion, Linear and your own MCP servers; Unity and Unreal Engine are listed as coming soon. Images, video and 3D are generated with FLORA's models. Ivy can run on the Claude or ChatGPT plan you already pay for, or on FLORA. Launched 10 Dec 2026.",
+    "categories": [
+      "Game Art & Sprites",
+      "3D & Models"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free Mac app that can run on your own Claude or ChatGPT plan (FLORA account needed); image, video and 3D generations bill from your FLORA usage pool (Free plan includes $2.50); Starter $18/seat/mo, Pro $50/seat/mo, Max $200/seat/mo",
+    "offerPrice": {
+      "price": "18",
+      "currency": "USD"
+    },
+    "tags": [
+      "creative agent",
+      "Blender",
+      "Photoshop",
+      "Figma",
+      "concept art",
+      "3D",
+      "canvas"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://flora.ai/ivy",
+    "platformsChecked": "2026-12-14",
+    "dateAdded": "2026-12-14",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-14"
+  },
+  {
+    "name": "Sonura",
+    "url": "https://sonurastudio.com/",
+    "description": "AI music studio for producers, in the browser or inside your DAW. Type an idea into Composer to get a first draft of a track in Sonura Studio, a browser-based DAW, then swap parts by describing them, add effects and automation, and fix notes in the pitch editor; parts land on the bars you name, in key, as audio or MIDI. It also makes loops, one-shots, vocals and sound effects, splits any track into stems on every plan, and the free Sonura Flow plugin brings it into Ableton Live, Logic Pro, FL Studio, Reaper and other VST3 or AU hosts on Mac and Windows. Sonura says it's built on licensed music. Sonura 1.0 (Product Hunt, 12 Dec 2026) added the new studio and a beta video maker for lyric videos and social clips.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan with daily credits (10 loops, 20 one-shots and FX, or up to 5 full tracks a day; free creations are public domain, CC0); Starter $10/mo, Pro $20/mo, Max $45/mo (less billed yearly); paid plans get exclusive commercial rights",
+    "offerPrice": {
+      "price": "10",
+      "currency": "USD"
+    },
+    "tags": [
+      "music generation",
+      "loops",
+      "sound effects",
+      "stems",
+      "DAW plugin",
+      "MIDI"
+    ],
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows"
+    ],
+    "platformsSource": "https://sonurastudio.com/",
+    "platformsChecked": "2026-12-14",
+    "dateAdded": "2026-12-14",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-14"
+  },
+  {
+    "name": "No Slop UI",
+    "url": "https://no-slop-ui.dev/",
+    "description": "Free, open-source (MIT) frontend design and UI review skill for coding agents, made to catch generic AI-built dashboards, forms and tables. It gives your agent concrete design rules and a checklist: find the user's main task, check the screen at phone, tablet and desktop widths, flag clipped content, missing states and decoration that competes with the task, then suggest the smallest useful fix with a PASS, REVISE or ESCALATE verdict. Works with Claude Code, Codex, Cursor, OpenClaw and other agents that load skills. Install with `npx skills add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui` (Node.js 22.20+) or from ClawHub. Shown on Hacker News on 12 Dec 2026.",
+    "categories": [
+      "Code Review & Testing"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); runs in the coding agent you already use",
+    "tags": [
+      "agent skills",
+      "UI review",
+      "frontend design",
+      "Claude Code",
+      "Codex",
+      "open source"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/LeoStehlik/no-slop-ui",
+    "platformsChecked": "2026-12-14",
+    "dateAdded": "2026-12-14",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-14"
+  },
+  {
+    "name": "sfx-skill",
+    "url": "https://github.com/owoevan-dev/sfx-skill",
+    "description": "Free, open-source (MIT) agent skill that designs original game sound effects the way a sound designer would, with no audio-generation model. Your coding agent builds each sound from editable layers (attack, body, low weight, tail) out of synthesis and CC0 field recordings, renders variants, levels the whole set to one loudness, makes seamless loops, and exports 48 kHz WAV files (Ogg, MP3 or FLAC with FFmpeg) plus suggested import settings for Godot, Unity, Unreal, Roblox and the web. An audition page lets you compare versions by ear, and you can hand it your own sound packs. Version 0.5.0 (11 Dec 2026) adds made-up-language character voices with timing files for dialogue. Runs locally with Python 3.10+ and NumPy; install as a Claude Code or Codex plugin or with `npx skills add owoevan-dev/sfx-skill`. The optional recordings library is a 2.9 GB download.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); runs locally in the coding agent you already use",
+    "tags": [
+      "agent skill",
+      "sound effects",
+      "open source",
+      "Godot",
+      "Unity",
+      "Claude Code"
+    ],
+    "commercialUse": "yes",
+    "commercialUseNote": "The FAQ says sounds made from synthesis, CC0 or public-domain recordings or your own files can be used for anything, including commercial games; imported recordings keep their own licence terms.",
+    "commercialUseSource": "https://github.com/owoevan-dev/sfx-skill",
+    "rightsChecked": "2026-12-14",
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/owoevan-dev/sfx-skill",
+    "platformsChecked": "2026-12-14",
+    "dateAdded": "2026-12-14",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-14"
   }
 ]
