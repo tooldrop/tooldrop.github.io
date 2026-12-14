@@ -9414,5 +9414,42 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-15"
+  },
+  {
+    "name": "Krea",
+    "url": "https://www.krea.ai",
+    "description": "Krea's AI creative studio brings image, video, 3D, lip sync and upscaling models into one workspace. Its video tool runs models including Seedance 2.5, Veo 3.1, Kling 4, Wan 3.0, MiniMax H3 Max, HappyWan and FLUX 3.1 Video, so you can run the same prompt across several models and compare the results side by side. Generate from text or animate a still image, set first and last frames to control how a shot starts and ends, and extend or merge clips into longer scenes; supported models add native audio. Separate tools cover lip sync (a portrait plus a typed script or your own recording, as a talking video) and Motion Transfer (copy the movement from a driving video onto a character); both need a paid plan. Useful for animating key art, trailer shots and character clips. Plugins bring Krea into tools such as After Effects, Premiere Pro, DaVinci Resolve and Blender, and there is an API and an MCP server.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan with 100 compute units a day, no credit card required (free video models only, no commercial licence); Basic $9/mo billed monthly ($5.25/mo billed yearly; selected video models), Pro $35/mo, Max from $70/mo; paid plans include a commercial licence",
+    "offerPrice": {
+      "price": "9",
+      "currency": "USD"
+    },
+    "tags": [
+      "video generation",
+      "image-to-video",
+      "first and last frame",
+      "lip sync",
+      "motion transfer",
+      "trailers",
+      "image generation"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "API"
+    ],
+    "platformsSource": "https://www.krea.ai/docs/changelog",
+    "platformsChecked": "2026-12-15",
+    "commercialUse": "paid",
+    "commercialUseNote": "Paid plans include a commercial licence for generated images and videos. Videos made on the free plan are for personal use.",
+    "commercialUseSource": "https://www.krea.ai/pricing",
+    "rightsChecked": "2026-12-15",
+    "dateAdded": "2026-12-15",
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-15"
   }
 ]
