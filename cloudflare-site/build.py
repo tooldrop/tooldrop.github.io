@@ -600,6 +600,17 @@ def sel_store_page():
 def sel_blender():
     return [t for t in tools if "Blender" in t.get("platforms", []) or tagged(t, "blender")]
 
+def sel_roblox():
+    """Roblox tools: match 'roblox' case-insensitively in name, description, tags, or Roblox platform."""
+    def matches(t):
+        if "Roblox" in t.get("platforms", []):
+            return True
+        if tagged(t, "Roblox"):
+            return True
+        blob = (t["name"] + " " + t.get("description", "")).lower()
+        return "roblox" in blob
+    return [t for t in tools if matches(t)]
+
 def sel_mcp():
     return [t for t in tools if tagged(t, "MCP")]
 
@@ -749,6 +760,12 @@ COMPARISONS = [
       desc="Compare AI tools that work with Unity: code assistants, 3D model generators, audio tools and testing, with pricing and free tiers.",
       cats=["3D & Models", "Game Art & Sprites", "Audio, Music & SFX"], select=sel_unity,
       intro="""Building a game in Unity? These are the AI tools in the ToolDrop directory that support Unity as a platform or are tagged with Unity integration. For 3D assets, Meshy and Tripo AI generate textured models and export to formats Unity imports, with free tiers for both. Thrixel generates structured 3D assets with labelled parts that work in Unity and Unreal. Ludo.ai covers 3D, sprites and audio for game devs and has a Unity integration. Kimi 3D Make can export to Unity format. For playtesting, Aura Autopilot is an open-source MCP that lets coding agents playtest Unity, Unreal and Godot games. OhMyGame works with Unity, Unreal, Godot and Blender. Ziva connects to Unity and Godot projects and can playtest the build. Tryll Engine is free until $200K revenue and runs on-device NPC AI for Unity and Unreal. Effigy exports to Unity format. SimplyStream's Strata can build and play Unreal projects. Prices are as listed by each vendor and can change."""),
+ dict(path="/compare/ai-tools-for-roblox/", h1="AI tools for Roblox developers",
+      title="Best AI Tools for Roblox Developers | ToolDrop",
+      desc="Compare AI tools that work with Roblox: agents for Roblox Studio, game makers and sound effects, with pricing and free tiers.",
+      cats=["AI Coding Agents & IDEs", "Game Design & Narrative", "Audio, Music & SFX"], select=sel_roblox,
+      faq_topic="Roblox",
+      intro="""Building a game on Roblox? These are the AI tools in the ToolDrop directory that mention Roblox. RoGenie is an AI agent that works inside Roblox Studio: describe a game in plain English and it plans, writes typed Luau, builds the map, UI and systems, then playtests as a player. It has a free plan (250K tokens per 5 hours) and paid plans from $5 a month. Roblox Build is Roblox's own AI game maker inside the Roblox mobile app: describe a game and a team of AI agents builds the world, assets, music, effects and logic, then you refine by chat and publish. It has free daily prompts with more credits available via Robux. Genex is a free, open-source (MIT) desktop app that makes games with AI agents in Unreal, Unity, Godot, Roblox Studio or Three.js. Awesome Game Dev Agent Skills is a free, open-source (Apache-2.0) skill pack covering 12 engines including Roblox. sfx-skill is a free, open-source (MIT) agent skill that creates sound effects with export settings for Godot, Unity, Unreal, Roblox and the web. Prices are as listed by each vendor and can change."""),
  dict(path="/compare/where-to-deploy-vibe-coded-apps/", h1="Where to deploy vibe-coded apps",
       title="Where to Deploy Vibe-Coded Apps | ToolDrop",
       desc="Compare deployment and hosting platforms for apps built with AI: Vercel, Netlify, Cloudflare Pages, Railway, Render, itch.io and more.",
@@ -814,7 +831,7 @@ COMPARISONS = [
       desc="Compare local, offline and self-hosted AI tools for indie game devs: coding models, image and 3D pipelines, voice, Godot plugins and more, with pricing.",
       cats=["AI Coding Agents & IDEs", "Game Art & Sprites", "3D & Models"], select=sel_local_offline, group_by="category",
       faq_topic="local and offline AI tools",
-      intro="""Want to run AI on your own machine, offline or on a server you host, instead of sending every prompt to a cloud account? These are the tools in the ToolDrop directory that are tagged offline, self-hosted, on-device or local model, or that clearly say they run locally. This is a different filter from the free-tools page, which is about price, not where the work runs. Ollama (MIT) runs open models on your own hardware with no subscription; optional cloud plans include Pro at $20/mo or $200/yr and Max at $100/mo. ComfyUI is a free, open-source (GPL-3.0) node-based visual AI app you can run on your own hardware; Comfy Cloud is optional (5 free Standard runs on signup, then Standard $20/mo or $16/mo billed yearly). Aider is a free, open-source (Apache-2.0) terminal coding assistant that can use local or cloud models; you pay your model provider. Godot AI Assistant Hub is a free, open-source (MIT) Godot plugin that talks to a provider you choose, including local Ollama, and does not run models itself. Effigy is a free, open-source local pipeline for textured, rigged 3D and sprite sheets. Recursive Flint is a free open-weight coding model for laptops, Hex does on-device voice dictation, and Tryll Engine runs on-device NPC AI for Unity and Unreal. The table also includes other local or self-hosted listings such as Stable Diffusion, Phonon, FireVoice, Audio Studio MCP, Lumina SFX, Animatica, Pando, SuperPlane, Open Duet, Hub, CXAgent, Hy Memory, Editroom and Torqwave. Prices are as listed by each vendor and can change."""),
+      intro="""Want to run AI on your own machine, offline or on a server you host, instead of sending every prompt to a cloud account? These are the tools in the ToolDrop directory that are tagged offline, self-hosted, on-device or local model, or that clearly say they run locally. This is a different filter from the free-tools page, which is about price, not where the work runs. Ollama (MIT) runs open models on your own hardware with no subscription; optional cloud plans include Pro at $20/mo or $200/yr and Max at $100/mo. ComfyUI is a free, open-source (GPL-3.0) node-based visual AI app you can run on your own hardware; Comfy Cloud is optional (5 free Standard runs on signup, then Standard $20/mo or $16/mo billed yearly). Aider is a free, open-source (Apache-2.0) terminal coding assistant that can use local or cloud models; you pay your model provider. Godot AI Assistant Hub is a free, open-source (MIT) Godot plugin that talks to a provider you choose, including local Ollama, and does not run models itself. Effigy is a free, open-source local pipeline for textured, rigged 3D and sprite sheets. Recursive Flint is a free open-weight coding model for laptops, Hex does on-device voice dictation, and Tryll Engine runs on-device NPC AI for Unity and Unreal. The table also includes other local or self-hosted listings such as Stable Diffusion, Phonon, FireVoice, Audio Studio MCP, Lumina SFX, Animatica, Pando, SuperPlane, Open Duet, Hub, CXAgent, Hy Memory and Editroom. Prices are as listed by each vendor and can change."""),
  dict(path="/compare/agent-skills-for-game-dev/", h1="Best agent skills for vibe coding and indie game devs",
       title="Best Agent Skills for Game Dev and Vibe Coding | ToolDrop",
       desc="Compare agent skills and skill libraries for vibe coding and indie game devs: engine, sprite, audio and launch packs, with pricing.",
@@ -881,10 +898,18 @@ def generate_faqs(ts, cp):
         pass  # custom FAQs below: generic "best free" / "cheapest" wording is misleading here
     elif free_tools or freemium_tools:
         if free_tools:
-            names = ", ".join(t["name"] for t in free_tools[:3])
+            picked = [t["name"] for t in free_tools[:3]]
+            roblox = "/ai-tools-for-roblox/" in cp["path"]
+            if roblox and len(picked) > 1:
+                names = ", ".join(picked[:-1]) + " and " + picked[-1]
+            else:
+                names = ", ".join(picked)
             answer = f"The completely free options in this comparison are {names}."
             if free_tools[0].get("pricingNote"):
-                answer += f" {free_tools[0]['name']} is {free_tools[0]['pricingNote'].split(';')[0].lower()}."
+                note = free_tools[0]['pricingNote'].split(';')[0].lower()
+                if roblox:
+                    note = note.replace("apache-2.0", "Apache 2.0")
+                answer += f" {free_tools[0]['name']} is {note}."
         else:
             names = ", ".join(t["name"] for t in freemium_tools[:3])
             answer = f"Tools with a free tier include {names}. Each has limits on the free plan, so check the vendor's site for details."
@@ -934,6 +959,8 @@ def generate_faqs(ts, cp):
         faqs.append(("Which AI tools integrate directly with Godot?", "Xogot is a Godot-based game engine with a built-in AI agent. Summer Engine is an AI-native game engine built on Godot. Ziva connects to your Godot project. Aura Autopilot lets coding agents playtest Godot games."))
     elif "/ai-tools-for-unity/" in cp["path"]:
         faqs.append(("Which AI tools integrate directly with Unity?", "Ludo.ai has a Unity integration. Tryll Engine runs on-device NPC AI for Unity. Effigy and Thrixel export to Unity format. Aura Autopilot and Ziva can playtest Unity games."))
+    elif "/ai-tools-for-roblox/" in cp["path"]:
+        faqs.append(("What are the best AI tools for Roblox?", "RoGenie is an AI agent that works inside Roblox Studio, writing Luau and playtesting your game. Roblox Build is Roblox's own AI game maker in the mobile app. Genex is an open-source desktop app that makes games for Roblox Studio and other engines."))
     elif "App Builders" in cp["cats"]:
         faqs.append(("Which app builder is best for beginners?", "For beginners, Bolt and Lovable let you describe what you want in plain English and handle the code, deployment and hosting. Both have free tiers to try before you pay."))
     elif "Game Art & Sprites" in cp["cats"]:
@@ -1065,10 +1092,89 @@ for c,i in CATS:
 # New releases
 nr = newest()
 bc, bcld = crumbs([("Home", "/"), ("New Releases", "/new-releases/")])
-page("/new-releases/", "New AI Tool Releases | ToolDrop", "The latest AI tools added to ToolDrop for vibe coders and indie game devs, newest first.",
-     f'''<section class="hero hero-small"><div class="container">{bc}<h1>🔥 New Releases</h1><p class="subtitle">The newest AI tools for vibe coders and indie game devs, most recent first.</p></div></section>
-<section class="section"><div class="container">{grid(nr, show_date=True)}</div></section>{SUBSCRIBE}''',
-     bcld + "\n" + itemlist("New AI tool releases", tl(nr)), max(t["dateAdded"] for t in nr))
+
+def _build_new_releases_page():
+    """Build the /new-releases/ page with monthly groupings and summary."""
+    from collections import OrderedDict
+    # Group tools by month (YYYY-MM)
+    by_month = OrderedDict()
+    for t in nr:
+        ym = t["dateAdded"][:7]  # YYYY-MM
+        by_month.setdefault(ym, []).append(t)
+    
+    # Find the newest dateAdded for reproducible date calculations
+    newest_date = max(t["dateAdded"] for t in nr)
+    newest_dt = parse_ymd(newest_date)
+    
+    # Count tools added in last 30 days (relative to newest dateAdded for reproducibility)
+    from datetime import timedelta
+    cutoff = newest_dt - timedelta(days=30)
+    last_30 = sum(1 for t in nr if parse_ymd(t["dateAdded"]) > cutoff)
+    
+    # Get the three newest tool names
+    newest_names = [t["name"] for t in nr[:3]]
+    if len(newest_names) == 3:
+        newest_str = f"{newest_names[0]}, {newest_names[1]} and {newest_names[2]}"
+    elif len(newest_names) == 2:
+        newest_str = f"{newest_names[0]} and {newest_names[1]}"
+    else:
+        newest_str = newest_names[0] if newest_names else ""
+    
+    # Build the summary paragraph
+    summary = (f'<p>Updated <time datetime="{newest_date}">{nicedate(newest_date)}</time>. '
+               f'ToolDrop added {last_30} tools in the last 30 days. {len(nr)} new releases listed. '
+               f'Newest: {newest_str}.</p>')
+    
+    # Build month jump list
+    jump_links = []
+    for ym in by_month.keys():
+        y, m = map(int, ym.split("-"))
+        month_name = date(y, m, 1).strftime("%b %Y")
+        jump_links.append(f'<a href="#{ym}">{month_name}</a>')
+    jump_list = '<nav class="month-jump" aria-label="Jump to month">' + " · ".join(jump_links) + '</nav>'
+    
+    # Build monthly sections
+    sections = []
+    for ym, month_tools in by_month.items():
+        y, m = map(int, ym.split("-"))
+        month_name = date(y, m, 1).strftime("%B %Y")
+        count = len(month_tools)
+        sections.append(f'<section class="section" id="{ym}"><div class="container">'
+                        f'<h2 class="section-title">{month_name} ({count} {"tool" if count == 1 else "tools"})</h2>'
+                        f'{grid(month_tools, show_date=True)}</div></section>')
+    
+    body = f'''<section class="hero hero-small"><div class="container">{bc}<h1>🔥 New Releases</h1>
+<p class="subtitle">The newest AI tools for vibe coders and indie game devs, most recent first.</p>
+{summary}
+{jump_list}
+</div></section>
+{"".join(sections)}{SUBSCRIBE}'''
+    
+    # Generate title (max 60 chars)
+    newest_month = date(int(newest_date[:4]), int(newest_date[5:7]), 1).strftime("%b %Y")
+    title = f"New AI Tools for Game Devs & Vibe Coders ({newest_month}) | ToolDrop"
+    if len(title) > 60:
+        title = f"New AI Tools for Game Devs ({newest_month}) | ToolDrop"
+    
+    # Generate description (max 160 chars)
+    desc = f"{last_30} new AI tools added in the last 30 days. Latest: {newest_month}. For indie game devs and vibe coders."
+    if len(desc) > 160:
+        desc = f"{last_30} AI tools added this month for indie game devs and vibe coders, newest first."
+    
+    # CollectionPage JSON-LD
+    collection_ld = ld({
+        "@type": "CollectionPage",
+        "name": "New AI Tool Releases",
+        "url": SITE + "/new-releases/",
+        "description": "The newest AI tools added to ToolDrop for vibe coders and indie game devs.",
+        "dateModified": newest_date,
+        "isPartOf": {"@type": "WebSite", "name": "ToolDrop", "url": SITE + "/"}
+    })
+    
+    return title, desc, body, bcld + "\n" + itemlist("New AI tool releases", tl(nr)) + "\n" + collection_ld, newest_date
+
+_nr_title, _nr_desc, _nr_body, _nr_ld, _nr_lastmod = _build_new_releases_page()
+page("/new-releases/", _nr_title, _nr_desc, _nr_body, _nr_ld, _nr_lastmod)
 
 # ---- hands-on reviews ----
 REVIEWS = [
