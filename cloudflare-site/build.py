@@ -898,10 +898,18 @@ def generate_faqs(ts, cp):
         pass  # custom FAQs below: generic "best free" / "cheapest" wording is misleading here
     elif free_tools or freemium_tools:
         if free_tools:
-            names = ", ".join(t["name"] for t in free_tools[:3])
+            picked = [t["name"] for t in free_tools[:3]]
+            roblox = "/ai-tools-for-roblox/" in cp["path"]
+            if roblox and len(picked) > 1:
+                names = ", ".join(picked[:-1]) + " and " + picked[-1]
+            else:
+                names = ", ".join(picked)
             answer = f"The completely free options in this comparison are {names}."
             if free_tools[0].get("pricingNote"):
-                answer += f" {free_tools[0]['name']} is {free_tools[0]['pricingNote'].split(';')[0].lower()}."
+                note = free_tools[0]['pricingNote'].split(';')[0].lower()
+                if roblox:
+                    note = note.replace("apache-2.0", "Apache 2.0")
+                answer += f" {free_tools[0]['name']} is {note}."
         else:
             names = ", ".join(t["name"] for t in freemium_tools[:3])
             answer = f"Tools with a free tier include {names}. Each has limits on the free plan, so check the vendor's site for details."
@@ -1103,11 +1111,6 @@ def _build_new_releases_page():
     cutoff = newest_dt - timedelta(days=30)
     last_30 = sum(1 for t in nr if parse_ymd(t["dateAdded"]) > cutoff)
     
-    # Get earliest month for the summary
-    earliest_ym = min(by_month.keys())
-    earliest_y, earliest_m = map(int, earliest_ym.split("-"))
-    earliest_month_name = date(earliest_y, earliest_m, 1).strftime("%B %Y")
-    
     # Get the three newest tool names
     newest_names = [t["name"] for t in nr[:3]]
     if len(newest_names) == 3:
@@ -1119,7 +1122,7 @@ def _build_new_releases_page():
     
     # Build the summary paragraph
     summary = (f'<p>Updated <time datetime="{newest_date}">{nicedate(newest_date)}</time>. '
-               f'ToolDrop added {last_30} tools in the last 30 days and {len(nr)} in total since {earliest_month_name}. '
+               f'ToolDrop added {last_30} tools in the last 30 days. {len(nr)} new releases listed. '
                f'Newest: {newest_str}.</p>')
     
     # Build month jump list
