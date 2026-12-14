@@ -1767,7 +1767,7 @@
   {
     "name": "ChatGPT",
     "url": "https://chat.openai.com",
-    "description": "OpenAI's conversational AI with code interpreter, image generation, and plugin ecosystem. New Nov 17 2026: GPT-6.2 Astra, OpenAI's frontier model for the hardest projects (OpenAI says it writes cleaner code and better frontends, especially for websites, games and 3D), and GPT-6.2 Sol, its efficient everyday model, are available to Plus, Pro, Enterprise and Edu users in ChatGPT and Codex, and in the API. New 30 Nov 2026: Codex can use a browser and desktop inside Codex Cloud to build and test features or reproduce bugs; you can try the app through a private preview link or connect over SSH. New 11 Dec 2026: GPT-6.3 Astra, OpenAI's new flagship, is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with 3x the GPT-6.2 Astra usage on Plus, Pro and Business. It can understand audio and video you drop in, Codex gains a persistent mode for long tasks, and OpenAI says its frontends are more creative (an early tester used it to build a tool that translates game shaders from DirectX and Vulkan to Metal); API prices are unchanged.",
+    "description": "OpenAI's conversational AI with code interpreter, image generation, and plugin ecosystem. New Nov 17 2026: GPT-6.2 Astra, OpenAI's frontier model for the hardest projects (OpenAI says it writes cleaner code and better frontends, especially for websites, games and 3D), and GPT-6.2 Sol, its efficient everyday model, are available to Plus, Pro, Enterprise and Edu users in ChatGPT and Codex, and in the API. New 30 Nov 2026: Codex can use a browser and desktop inside Codex Cloud to build and test features or reproduce bugs; you can try the app through a private preview link or connect over SSH. New 11 Dec 2026: GPT-6.3 Astra, OpenAI's new flagship, is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with 3x the GPT-6.2 Astra usage on Plus, Pro and Business. It can understand audio and video you drop in, Codex gains a persistent mode for long tasks, and OpenAI says its frontends are more creative (an early tester used it to build a tool that translates game shaders from DirectX and Vulkan to Metal); API prices are unchanged. New 14 Dec 2026: Skydive, a fast computer-use mode in the ChatGPT desktop app for macOS, lets you tell it by voice or text what to do and watch it click, type and move through your apps in real time (OpenAI says over 10x faster than ChatGPT's previous computer use), with on-screen notes and drawings; it is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users, uses your ChatGPT and Codex limits, and Windows is coming later.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -1792,7 +1792,7 @@
     "commercialUseNote": "OpenAI's Terms of Use say you own the output and OpenAI assigns you its rights in it.",
     "commercialUseSource": "https://openai.com/policies/row-terms-of-use/",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "platforms": [
       "Web",
       "iOS",
@@ -1901,12 +1901,12 @@
   {
     "name": "CodeRabbit",
     "url": "https://coderabbit.ai",
-    "description": "AI code reviewer that provides contextual feedback on pull requests with actionable suggestions. New Nov 18 2026: CodeRabbit Verify (public beta, free during the beta) tests your running app in a sandbox. Comment @coderabbitai verify on a PR and it tries the changed behaviour and posts results with screenshots and recordings; it can also draft user journeys for regression tests to run on demand or on a schedule, and hand failures to CodeRabbit Agent or your own coding agent to fix.",
+    "description": "AI code reviewer that provides contextual feedback on pull requests with actionable suggestions. New Nov 18 2026: CodeRabbit Verify (public beta, free during the beta) tests your running app in a sandbox. Comment @coderabbitai verify on a PR and it tries the changed behaviour and posts results with screenshots and recordings; it can also draft user journeys for regression tests to run on demand or on a schedule, and hand failures to CodeRabbit Agent or your own coding agent to fix. New 7 Dec 2026: the v2 review harness (on Product Hunt 14 Dec) investigates as it reviews, sending research agents through your codebase, tracing callers and dependants, and even writing Lean and TLA+ proofs to back up findings; CodeRabbit says it catches 70% more cross-file bugs than v1. New customers now pay per review instead of per seat.",
     "categories": [
       "Code Review & Testing"
     ],
     "pricing": "freemium",
-    "pricingNote": "Free for open source; Essentials $30/dev/mo monthly ($24 annual)",
+    "pricingNote": "Free for public open-source repos, plus a Free plan for limited CLI reviews of local changes; new customers pay per review: Essentials $1 per review, Advanced $3 per review (1 Carrot = $1); Enterprise custom. Existing customers keep their current plan",
     "tags": [
       "code review",
       "pull requests",
@@ -1922,7 +1922,7 @@
       "basis": "Free for open source; Essentials $30/dev/mo monthly ($24 annual)",
       "checked": "2026-10-28"
     },
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-15",
     "platforms": [
       "Web",
       "CLI",
@@ -2557,7 +2557,7 @@
   {
     "name": "Suno",
     "url": "https://suno.com",
-    "description": "AI music generator that creates full songs with vocals from text prompts. New in Oct 2026: Suno MCP (beta, early-access sign-up) lets you make, remix and cover songs from Claude, ChatGPT, Claude Code and other MCP clients, using your Suno credits. New Nov 4 2026: Pro and Premier users can start a song from a MIDI file on the Create page and prompt Suno to play the notes exactly, develop the motif or re-instrument it. New Nov 13 2026: Suno Bridge (beta), a free Mac app that works next to Ableton Live 12, makes instrument and vocal stems that fit your session's key, tempo and groove and drops them on the timeline in sync (needs Premier; each generation uses Suno credits). New Nov 17 2026: Visuals turns your songs into lyric videos, album art and clips up to 15 seconds that follow the song's structure and lip-sync to the lyrics, on web, iOS and Android. New Nov 18 2026: Suno MCP is out of beta and open to everyone on every plan, including Free, in Claude, ChatGPT, Gemini, Claude Code, Cursor and other MCP clients (no API key; songs use your plan's credits, and making Visuals from the chat needs a paid plan).",
+    "description": "AI music generator that creates full songs with vocals from text prompts. New in Oct 2026: Suno MCP (beta, early-access sign-up) lets you make, remix and cover songs from Claude, ChatGPT, Claude Code and other MCP clients, using your Suno credits. New Nov 4 2026: Pro and Premier users can start a song from a MIDI file on the Create page and prompt Suno to play the notes exactly, develop the motif or re-instrument it. New Nov 13 2026: Suno Bridge (beta), a free Mac app that works next to Ableton Live 12, makes instrument and vocal stems that fit your session's key, tempo and groove and drops them on the timeline in sync (needs Premier; each generation uses Suno credits). New Nov 17 2026: Visuals turns your songs into lyric videos, album art and clips up to 15 seconds that follow the song's structure and lip-sync to the lyrics, on web, iOS and Android. New Nov 18 2026: Suno MCP is out of beta and open to everyone on every plan, including Free, in Claude, ChatGPT, Gemini, Claude Code, Cursor and other MCP clients (no API key; songs use your plan's credits, and making Visuals from the chat needs a paid plan). New 14 Dec 2026: v6.1 and v6.1-wild models for Pro, Premier and Platinum subscribers, with clearer vocals and instruments, steadier quality through longer songs, less bleed between stems, and closer adherence to detailed prompts, MIDI and [bracketed] production cues; v6.1-wild trades some predictability for more varied melodies.",
     "categories": [
       "Audio, Music & SFX"
     ],
@@ -2595,7 +2595,7 @@
     ],
     "exportFormatsSource": "https://help.suno.com/en/articles/13926081",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-15",
     "platforms": [
       "Web",
       "iOS",
@@ -4285,7 +4285,7 @@
   {
     "name": "Kling AI",
     "url": "https://klingai.com",
-    "description": "AI video generator whose Kling 4.0 model makes native 30-second clips with up to 10 keyframes, multimodal references, stereo sound effects and multilingual lip sync. The 4.0 API opened to developers on Oct 21 2026. Good for trailers and cutscenes. New Nov 18 2026: Kling Image 4.0, its new image model, is live for all users in Kling's creative studio and via API, with native 8K output, sharper realism, text rendering of up to 2,000 characters in an image, and consistent sets of up to 10 images from one prompt (handy for storyboards and key art). New Nov 19 2026: Kling 4.0 now outputs native 4K, plus 10-bit HDR at 1080p and 4K, for richer colour in backlit, night and neon scenes; in the API HDR adds a per-second fee. New 1 Dec 2026: Dolby Vision HDR, a first for an AI video platform, is on the Premier, Ultra+ and Team plans, for brighter highlights, deeper blacks and richer colour on HDR screens (videos posted to social sites may be flattened to SDR).",
+    "description": "AI video generator whose Kling 4.0 model makes native 30-second clips with up to 10 keyframes, multimodal references, stereo sound effects and multilingual lip sync. The 4.0 API opened to developers on Oct 21 2026. Good for trailers and cutscenes. New Nov 18 2026: Kling Image 4.0, its new image model, is live for all users in Kling's creative studio and via API, with native 8K output, sharper realism, text rendering of up to 2,000 characters in an image, and consistent sets of up to 10 images from one prompt (handy for storyboards and key art). New Nov 19 2026: Kling 4.0 now outputs native 4K, plus 10-bit HDR at 1080p and 4K, for richer colour in backlit, night and neon scenes; in the API HDR adds a per-second fee. New 1 Dec 2026: Dolby Vision HDR, a first for an AI video platform, is on the Premier, Ultra+ and Team plans, for brighter highlights, deeper blacks and richer colour on HDR screens (videos posted to social sites may be flattened to SDR). New 14 Dec 2026: Kling 4.5 Preview is open to subscribers on the Kling AI website (not the app yet), with clips of up to 45 seconds generated in one go including music, multilingual vocals and lip sync, plus MCP and CLI support; API access is limited to selected enterprise customers and developers for now.",
     "categories": [
       "Video & Trailers"
     ],
@@ -4313,7 +4313,7 @@
     "commercialUseNote": "Free plan outputs can't be used commercially without written permission; paid members can use outputs commercially.",
     "commercialUseSource": "https://kling.ai/docs/user-policy",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-15",
     "platforms": [
       "Web",
       "API"
@@ -9285,5 +9285,134 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-14"
+  },
+  {
+    "name": "Voyager",
+    "url": "https://voyager.so/",
+    "description": "AI studio for video, animation, music and 3D, built around an agent you direct in chat. Describe the shot, trailer or scene you want and Voyager's desktop agent works across the leading image, video, voice, music and 3D models (Veo, Kling, Seedance, Nano Banana, ElevenLabs, Meshy, Tripo, Rodin and more) and drives your own creative apps through 100+ connectors, including Blender, Unreal Engine, DaVinci Resolve, Premiere Pro, After Effects and Ableton Live; its examples include Blender previs turned into AI video, staging a scene in Unreal and cutting a trailer in Resolve. Recurring characters, places and props are kept as Cast so they look the same from shot to shot. Agent chat can run on your existing ChatGPT or Claude subscription, and the same credits work from the web, the MCP server (ChatGPT, Claude, Claude Code, Codex), a CLI and an API, with cloud GPUs for Blender renders. Launched on Product Hunt on 14 Dec 2026 (Y Combinator).",
+    "categories": [
+      "Video & Trailers",
+      "3D & Models"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan with 1,000 credits a month (images and 3 voice generations, no video; MCP, CLI and API need a paid plan or pay-as-you-go credits); Starter $19/mo, Creator $49/mo, Ultra $149/mo, GigaMax $500/mo (15% off yearly); paid plans include commercial use rights",
+    "offerPrice": {
+      "price": "19",
+      "currency": "USD"
+    },
+    "tags": [
+      "creative agent",
+      "video generation",
+      "Blender",
+      "Unreal Engine",
+      "3D",
+      "music",
+      "MCP"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web",
+      "API"
+    ],
+    "platformsSource": "https://voyager.so/",
+    "platformsChecked": "2026-12-15",
+    "dateAdded": "2026-12-15",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-15"
+  },
+  {
+    "name": "Lumier",
+    "url": "https://lumier.ai/",
+    "description": "Agentic video studio that turns an idea typed or spoken in chat into a finished, edited video. Lumier plans the shots, generates them with models such as Veo, Kling, Seedance, Wan, MiniMax, Nano Banana, GPT Image and FLUX, adds ElevenLabs voiceover, music, sound effects and captions, then lets you ask for changes by text or voice or take over in a multitrack timeline with keyframes, transitions, J and L cuts, ducking and a mixer. Characters and products you create once stay consistent across scenes, and one cut can be reframed for film, YouTube, Instagram and TikTok. Handy for game trailers, launch videos, ads and social clips. Launched on Product Hunt on 14 Dec 2026 (Y Combinator).",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan with 100 one-time credits and 1080p export; Creator $19/mo (1,800 credits a month, premium models, watermark-free export, full commercial licence, MCP access); Studio $49/mo; Studio Max $129/mo (25% off yearly)",
+    "offerPrice": {
+      "price": "19",
+      "currency": "USD"
+    },
+    "tags": [
+      "video generation",
+      "video editor",
+      "trailers",
+      "ads",
+      "voiceover",
+      "captions"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://lumier.ai/",
+    "platformsChecked": "2026-12-15",
+    "dateAdded": "2026-12-15",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-15"
+  },
+  {
+    "name": "Google Antigravity",
+    "url": "https://antigravity.google/",
+    "description": "Google's agent platform for coding: a desktop app, CLI, IDE extensions, web app and Python SDK where you hand tasks to parallel background agents and subagents that plan, edit code, use a built-in browser to test what they build, and run scheduled automations. It runs Google's Gemini 4 models (Neon, Carbon and Hydrogen, plus an Orchestrator that pairs a planner with an executor) and, on paid plans, Claude Sonnet and Opus, with MCP servers, agent plugins and an ACP server for Xcode, JetBrains and Zed. Version 2.39 (8 Dec 2026, on Product Hunt 14 Dec) added conversation forking into the current folder or a new Git worktree and the option to bill local conversations to your own Gemini API key; 2.40 (11 Dec) added seven partner plugins.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free individual plan with a weekly agent quota (Gemini 4 Hydrogen); higher quotas and more models with a Google AI Pro or Ultra subscription; Gemini Enterprise Standard/Plus from $30/seat/mo or pay-as-you-go; optional personal Gemini API key billed at API rates",
+    "tags": [
+      "coding agent",
+      "Gemini",
+      "agent IDE",
+      "CLI",
+      "background agents",
+      "browser testing",
+      "MCP"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://antigravity.google/download",
+    "platformsChecked": "2026-12-15",
+    "dateAdded": "2026-12-15",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-15"
+  },
+  {
+    "name": "DeepSeek V4.1 Flash",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "description": "DeepSeek's fast, low-cost model for coding agents and computer use, updated on 14 Dec 2026 to DeepSeek-V4.1-Flash-1214 with open weights under the MIT licence. DeepSeek reports big jumps over the October version on agentic coding (Terminal-Bench 4.1 up from 39.2 to 61.1, measured in the Claude Code harness) and computer use, plus parallel tool calls that cut waiting time on long tasks. It has a 1M-token context window, up to 384K output tokens, thinking and non-thinking modes, image input, and OpenAI- and Anthropic-format APIs, so it drops into Claude Code, Codex, OpenCode and similar tools under the model name deepseek-flash. The weights are around 763B parameters, so self-hosting needs data-centre hardware; most people will use the API or DeepSeek's free chat app.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free open weights (MIT) and free DeepSeek chat app; API $0.30 per 1M input tokens ($0.006 cached) and $1.20 per 1M output tokens at peak times, half price off-peak",
+    "tags": [
+      "LLM",
+      "coding model",
+      "open weights",
+      "DeepSeek",
+      "1M context",
+      "computer use",
+      "API"
+    ],
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "platformsSource": "https://api-docs.deepseek.com/quick_start/pricing",
+    "platformsChecked": "2026-12-15",
+    "dateAdded": "2026-12-15",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-15"
   }
 ]
