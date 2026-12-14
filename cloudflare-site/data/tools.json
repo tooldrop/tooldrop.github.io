@@ -7068,35 +7068,6 @@
     "lastChecked": "2026-11-30"
   },
   {
-    "name": "Torqwave",
-    "url": "https://bobclawblaw.github.io/torqwave/",
-    "description": "Free, open-source (AGPL-3.0) audio editor and DAW in one for sound design, music and working to picture: spectral editing and repair, multitrack sessions, built-in synths, sampler and drum kits, a piano roll and sequencer with 1,024 factory sequences, CLAP/VST3/AU/LV2 plug-ins, video beside the sound, and a Sound Library that indexes your sound-effects folders. Offline-first with no account or telemetry. Ask Torq (experimental, off by default) turns a sentence into a plan of edits you approve first, using a language model you run yourself on any OpenAI-compatible server; Torqwave ships no model. On the Hacker News front page Nov 27 2026 (version 0.23).",
-    "categories": [
-      "Audio, Music & SFX"
-    ],
-    "pricing": "free",
-    "pricingNote": "Free and open source (AGPL-3.0); Ask Torq needs your own local model",
-    "tags": [
-      "DAW",
-      "sound design",
-      "SFX",
-      "audio editor",
-      "open source",
-      "local AI"
-    ],
-    "platforms": [
-      "macOS",
-      "Windows",
-      "Linux"
-    ],
-    "platformsSource": "https://bobclawblaw.github.io/torqwave/",
-    "platformsChecked": "2026-11-30",
-    "dateAdded": "2026-11-30",
-    "newRelease": true,
-    "affiliateUrl": "",
-    "lastChecked": "2026-11-30"
-  },
-  {
     "name": "Muse Code",
     "url": "https://dev.meta.ai/products/muse-code",
     "description": "Meta's multi-agent coding agent powered by its Muse models (Muse Spark, Muse Wonder): workers run in parallel with reviewers in the background, every action is traceable, and it installs with one command. Since Nov 20 2026 it can also make textured 3D models from text or images as a built-in tool, for games, 3D printing or 3D scenes: the faster Nano model on every plan (about 30 models per 5-hour window on Everyday Usage) and a higher-quality Pro model on higher plans. There's no built-in rigging, but Meta's guide shows prompting it to rig and animate characters with Blender, plus a sample 3D dungeon crawler project. Muse Code launched Aug 2026.",
