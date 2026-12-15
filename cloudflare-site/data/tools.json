@@ -1330,7 +1330,7 @@
   {
     "name": "Phonon",
     "url": "https://gradium.ai/phonon",
-    "description": "Gradium's open-weight text-to-speech, small enough to run offline on phones, laptops, browsers and a Raspberry Pi, with 100+ built-in voices in English, French, German, Spanish and Portuguese. Handy for in-game character voices.",
+    "description": "Gradium's open-weight text-to-speech, small enough to run offline on phones, laptops, browsers and a Raspberry Pi, with 100+ built-in voices in English, French, German, Spanish and Portuguese. Handy for in-game character voices. New 15 Dec 2026: three much smaller English models (Phonon 4.5M at 11.5 MB with 9 built-in voices, plus 6.8M and 13M that take any catalogue, designed or cloned voice from Gradium Studio), which Gradium says sound more natural than the October 31M model; Xybrid's SDK brings them to Unity, Swift, Kotlin, Flutter and Rust. The new models are CC BY-NC.",
     "categories": [
       "Voice"
     ],
@@ -1361,7 +1361,7 @@
     ],
     "exportFormatsSource": "https://gradium.ai/phonon",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-16",
     "platforms": [
       "macOS",
       "iOS",
@@ -1767,7 +1767,7 @@
   {
     "name": "ChatGPT",
     "url": "https://chat.openai.com",
-    "description": "OpenAI's conversational AI with code interpreter, image generation, and plugin ecosystem. New Nov 17 2026: GPT-6.2 Astra, OpenAI's frontier model for the hardest projects (OpenAI says it writes cleaner code and better frontends, especially for websites, games and 3D), and GPT-6.2 Sol, its efficient everyday model, are available to Plus, Pro, Enterprise and Edu users in ChatGPT and Codex, and in the API. New 30 Nov 2026: Codex can use a browser and desktop inside Codex Cloud to build and test features or reproduce bugs; you can try the app through a private preview link or connect over SSH. New 11 Dec 2026: GPT-6.3 Astra, OpenAI's new flagship, is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with 3x the GPT-6.2 Astra usage on Plus, Pro and Business. It can understand audio and video you drop in, Codex gains a persistent mode for long tasks, and OpenAI says its frontends are more creative (an early tester used it to build a tool that translates game shaders from DirectX and Vulkan to Metal); API prices are unchanged. New 14 Dec 2026: Skydive, a fast computer-use mode in the ChatGPT desktop app for macOS, lets you tell it by voice or text what to do and watch it click, type and move through your apps in real time (OpenAI says over 10x faster than ChatGPT's previous computer use), with on-screen notes and drawings; it is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users, uses your ChatGPT and Codex limits, and Windows is coming later.",
+    "description": "OpenAI's conversational AI with code interpreter, image generation, and plugin ecosystem. New Nov 17 2026: GPT-6.2 Astra, OpenAI's frontier model for the hardest projects (OpenAI says it writes cleaner code and better frontends, especially for websites, games and 3D), and GPT-6.2 Sol, its efficient everyday model, are available to Plus, Pro, Enterprise and Edu users in ChatGPT and Codex, and in the API. New 30 Nov 2026: Codex can use a browser and desktop inside Codex Cloud to build and test features or reproduce bugs; you can try the app through a private preview link or connect over SSH. New 11 Dec 2026: GPT-6.3 Astra, OpenAI's new flagship, is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with 3x the GPT-6.2 Astra usage on Plus, Pro and Business. It can understand audio and video you drop in, Codex gains a persistent mode for long tasks, and OpenAI says its frontends are more creative (an early tester used it to build a tool that translates game shaders from DirectX and Vulkan to Metal); API prices are unchanged. New 14 Dec 2026: Skydive, a fast computer-use mode in the ChatGPT desktop app for macOS, lets you tell it by voice or text what to do and watch it click, type and move through your apps in real time (OpenAI says over 10x faster than ChatGPT's previous computer use), with on-screen notes and drawings; it is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users, uses your ChatGPT and Codex limits, and Windows is coming later. New 14 Dec 2026: the separate Chat and Work tabs are merged into one conversation that switches from Instant to higher reasoning for complex tasks (file creation, the built-in browser), and ChatGPT and Codex now share one usage allowance, with Instant text chats still unlimited; rolling out on Plus, Pro and Business.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -1792,7 +1792,7 @@
     "commercialUseNote": "OpenAI's Terms of Use say you own the output and OpenAI assigns you its rights in it.",
     "commercialUseSource": "https://openai.com/policies/row-terms-of-use/",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-16",
     "platforms": [
       "Web",
       "iOS",
@@ -9328,7 +9328,7 @@
   {
     "name": "Google Antigravity",
     "url": "https://antigravity.google/",
-    "description": "Google's agent platform for coding: a desktop app, CLI, IDE extensions, web app and Python SDK where you hand tasks to parallel background agents and subagents that plan, edit code, use a built-in browser to test what they build, and run scheduled automations. It runs Google's Gemini 4 models (Neon, Carbon and Hydrogen, plus an Orchestrator that pairs a planner with an executor) and, on paid plans, Claude Sonnet and Opus, with MCP servers, agent plugins and an ACP server for Xcode, JetBrains and Zed. Version 2.39 (8 Dec 2026, on Product Hunt 14 Dec) added conversation forking into the current folder or a new Git worktree and the option to bill local conversations to your own Gemini API key; 2.40 (11 Dec) added seven partner plugins.",
+    "description": "Google's agent platform for coding: a desktop app, CLI, IDE extensions, web app and Python SDK where you hand tasks to parallel background agents and subagents that plan, edit code, use a built-in browser to test what they build, and run scheduled automations. It runs Google's Gemini 4 models (Neon, Carbon and Hydrogen, plus an Orchestrator that pairs a planner with an executor) and, on paid plans, Claude Sonnet and Opus, with MCP servers, agent plugins and an ACP server for Xcode, JetBrains and Zed. Version 2.39 (8 Dec 2026, on Product Hunt 14 Dec) added conversation forking into the current folder or a new Git worktree and the option to bill local conversations to your own Gemini API key; 2.40 (11 Dec) added seven partner plugins. Version 2.41 (15 Dec) added manual plan and quota refresh, a browser launcher in the Overview panel and four more partner plugins, and 2.40.1 and 2.41.1 cut the excessive background disk writes some users reported.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -9355,7 +9355,7 @@
     "dateAdded": "2026-12-15",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-12-15"
+    "lastChecked": "2026-12-16"
   },
   {
     "name": "DeepSeek V4.1 Flash",
@@ -9422,5 +9422,128 @@
     "dateAdded": "2026-12-15",
     "affiliateUrl": "",
     "lastChecked": "2026-12-15"
+  },
+  {
+    "name": "Google Flow Music",
+    "url": "https://www.flowmusic.app/",
+    "description": "Google's AI music studio (formerly ProducerAI): chat with a producer agent to create full-length songs, then edit any part, swapping genre, voice, language or lyrics, splitting tracks into stems and adding tape warmth, reverb or drive in chat. You can bring in a voice memo or guitar loop to build around, turn tracks into music videos with Veo, and vibe-code Spaces such as custom instruments and plugins. New 15 Dec 2026: Google DeepMind's Lyria 4 model, which plans a song outline (sections, BPM, instruments, lyrics) before generating 48 kHz tracks from 45 seconds to five minutes, takes your own recordings or a hummed melody as a reference, and lets you rework a single section, swap or isolate one stem, or translate lyrics while keeping the melody. Handy for game soundtracks, menu themes and trailer music. Lyria 4 is also in the Gemini API and Google AI Studio, and every output carries a SynthID watermark.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan with daily top-up credits and all core features (18+, supported regions); Starter $8/mo ($6/mo billed yearly, 3,000 credits, about 600 songs), Plus $24/mo, Member $64/mo; included with Google AI Plus, Pro and Ultra. Lyria 4 in the Gemini API is $0.10 per song (no free API tier)",
+    "offerPrice": {
+      "price": "8",
+      "currency": "USD"
+    },
+    "tags": [
+      "music generation",
+      "Lyria 4",
+      "stems",
+      "soundtracks",
+      "song editing",
+      "Google"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "platformsSource": "https://www.flowmusic.app/",
+    "platformsChecked": "2026-12-16",
+    "dateAdded": "2026-12-16",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-16"
+  },
+  {
+    "name": "Dust",
+    "url": "https://sandflow.ai/dust/",
+    "description": "Small open-weight models from Sandflow (2B, 4B and 9B parameters) that turn a few images or a sentence into a 3D asset written as code: a short Python program in Sandflow's Sand3D language, running on Blender, with named parts, real dimensions and how they attach. Change a number and re-run to get a variant, or give a bounding box and most assets land within 10% of the size you asked for. It handles hard-surface props, organic assets such as plants, rocks and terrain, and CAD parts (not creatures, animals or people), and exports to GLB via a ComfyUI node. Released 15 Dec 2026 as research models; Sandflow reports the 9B matching much larger closed models on its 3DCodeBench results. The 2B and 4B run on a 24 GB GPU, the 9B on 40 GB. Comes with the open Sand3D library of 116,000+ asset programs.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free open weights on Hugging Face under CC BY-NC 4.0 (non-commercial); Sand3D library Apache 2.0, datasets CC BY 4.0",
+    "tags": [
+      "3D generation",
+      "open weights",
+      "3D as code",
+      "Blender",
+      "game props",
+      "ComfyUI",
+      "local model"
+    ],
+    "commercialUse": "limited",
+    "commercialUseNote": "The Dust model weights are licensed CC BY-NC 4.0 (non-commercial). The Sand3D library is Apache 2.0 and its datasets CC BY 4.0.",
+    "commercialUseSource": "https://sandflow.ai/press/dust-9b/",
+    "rightsChecked": "2026-12-16",
+    "dateAdded": "2026-12-16",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-16"
+  },
+  {
+    "name": "Sakana Code",
+    "url": "https://sakana.ai/code/",
+    "description": "Sakana AI's open-source coding agent, released 15 Dec 2026 as a macOS desktop app and a CLI for macOS and Linux. Describe a task and it reads your code and reference files, previews the changes, and runs commands with your permission under three modes (Read Only, Workspace Write with sandboxed shell commands by default, or Full Access); it also turns documents, datasets and spreadsheets into cited reports with charts. It is tuned for Sakana's Fugu Max v2, an orchestration model that routes each step to a pool of expert models from different providers, and Sakana reports top-tier Terminal-Bench results at much lower cost than rivals. The core engine (Rust) and CLI are Apache 2.0, and the control loop, tools, middleware and prompts can be swapped or rewritten as plugins, including WebAssembly middleware. Currently supports Fugu Max and Namazu only; no Windows version yet.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "App and CLI free and open source (Apache 2.0); model use is pay-as-you-go on the Sakana API Platform, Fugu Max v2 $1.00 per 1M input tokens, $4.50 per 1M output, $0.10 cached; $10 launch credit for the first 5,000 eligible accounts until 31 Jan 2027",
+    "tags": [
+      "coding agent",
+      "open source",
+      "CLI",
+      "desktop app",
+      "Fugu",
+      "model orchestration"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://sakana.ai/code/",
+    "platformsChecked": "2026-12-16",
+    "dateAdded": "2026-12-16",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-16"
+  },
+  {
+    "name": "PixVerse",
+    "url": "https://pixverse.ai/",
+    "description": "AI video generator with its own model family, launched V7 on 15 Dec 2026, which PixVerse says ranks first for text-to-video and joint first for image-to-video on the Artificial Analysis leaderboard. V7 can generate up to 60 seconds of continuous video with native, multilingual audio in one pass (beta), up to 40 shots and 2K output, keeping characters, settings, lighting and camera logic consistent. You can place cuts, actions, dialogue, music and effects with timestamps in the prompt at 0.1-second precision, and steer a clip with up to 50 images, 5 video clips and 5 audio clips as references. Styles range from cel animation to 3D CG, so it suits game trailers, cutscenes and social clips. Paid plans also include other video models such as Seedance, Kling, Wan and MiniMax, plus image models. On the web, iOS and Android apps and the PixVerse API.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free Basic plan with 60 starting credits and 30 daily credits (up to 540p, watermarked); Standard $10/mo ($8/mo billed yearly, 1,200 credits, 720p, watermark-free), Pro $30/mo, Premium $60/mo, Ultra $249/mo; paid plans include free V7 generations; Enterprise API from $100",
+    "offerPrice": {
+      "price": "10",
+      "currency": "USD"
+    },
+    "tags": [
+      "video generation",
+      "image-to-video",
+      "native audio",
+      "trailers",
+      "animation",
+      "API"
+    ],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "API"
+    ],
+    "platformsSource": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+    "platformsChecked": "2026-12-16",
+    "dateAdded": "2026-12-16",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-16"
   }
 ]
