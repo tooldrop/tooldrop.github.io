@@ -724,6 +724,7 @@ COMPARISONS = [
       title="Best AI 3D Model Generators for Indie Game Devs | ToolDrop",
       desc="Compare AI 3D model generators for games: text-to-3D and image-to-3D tools, what each does, pricing and free tiers, side by side.",
       cats=["3D & Models"], select=sel_3d,
+      order_note="Tools are grouped, not ranked: within each group, order isn't a judgement of quality.",
       intro="""Need props, characters or environments for your game without modelling every one by hand? These are the AI 3D tools in the ToolDrop directory, with dedicated text-to-3D and image-to-3D generators listed first. Meshy (free tier, Pro from $20/mo) and Tripo AI (free tier, Professional from $20/mo) turn text prompts or images into 3D models. Meshy outputs textured, print-ready models. Tripo AI exports GLB, FBX and OBJ for Unity, Unreal, Godot and Blender, and has an API. Kaedim (from $15/mo) converts 2D images into production-ready 3D models for games. Thrixel generates structured assets with labelled parts and works from coding agents like Claude Code, Codex and Cursor as well as the browser, though its pricing isn't published. Ludo.ai (free credits to start, Indie from $15/mo billed annually) covers 3D models alongside sprites, audio and video. Spline AI (free tier, Pro from $7/mo) is a 3D design tool aimed at interactive web experiences, and Luma AI (free tier) does photorealistic video, image and 3D generation. Prices are as listed by each vendor, in USD, and can change, so check before you commit."""),
  dict(path="/compare/ai-voice-generators-for-games/", h1="Best AI voice generators for game characters and voiceover",
       title="Best AI Voice Generators for Games & Voiceover | ToolDrop",
@@ -1289,12 +1290,13 @@ for cp in COMPARISONS:
     faq_section = faq_html(faqs) if faqs else ""
     faq_ld = faqpage_ld(faqs) if faqs else ""
     glance = at_a_glance(ts)
+    order_note = f'<p class="muted">{e(cp["order_note"])}</p>\n' if cp.get("order_note") else ""
     body = f'''<section class="hero hero-small"><div class="container">{bc}<h1>{e(cp["h1"])}</h1></div></section>
 <section class="section"><div class="container prose prose-wide"><p>{e(cp["intro"])}</p>
 <p><strong>At a glance:</strong> {e(glance)}</p>
 <p class="muted">Prices and details come from the ToolDrop directory and are as listed by each vendor. They can change, so check each tool's site.</p></div></section>
 <section class="section"><div class="container"><h2 class="section-title">Side by side <span class="count-pill">{len(ts)} tools</span></h2>
-{tables}</div></section>
+{order_note}{tables}</div></section>
 <section class="section"><div class="container prose prose-wide"><h2 class="section-title">How to choose</h2>
 {how_to_choose(ts)}
 <p>Related categories: {rel_cats}</p></div></section>
