@@ -9480,7 +9480,7 @@
       "ComfyUI",
       "local model"
     ],
-    "commercialUse": "limited",
+    "commercialUse": "no",
     "commercialUseNote": "The Dust model weights are licensed CC BY-NC 4.0 (non-commercial). The Sand3D library is Apache 2.0 and its datasets CC BY 4.0.",
     "commercialUseSource": "https://sandflow.ai/press/dust-9b/",
     "rightsChecked": "2026-12-16",
