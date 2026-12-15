@@ -2230,7 +2230,7 @@
   {
     "name": "Meshy",
     "url": "https://www.meshy.ai",
-    "description": "AI 3D model generator that creates textured, print-ready models from text prompts or images. New Nov 3 2026: Meshy N1, its first native 3D texturing model, paints textures directly in 3D for cleaner results with fewer projection seams, in about 14 seconds; multi-view texture references for subscribers.",
+    "description": "AI 3D model generator that creates textured, print-ready models from text prompts or images. New Nov 3 2026: Meshy N1, its first native 3D texturing model, paints textures directly in 3D for cleaner results with fewer projection seams, in about 14 seconds; multi-view texture references for subscribers. New 27 Nov 2026: Meshy 7.5, which can output a full-detail high-poly mesh and a baked, game-ready low-poly mesh (about 50x fewer polygons) in one generation with Add Low-Poly.",
     "categories": [
       "3D & Models"
     ],
@@ -2268,7 +2268,7 @@
     ],
     "exportFormatsSource": "https://www.meshy.ai/pricing",
     "rightsChecked": "2026-11-11",
-    "lastChecked": "2026-11-20",
+    "lastChecked": "2026-12-16",
     "platforms": [
       "Web",
       "API",
@@ -2287,6 +2287,12 @@
           "title": "70% off the first month",
           "detail": "For new customers on Pro, Premium or Ultra monthly plans.",
           "code": "XMASGIFT70",
+          "ends": "2026-12-31"
+        },
+        {
+          "title": "70% off monthly Pro, Premium and Ultra",
+          "code": "MESHY75NEW",
+          "starts": "2026-12-10",
           "ends": "2026-12-31"
         },
         {
