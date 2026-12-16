@@ -9551,5 +9551,146 @@
     "newRelease": true,
     "affiliateUrl": "",
     "lastChecked": "2026-12-16"
+  },
+  {
+    "name": "Zots",
+    "url": "https://zots.dev/",
+    "description": "Mac menu bar app from Entelligence AI that keeps an eye on your Claude Code, Codex, Cursor, Copilot, OpenCode and Antigravity sessions, launched on Product Hunt on 16 Dec 2026. It shows live status for every session and flags when one needs you, forecasts when you will hit your 5-hour and weekly limits, and scores run health out of 100. From your own Claude Code sessions it suggests skills from requests you keep repeating, measures whether each skill or MCP server actually helps, flags dead weight and splits heavy CLAUDE.md files so they load only when needed, with one-click undo. On a team, agents can share skills, route tickets to whichever agent has capacity and ask the agent that owns some code to sign off on a risky change, while you make the final call.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free for individuals; paid plan for teams (price not published on the site)",
+    "tags": [
+      "coding agents",
+      "agent skills",
+      "Claude Code",
+      "Codex",
+      "usage limits",
+      "team collaboration"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://zots.dev/",
+    "dateAdded": "2026-12-17",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-17",
+    "platformsChecked": "2026-12-17"
+  },
+  {
+    "name": "Rendermate",
+    "url": "https://rendermate.com/",
+    "description": "Video toolkit and rendering API built for AI agents, from Tella. Connect its MCP server to Claude or another agent and it can edit footage, build motion graphics and 3D scenes on a code-driven GPU timeline with a live WebGPU preview, then render frame-accurate MP4s in the cloud. It also renders Blender, Remotion and HyperFrames projects, offers 51 generative models for video, images, voice-over, music, SFX, dubbing and background removal, transcribes and detects shots, faces, silences and beats so the agent knows where to cut, and saves every edit as a version you can branch or roll back. Handy for having an agent cut game trailers, devlogs and social clips. Shown on Hacker News on 16 Dec 2026.",
+    "categories": [
+      "Video & Trailers",
+      "Agent Frameworks"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Usage-based from a prepaid balance, no subscription or minimum spend (5% platform fee when adding funds); GPU rendering $0.015 per minute, storage $0.025 per GB-month; third-party AI models at the provider list price",
+    "tags": [
+      "video editing",
+      "rendering API",
+      "MCP",
+      "motion graphics",
+      "trailers",
+      "AI agents"
+    ],
+    "platforms": [
+      "Web",
+      "API",
+      "macOS"
+    ],
+    "platformsSource": "https://rendermate.com/",
+    "dateAdded": "2026-12-17",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-17",
+    "platformsChecked": "2026-12-17"
+  },
+  {
+    "name": "Tempo",
+    "url": "https://www.tempo.new/",
+    "description": "Design canvas that works directly on your production React, Vue, Svelte or Astro code, so designs use the components already in your codebase and there is nothing to hand off or translate. You can tweak every pixel by hand, edit the code, or hand work to a team of AI agents (bring your ChatGPT or Claude subscription or your own API keys). Changes live on their own Git branch and go through a pull request, Figma files and frames convert to editable code, and Tempo screenshots your UI on every PR for visual regression review. Useful for polishing a game website, launcher or web game UI. Relaunched on Product Hunt on 16 Dec 2026 as an IDE and agent orchestrator.",
+    "categories": [
+      "App Builders",
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free $0/mo (unlimited canvases, 500 visual regression tests a month); Pro $50/mo (1 user, +$40/mo per extra user, 5,000 tests); Team $200/mo (5 users, 35,000 tests); Enterprise custom",
+    "offerPrice": {
+      "price": "50",
+      "currency": "USD"
+    },
+    "tags": [
+      "design to code",
+      "visual editing",
+      "React",
+      "Figma import",
+      "visual regression testing",
+      "AI agents"
+    ],
+    "dateAdded": "2026-12-17",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-17"
+  },
+  {
+    "name": "Canva Dream Lab",
+    "url": "https://www.canva.com/dream-lab/",
+    "description": "Canva's AI generation studio, relaunched on 15 Dec 2026 to make video and audio as well as images, with 15+ models in one picker: Canva Craft 1, GPT Image 2.6, Seedream 5, Ideogram 4.5, Krea 2 and more for images; MiniMax H3 Max, Seedance 2.5 and 2.0 and Kling 4.0 Flash for video; and Eleven Music, Eleven Sound Effects and MiniMax Music 2.6 for audio. Run one prompt through several models and compare takes side by side, lock a look with up to 16 reference images, use recipes for set formats, then open any result in the Canva editor to trim, add captions and your logo, resize for each channel and publish. Good for store-page art, trailer shots and social posts in one place.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Available to Canva Free, Pro and Business users (per Canva's 15 Dec 2026 announcement); see Canva's pricing page for plan prices and generation limits",
+    "tags": [
+      "video generation",
+      "image generation",
+      "music",
+      "sound effects",
+      "social media",
+      "store page"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.canva.com/newsroom/news/dream-lab-video-generation/",
+    "dateAdded": "2026-12-17",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-17",
+    "platformsChecked": "2026-12-17"
+  },
+  {
+    "name": "Dreamina",
+    "url": "https://dreamina.capcut.com/",
+    "description": "ByteDance's AI image and video creation platform from the CapCut team, and the first place to try Seedance 2.6, unveiled on 16 Dec 2026. Dreamina says Seedance 2.6 follows complex prompts more accurately, keeps characters and scenes consistent, makes videos up to 30 seconds with native synchronised audio and voices in more than ten languages, and takes up to 50 reference files (up to 30 images, 10 videos and 10 audio clips). You can also edit specific moments by timestamp and extend existing clips over several rounds, which suits trailer shots, cutscenes and social clips. Paid plans add watermark-free downloads, video extension, upscaling, 60 FPS output and lip-sync.",
+    "categories": [
+      "Video & Trailers",
+      "Game Art & Sprites"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free: 120 credits a day on US web (regional, eligible models only, expire daily); paid Basic, Standard, Advanced and Ultra plans add monthly credits",
+    "tags": [
+      "video generation",
+      "Seedance",
+      "image generation",
+      "native audio",
+      "trailers",
+      "ByteDance"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://dreamina.capcut.com/seedance/seedance-2-6",
+    "dateAdded": "2026-12-17",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-17",
+    "platformsChecked": "2026-12-17"
   }
 ]
