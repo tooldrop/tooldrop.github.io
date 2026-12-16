@@ -2291,6 +2291,7 @@
         },
         {
           "title": "70% off monthly Pro, Premium and Ultra",
+          "detail": "For new customers only.",
           "code": "MESHY75NEW",
           "starts": "2026-12-10",
           "ends": "2026-12-31"
@@ -2695,7 +2696,7 @@
   {
     "name": "ElevenLabs",
     "url": "https://elevenlabs.io",
-    "description": "Industry-leading AI voice synthesis with realistic speech, voice cloning, and music generation. New in Oct 2026: Eleven Realtime speech-to-speech models (v1 Mini and v1 Max, 90+ languages) for low-latency voice agents and interactive characters, via an OpenAI-compatible Realtime API. New Nov 2 2026: SFX v3 sound effects model in the API (eleven_text_to_sound_v3), which follows multi-part prompts more closely and handles vocals and music better.",
+    "description": "Industry-leading AI voice synthesis with realistic speech, voice cloning, and music generation. New in Oct 2026: Eleven Realtime speech-to-speech models (v1 Mini and v1 Max, 90+ languages) for low-latency voice agents and interactive characters, via an OpenAI-compatible Realtime API. New Nov 2 2026: SFX v3 sound effects model in the API (eleven_text_to_sound_v3), which follows multi-part prompts more closely and handles vocals and music better. New 15 Dec 2026: Eleven Dubbing v2.5, which ElevenLabs calls the first dubbing model that can sing, keeps the original speaker's emotion and performance across 90+ languages and dubs full-mix songs without stem separation, also via the Dubbing API.",
     "categories": [
       "Voice"
     ],
@@ -2741,7 +2742,7 @@
         }
       ]
     },
-    "lastChecked": "2026-11-24",
+    "lastChecked": "2026-12-17",
     "platforms": [
       "Web",
       "iOS",
