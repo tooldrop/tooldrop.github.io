@@ -3564,7 +3564,7 @@
   {
     "name": "OpenCode",
     "url": "https://opencode.ai",
-    "description": "Open-source AI coding agent that works in your terminal, desktop app or IDE, with free models included or any provider's models. New Nov 16 2026: OpenCode Browse (free, MIT), an MCP server plus Chromium extension that lets OpenCode, Claude Code, Cursor, Codex and other MCP clients use your real browser with your tabs and logins. Agent tabs open in the background, and it hands the tab back to you for a login, 2FA or payment. New Nov 23 2026 (v2.4.0): a built-in desktop browser that imports your sign-ins, history and Chrome or Edge extensions so the agent can read and drive the same signed-in pages; Automations, where the agent runs a prompt, script or shell command on a timer, cron schedule or MCP event (manage with /automation); and a generate_video tool when a connected provider has a video model. New Nov 28 2026: free OpenCode app for iPhone and iPad (an Android app is also out), a companion to OpenCode on your computer or server for browsing sessions, sending prompts and answering permission requests from your phone.",
+    "description": "Open-source AI coding agent that works in your terminal, desktop app or IDE, with free models included or any provider's models. New Nov 16 2026: OpenCode Browse (free, MIT), an MCP server plus Chromium extension that lets OpenCode, Claude Code, Cursor, Codex and other MCP clients use your real browser with your tabs and logins. Agent tabs open in the background, and it hands the tab back to you for a login, 2FA or payment. New Nov 23 2026 (v2.4.0): a built-in desktop browser that imports your sign-ins, history and Chrome or Edge extensions so the agent can read and drive the same signed-in pages; Automations, where the agent runs a prompt, script or shell command on a timer, cron schedule or MCP event (manage with /automation); and a generate_video tool when a connected provider has a video model. New Nov 28 2026: free OpenCode app for iPhone and iPad (an Android app is also out), a companion to OpenCode on your computer or server for browsing sessions, sending prompts and answering permission requests from your phone. New Dec 17 2026: v2.6.0 drops Electron for a native Rust app built on Rune (up to 100x faster and up to 40% smaller installers), with the same app in your browser, experimental plain-JavaScript GUI plugins, an automations workbench and two levels of subagents by default.",
     "categories": [
       "AI Coding Agents & IDEs"
     ],
@@ -3589,7 +3589,7 @@
       "basis": "Open source; free models included, or pay your own model provider",
       "checked": "2026-10-28"
     },
-    "lastChecked": "2026-11-30",
+    "lastChecked": "2026-12-18",
     "platforms": [
       "Windows",
       "macOS",
@@ -6980,7 +6980,7 @@
   {
     "name": "QA.tech",
     "url": "https://qa.tech",
-    "description": "AI QA agents that explore your web or mobile app like a real user, write and run end-to-end tests from plain-language goals (no scripts or selectors) and test every pull request before merge, with screenshots, logs and the agent's reasoning on failures. New Nov 26 2026: QA.tech MCP gives Claude Code, Cursor or Codex an external QA agent from inside the IDE: it maps your app, tests what each change affects, and your coding agent reads the results and fixes what broke. Works with any MCP client.",
+    "description": "AI QA agents that explore your web or mobile app like a real user, write and run end-to-end tests from plain-language goals (no scripts or selectors) and test every pull request before merge, with screenshots, logs and the agent's reasoning on failures. New Nov 26 2026: QA.tech MCP gives Claude Code, Cursor or Codex an external QA agent from inside the IDE: it maps your app, tests what each change affects, and your coding agent reads the results and fixes what broke. Works with any MCP client. New Dec 17 2026: Bug Scouts sends a swarm of agents to map every page, flow and action of your web app into a live knowledge graph, then runs real browser tests where things are most likely to break; separate agents reproduce each bug so your coding agent can pull the map and verified bugs over MCP and fix them.",
     "categories": [
       "Code Review & Testing"
     ],
@@ -7011,7 +7011,7 @@
       "basis": "Free trial 10 credits; Starter $89/mo (Growth custom)",
       "checked": "2026-11-27"
     },
-    "lastChecked": "2026-11-27"
+    "lastChecked": "2026-12-18"
   },
   {
     "name": "Contral",
@@ -7942,7 +7942,7 @@
   {
     "name": "Gemini 4 Live",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-    "description": "Google's new real-time voice model for building talking assistants, companions and NPC-style voice agents with the Gemini Live API. Released 2 Dec 2026, it cuts time to first audio by over 3x versus Gemini 3.8 Live (Google quotes 0.39 seconds), adds an optional high thinking level for multi-step tasks and tool calls, 2,000+ preset voices, custom voice replication (Tier 3 API projects only, with consent checks) and proactive video, where it watches a live camera or screen feed and speaks up when something changes. A sibling model, Gemini 4 Live Translate, does live speech translation across 70+ languages. In preview in Google AI Studio, the Gemini Live API and Antigravity (where it powers hands-free voice mode); all output carries a SynthID watermark.",
+    "description": "Google's new real-time voice model for building talking assistants, companions and NPC-style voice agents with the Gemini Live API. Released 2 Dec 2026, it cuts time to first audio by over 3x versus Gemini 3.8 Live (Google quotes 0.39 seconds), adds an optional high thinking level for multi-step tasks and tool calls, 2,000+ preset voices, custom voice replication (Tier 3 API projects only, with consent checks) and proactive video, where it watches a live camera or screen feed and speaks up when something changes. A sibling model, Gemini 4 Live Translate, does live speech translation across 70+ languages. In preview in Google AI Studio, the Gemini Live API and Antigravity (where it powers hands-free voice mode); all output carries a SynthID watermark. New Dec 16 2026: Google announced Gemini Live 1 (its next production real-time dialogue model, 70+ languages and 2,000+ voices) and Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at the same time; both can be tried in Google AI Studio.",
     "categories": [
       "Voice"
     ],
@@ -7965,7 +7965,7 @@
     "dateAdded": "2026-12-03",
     "newRelease": true,
     "affiliateUrl": "",
-    "lastChecked": "2026-12-03"
+    "lastChecked": "2026-12-18"
   },
   {
     "name": "Ming-Image-0.2-Design-Layer",
@@ -9693,5 +9693,146 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-17",
     "platformsChecked": "2026-12-17"
+  },
+  {
+    "name": "Clueso",
+    "url": "https://www.clueso.io/",
+    "description": "YC-backed AI video editor that turns raw screen recordings into polished product videos and step-by-step articles. The new Clueso AI, launched on Product Hunt on 17 Dec 2026, lets you edit any video by chatting: it brings script, voiceover, image and motion models into one editor, resolves your team's review comments and keeps videos on brand. Handy for devlogs, feature walkthroughs, tutorials and store-page clips. Also has an MCP server.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free: 1 user, 10 mins of video exports a month, 1,000 one-time AI credits, 1080p; Solo $30/mo and Business $75/mo billed yearly; Enterprise custom",
+    "tags": [
+      "video editing",
+      "screen recording",
+      "AI voiceover",
+      "product videos",
+      "tutorials",
+      "MCP"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.clueso.io/pricing",
+    "dateAdded": "2026-12-18",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-18",
+    "platformsChecked": "2026-12-18"
+  },
+  {
+    "name": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/solutions/engineering",
+    "description": "Perplexity's new coding agent, launched 17 Dec 2026. It orchestrates frontier models from Anthropic, OpenAI, Google and xAI plus open-weight models from one workspace, can switch models between messages without losing a task's history, and runs tasks on your laptop, a workstation, a remote Linux box or a GPU server. Persistent Teammates take standing assignments in Perplexity or Slack and ask for approval before consequential actions. You can import chats, skills and remote MCP servers from Claude Code or Codex.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Included for Perplexity Pro and Max subscribers at launch",
+    "tags": [
+      "coding agent",
+      "multi-model",
+      "CLI",
+      "remote machines",
+      "Slack",
+      "MCP"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "platformsSource": "https://www.unite.ai/perplexity-launches-multi-model-coding-agent-for-engineers/",
+    "dateAdded": "2026-12-18",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-18",
+    "platformsChecked": "2026-12-18"
+  },
+  {
+    "name": "Muse Realtime Voice",
+    "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+    "description": "Meta's speech-to-speech voice model, now on the Meta Model API (17 Dec 2026). Built for low-latency conversation in agentic settings: it keeps talking while delegating lookups, reasoning and actions to the agent you already run, or to a Muse model you give your tools. Choose from 200+ voices in 11 languages, steer the persona and set the reply delay (200 to 1,000 ms). Sessions run up to 60 minutes. Useful for voiced NPCs, in-game companions and voice-driven prototypes.",
+    "categories": [
+      "Voice",
+      "Agent Frameworks"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Usage-based: $0.02 per minute of session time plus reasoning tokens from delegation, metered per second",
+    "tags": [
+      "speech-to-speech",
+      "voice agents",
+      "realtime",
+      "API",
+      "Meta",
+      "NPC voices"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "platformsSource": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+    "dateAdded": "2026-12-18",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-18",
+    "platformsChecked": "2026-12-18"
+  },
+  {
+    "name": "Mistral 5 Flash & Nano",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "description": "Mistral's new open-weight model family, previewed 17 Dec 2026 and built with NVIDIA. Mistral 5 Flash (422B, 24B active) is pitched as matching the latest DeepSeek, GLM and Qwen models at a smaller size; Mistral 5 Nano (95B, 7B active) runs on a single NVIDIA Hopper GPU. Both are available via Mistral's API and to paid users in Mistral Vibe, under the Mistral Ecosystem Open-Weight 5 licence (a modified MIT licence). A cheap option for coding subagents and self-hosted game tooling.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Open weights (free unless you're a large company or model host); API preview: Flash $0.21/M input and $0.60/M output tokens, Nano $0.105/M input and $0.30/M output",
+    "tags": [
+      "open-weight model",
+      "LLM",
+      "self-hosting",
+      "API",
+      "Mistral",
+      "NVIDIA"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "platformsSource": "https://mistral.ai/news/mistral-5/",
+    "dateAdded": "2026-12-18",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-18",
+    "platformsChecked": "2026-12-18"
+  },
+  {
+    "name": "Perfai Security",
+    "url": "https://perfai.ai/",
+    "description": "Autonomous access-control security testing for apps built with Replit, Lovable, Bolt, Base44, Cursor, Claude Code and other vibe-coding tools; launched on Product Hunt on 17 Dec 2026 as Security Testing for Replit, Claude Code. Vision agents browse your live app like real users to find and exploit access-control holes, then Auto-Fix ships a vetted patch as a pull request or straight into your AI coding tool. Higher tiers add compliance reports.",
+    "categories": [
+      "Code Review & Testing"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Pro self-serve (price shown at signup); Startup $500/mo; Enterprise custom",
+    "tags": [
+      "security testing",
+      "pentesting",
+      "access control",
+      "auto-fix",
+      "vibe coding",
+      "Replit"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://perfai.ai/pricing",
+    "dateAdded": "2026-12-18",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-18",
+    "platformsChecked": "2026-12-18"
   }
 ]
