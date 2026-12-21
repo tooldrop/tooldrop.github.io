@@ -1,0 +1,114 @@
+{
+  "hero": {
+    "src": "/img/reviews/meshy/hero.webp",
+    "width": 1184,
+    "height": 1082,
+    "bytes": 16828,
+    "source": "Character/Meshy Review Screenshot 23.png"
+  },
+  "og": {
+    "src": "/img/reviews/meshy/og.webp",
+    "width": 1200,
+    "height": 630,
+    "bytes": 18030,
+    "source": "Character/Meshy Review Screenshot 23.png + official Meshy logo for dark backgrounds (Marina Liu, 21 Dec 2026)"
+  },
+  "chest-concepts": {
+    "src": "/img/reviews/meshy/chest-concepts.webp",
+    "width": 1600,
+    "height": 1224,
+    "bytes": 40706,
+    "source": "Screenshot 2026-12-07 at 6.05.57 PM.png crop(400, 60, 2100, 1360)"
+  },
+  "chest-remesh-grey": {
+    "src": "/img/reviews/meshy/chest-remesh-grey.webp",
+    "width": 1202,
+    "height": 1275,
+    "bytes": 33744,
+    "source": "Treasure Chest/Meshy Review Screenshot 11.png crop(0, 0, None, 1275)"
+  },
+  "chest-blender": {
+    "src": "/img/reviews/meshy/chest-blender.webp",
+    "width": 1264,
+    "height": 704,
+    "bytes": 41368,
+    "source": "Treasure Chest/Screenshot 2026-12-08 at 8.05.50 PM.png + Treasure Chest/Meshy Chest Stats.png"
+  },
+  "chest-decimate": {
+    "src": "/img/reviews/meshy/chest-decimate.webp",
+    "width": 664,
+    "height": 354,
+    "bytes": 26268,
+    "source": "Treasure Chest/Meshy Review Screenshot Chest Decimation 1.png + Treasure Chest/Meshy Review Screenshot Decimation 2.png"
+  },
+  "character-concept-vs-3d": {
+    "src": "/img/reviews/meshy/character-concept-vs-3d.webp",
+    "width": 1206,
+    "height": 1466,
+    "bytes": 32066,
+    "source": "Character/Meshy Review Screenshot 15.png + Character/Meshy Review Screenshot 19.png"
+  },
+  "character-remesh-quad-wireframe": {
+    "src": "/img/reviews/meshy/character-remesh-quad-wireframe.webp",
+    "width": 1188,
+    "height": 1054,
+    "bytes": 42466,
+    "source": "Character/Meshy Review Screenshot 22.png"
+  },
+  "rig-skeleton": {
+    "src": "/img/reviews/meshy/rig-skeleton.webp",
+    "width": 1600,
+    "height": 712,
+    "bytes": 29762,
+    "source": "Character/Screenshot 2026-12-09 at 6.00.30 PM.png"
+  },
+  "export-settings": {
+    "src": "/img/reviews/meshy/export-settings.webp",
+    "width": 636,
+    "height": 906,
+    "bytes": 18830,
+    "source": "Character/Screenshot 2026-12-09 at 7.48.58 PM.png + Character/Screenshot 2026-12-09 at 7.49.08 PM.png"
+  },
+  "fbx-zip-contents": {
+    "src": "/img/reviews/meshy/fbx-zip-contents.webp",
+    "width": 950,
+    "height": 366,
+    "bytes": 30230,
+    "source": "Character/Screenshot 2026-12-09 at 8.01.36 PM.png"
+  },
+  "blender-import": {
+    "src": "/img/reviews/meshy/blender-import.webp",
+    "width": 724,
+    "height": 934,
+    "bytes": 19190,
+    "source": "Character/Screenshot 2026-12-10 at 10.56.27 AM.png"
+  },
+  "blender-dimensions": {
+    "src": "/img/reviews/meshy/blender-dimensions.webp",
+    "width": 490,
+    "height": 180,
+    "bytes": 3080,
+    "source": "Character/Screenshot 2026-12-10 at 10.56.34 AM.png"
+  },
+  "action-editor": {
+    "src": "/img/reviews/meshy/action-editor.webp",
+    "width": 704,
+    "height": 630,
+    "bytes": 8858,
+    "source": "Character/Screenshot 2026-12-10 at 10.57.08 AM.png crop(880, 40, 1584, 670)"
+  },
+  "material-preview-face-chest": {
+    "src": "/img/reviews/meshy/material-preview-face-chest.webp",
+    "width": 1440,
+    "height": 1304,
+    "bytes": 33860,
+    "source": "Character/Screenshot 2026-12-09 at 8.25.01 PM.png crop(0, 0, 1440, None)"
+  },
+  "meshy-logo": {
+    "src": "/img/reviews/meshy/meshy-logo.png",
+    "width": 436,
+    "height": 128,
+    "bytes": 40722,
+    "source": "Meshy-logo-for-dark-backgrounds.png (official, from Marina Liu, 21 Dec 2026), trimmed"
+  }
+}
