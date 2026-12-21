@@ -10066,5 +10066,206 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-21",
     "platformsChecked": "2026-12-21"
+  },
+  {
+    "name": "Raycast Agents",
+    "url": "https://www.raycast.com/agents",
+    "description": "Free Mac app from Raycast for running Claude Code and Codex in one workspace, on your own or with your team. Gives tasks isolated git worktrees, inline diff review and shared threads, using the Claude or ChatGPT subscription you already have with nothing extra to pay Raycast. Launched on Product Hunt on 21 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free Mac app; works with your existing Claude or ChatGPT subscription with nothing extra to pay Raycast",
+    "tags": [
+      "coding agents",
+      "Claude Code",
+      "Codex",
+      "macOS",
+      "git worktrees",
+      "Raycast"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://www.raycast.com/agents",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "Lomra",
+    "url": "https://github.com/Nxdus/lomra-app",
+    "description": "Open-source, local-first desktop canvas for turning reference images into 3D GLB models alongside image and video workflows in one workspace. Supports local Hunyuan3D, TripoSR and Stable Diffusion checkpoints or BYOK providers such as Fal.AI, plus a built-in 3D model inspector with lighting, skeleton and animation playback and 2048 px PNG export. Launched on Product Hunt on 20–21 Dec 2026.",
+    "categories": [
+      "3D & Models",
+      "Game Art & Sprites",
+      "Video & Trailers"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (local-first desktop app; bring your own API keys for hosted models such as Fal.AI)",
+    "tags": [
+      "3D",
+      "GLB",
+      "local-first",
+      "open source",
+      "game art",
+      "canvas"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://github.com/Nxdus/lomra-app",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "Elyx",
+    "url": "https://elyx.design/",
+    "description": "Local-first design-as-code desktop app that keeps UI designs directly inside your repository on an infinite canvas. Edit layouts visually by hand or steer your own AI coding agents alongside your codebase, comparing variations side by side without round-tripping through cloud design silos. Launched on Product Hunt on 21 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "App Builders"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free for macOS, Windows and Linux (bring your own AI coding agent)",
+    "tags": [
+      "design-as-code",
+      "UI design",
+      "canvas",
+      "coding agents",
+      "local-first"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://elyx.design/",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "Tembo Bots",
+    "url": "https://www.tembo.io/bots",
+    "description": "Autonomous AI engineering teammates that own ongoing jobs such as QA, on-call fixes, migrations, performance work and documentation across unlimited repositories. Runs as many agent sessions as a task needs on top of your existing Claude, Codex, SuperGrok or Antigravity subscriptions. Launched on Product Hunt on 21 Dec 2026.",
+    "categories": [
+      "Agent Frameworks",
+      "Code Review & Testing"
+    ],
+    "pricing": "paid",
+    "pricingNote": "7-day free trial of Max (card required); Pro $60/mo (includes $90 usage, up to 5 users); Max $200/mo (includes $400 usage, up to 10 users); Enterprise custom",
+    "offerPrice": {
+      "price": "60",
+      "currency": "USD"
+    },
+    "tags": [
+      "AI teammates",
+      "QA",
+      "on-call",
+      "autonomous agents",
+      "GitHub"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.tembo.io/bots",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "AgentWeb",
+    "url": "https://www.agentweb.us/",
+    "description": "Action layer, MCP server and REST API that lets AI agents reliably execute tasks across signed-in websites with verified receipts on every task. Designed to replace brittle browser automation for real-world web workflows. Launched on Product Hunt on 21 Dec 2026.",
+    "categories": [
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free 1,000 actions one-time (no card); pay-as-you-go $0.10 per completed action (failed actions refunded; page reads free up to 20/hr); Custom enterprise plans",
+    "tags": [
+      "browser actions",
+      "MCP",
+      "API",
+      "agents",
+      "web automation"
+    ],
+    "platforms": [
+      "API",
+      "Web"
+    ],
+    "platformsSource": "https://www.agentweb.us/pricing",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "Foremerge",
+    "url": "https://foremerge.com/",
+    "description": "Open-source coordination protocol built above Git so parallel coding agents (such as Claude Code and Codex running in separate worktrees) share intents, semantic claims and provisional change sets in a queryable store—catching plan conflicts before they turn into merge conflicts. Released Foremerge 1.0 and featured on Product Hunt in Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (CLI install)",
+    "tags": [
+      "Git",
+      "multi-agent",
+      "worktrees",
+      "open source",
+      "CLI"
+    ],
+    "platforms": [
+      "CLI",
+      "macOS",
+      "Linux"
+    ],
+    "platformsSource": "https://foremerge.com/",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "Perch",
+    "url": "https://perchapp.dev/",
+    "description": "Free, MIT-licensed, local-only Mac notch monitor for Claude Code, Codex, OpenCode, pi and Cursor. Shows at a glance when a background coding agent finishes or needs input, lets you reply directly from the notch, and jumps straight back to the exact terminal or editor session. Launched on Product Hunt on 20 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT licence, local-only, no account; requires macOS 15+ on Apple silicon)",
+    "tags": [
+      "macOS",
+      "notch",
+      "Claude Code",
+      "Codex",
+      "OpenCode",
+      "open source"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://github.com/asafofer/perch",
+    "dateAdded": "2026-12-22",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-22",
+    "platformsChecked": "2026-12-22"
   }
 ]
