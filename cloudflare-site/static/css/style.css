@@ -160,3 +160,17 @@ a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
 .review-tool-logo{margin:4px 0 0}
 .review-tool-logo img{display:block;width:auto;height:56px;max-width:100%}
 @media(max-width:700px){.review-tool-logo img{height:44px}}
+
+/* 21 Dec 2026: responsive compare tables (mobile card layout at 700px) */
+@media(max-width:700px){
+  .compare-table thead{display:none}
+  .compare-table tbody,.compare-table tr,.compare-table td{display:block;width:100%}
+  .compare-table tr{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:14px;padding:14px}
+  .compare-table td{border:none;padding:6px 0;white-space:normal}
+  .compare-table td:first-child{font-size:1.1rem;font-weight:700;padding-bottom:8px;white-space:normal}
+  .compare-table td[data-label]:not(:first-child)::before{content:attr(data-label)": ";font-weight:600;color:var(--muted);display:block;margin-bottom:2px}
+  .compare-table td[data-label="What it does"]{white-space:normal;line-height:1.5}
+  .table-wrap{overflow-x:visible;border:none}
+  .review-table{font-size:.9rem}
+  .review-table th,.review-table td{padding:8px 10px}
+}

@@ -503,6 +503,7 @@ def page(path, title, desc, body, jsonld="", lastmod=None, noindex=False, social
       <a href="/">Home</a>
       <a href="/new-releases/">New Releases</a>
       <a href="/compare/">Compare</a>
+      <a href="/reviews/">Reviews</a>
       <a href="{SUB}/subscribe" target="_blank" rel="noopener" data-goatcounter-click="newsletter-header" data-goatcounter-title="Newsletter link" data-goatcounter-referrer="__GC_PAGE__">Newsletter</a>
       <a href="/about/">About</a>
     </div>
@@ -699,6 +700,22 @@ def sel_open_source():
     exclude = {"Pika"}
     return [t for t in tools if tagged(t, *tags) and t["name"] not in exclude]
 
+def sel_claude_code():
+    """Tools tagged 'claude code' or explicitly built for/integrating with Claude Code."""
+    return [t for t in tools if tagged(t, "claude code")]
+
+def sel_concept_art_textures():
+    """2D concept art, game illustration, and PBR/game texture tools."""
+    keywords = ("concept art", "texture", "pbr", "material", "illustration")
+    def matches(t):
+        tags_text = " ".join(g.lower() for g in t.get("tags", []))
+        desc = t.get("description", "").lower()
+        cats = t.get("categories", [])
+        if "Game Art & Sprites" not in cats and "3D & Models" not in cats:
+            return False
+        return any(kw in tags_text or kw in desc for kw in keywords)
+    return [t for t in tools if matches(t)]
+
 COMPARISONS = [
  dict(path="/compare/ai-pixel-art-tools/", h1="Best AI pixel art and sprite tools for indie game devs",
       title="Best AI Pixel Art & Sprite Tools for Game Devs | ToolDrop",
@@ -845,7 +862,18 @@ COMPARISONS = [
       cats=["AI Coding Agents & IDEs", "Agent Frameworks", "Game Design & Narrative", "Game Art & Sprites", "Video & Trailers", "Code Review & Testing"], select=sel_open_source, group_by="category",
       faq_topic="open-source AI",
       intro="""Want AI tools whose code or weights you can read, run and change? These are the tools in the ToolDrop directory tagged open source or open weights, where each listing names the licence or points to the source. This is a different filter from the free-tools page: a free tier is about price, while open source is about the licence. An open-source app can still need a paid model, and a free hosted tool can be closed source. Open source also does not automatically mean the model weights, or the assets you generate, are free to ship in a commercial game, so check the licence of each model you use. For coding, OpenCode is an open-source terminal, desktop and IDE agent with free models included or your own provider, Aider is a free open-source (Apache-2.0) terminal coding assistant, Qwen Code is Alibaba's open-source terminal coding agent, and Pax is Pydantic's open-source terminal coding agent (beta). Ollama (MIT) runs open models on your own hardware, and ComfyUI is a free, open-source (GPL-3.0) node-based visual AI app you can run locally. For game art and 3D, Effigy (MIT) is a local pipeline for textured, rigged 3D and sprite sheets, and Stable Diffusion's open-weight image models are self-hostable under Stability AI's own licence terms, so read them before you ship commercially. For game-dev workflows, Awesome Game Dev Agent Skills (Apache-2.0), Claude Code Game Studios (MIT), godogen (MIT) and Godot AI Assistant Hub (MIT) add engine knowledge to the coding agent you already use. For building your own AI features, LangChain and Haystack are open-source frameworks. The table is grouped by category and also includes voice, video, testing, hosting and agent tools. Prices are as listed by each vendor and can change."""),
-
+ dict(path="/compare/ai-tools-for-claude-code/", h1="Best AI Tools & Extensions for Claude Code",
+      title="Best AI Tools & Extensions for Claude Code | ToolDrop",
+      desc="Compare AI tools and extensions that work with Claude Code: MCP servers, game dev skills, audio, video and playtesting.",
+      cats=["AI Coding Agents & IDEs", "Agent Frameworks", "Game Design & Narrative"], select=sel_claude_code, group_by="category",
+      faq_topic="Claude Code",
+      intro="""These are the AI tools in the ToolDrop directory tagged Claude Code, so they work with Claude's coding agent via MCP or as skills you can install. The table is grouped by category. For game dev, Spielerando looks up tested game recipes and checks branching stories, Our Silly Games generates games with Claude and exports to mobile, and Awesome Game Dev Agent Skills is a free, open-source (Apache-2.0) skill pack covering 12 engines. Claude Code Game Studios (MIT) turns Claude Code into a studio workflow. For audio, Audio Studio MCP and sfx-skill let Claude generate sound effects, and riffsheet generates music assets. For video, v2.video is an AI motion studio with an MCP server. For testing and playtesting, AgentMon Live monitors agent sessions and Hexby runs Claude's tests in a browser sandbox. QualityLayer adds a plan-first review workflow. Many of these tools are free or open source. Prices are as listed by each vendor and can change."""),
+ dict(path="/compare/ai-concept-art-and-texture-tools/", h1="Best AI Concept Art & Game Texture Tools",
+      title="Best AI Concept Art & Game Texture Tools | ToolDrop",
+      desc="Compare AI tools for concept art, game illustration and PBR textures: 2D art generators and texture pipelines for indie devs.",
+      cats=["Game Art & Sprites", "3D & Models"], select=sel_concept_art_textures,
+      faq_topic="concept art and textures",
+      intro="""Need concept art, game illustrations or PBR textures without commissioning every piece? These are the AI tools in the ToolDrop directory for 2D concept art and game texture generation. For concept art, Leonardo AI (free tier, from $12/mo) and Scenario (free tier, with custom models for style consistency) target game assets directly. FLUX 3.1 Image is a free, open-weight image model you can run locally or via API. ComfyUI (GPL-3.0) is a node-based image pipeline that runs locally. For textures and materials, 3D AI Studio (Basic $19, Studio $29, Pro $149/mo) generates PBR textures alongside 3D models. Meshy (free tier, Pro $20/mo) and Tripo AI (free tier, Professional $20/mo) can generate textured 3D models for games. FoliMesh specialises in foliage textures. For game-ready sprite sets, Agent Sprite Forge (MIT) and Effigy (MIT) are free and open source. This page fills the gap between pixel art and 3D models, so it covers illustration-style 2D and PBR textures. Prices are as listed by each vendor and can change."""),
 
 ]
 
@@ -886,6 +914,31 @@ def at_a_glance(ts):
         lines.append(f"Most common platforms: {', '.join(plat_strs)}.")
     return " ".join(lines)
 
+def join_names(items):
+    """Join a list of names with commas and 'and': ['A', 'B', 'C'] -> 'A, B and C'."""
+    if not items:
+        return ""
+    if len(items) == 1:
+        return items[0]
+    return ", ".join(items[:-1]) + " and " + items[-1]
+
+PRESERVE_CASE = {"MIT", "Apache 2.0", "Apache-2.0", "GPL", "AGPL", "BSD", "BYO", "API", "CLI", "SDK", "MCP", "AI", "3D", "2D", "TTS", "SFX", "OSS"}
+def smart_lower_note(note):
+    """Lowercase the leading word only when appropriate, preserving licence/tech acronyms."""
+    if not note:
+        return ""
+    words = note.split()
+    result = []
+    for i, w in enumerate(words):
+        w_upper = w.upper().rstrip(",.:;!?()[]")
+        if w_upper in PRESERVE_CASE or w.rstrip(",.:;!?()[]") in PRESERVE_CASE:
+            result.append(w)
+        elif i == 0:
+            result.append(w[0].lower() + w[1:] if len(w) > 1 else w.lower())
+        else:
+            result.append(w)
+    return " ".join(result)
+
 def generate_faqs(ts, cp):
     """Generate 2-3 FAQ Q&A pairs from tools data for a compare page."""
     faqs = []
@@ -900,19 +953,13 @@ def generate_faqs(ts, cp):
     elif free_tools or freemium_tools:
         if free_tools:
             picked = [t["name"] for t in free_tools[:3]]
-            roblox = "/ai-tools-for-roblox/" in cp["path"]
-            if roblox and len(picked) > 1:
-                names = ", ".join(picked[:-1]) + " and " + picked[-1]
-            else:
-                names = ", ".join(picked)
+            names = join_names(picked)
             answer = f"The completely free options in this comparison are {names}."
             if free_tools[0].get("pricingNote"):
-                note = free_tools[0]['pricingNote'].split(';')[0].lower()
-                if roblox:
-                    note = note.replace("apache-2.0", "Apache 2.0")
+                note = smart_lower_note(free_tools[0]['pricingNote'].split(';')[0])
                 answer += f" {free_tools[0]['name']} is {note}."
         else:
-            names = ", ".join(t["name"] for t in freemium_tools[:3])
+            names = join_names([t["name"] for t in freemium_tools[:3]])
             answer = f"Tools with a free tier include {names}. Each has limits on the free plan, so check the vendor's site for details."
         faqs.append((f"What is the best free {category_name} tool?", answer))
     
@@ -922,7 +969,7 @@ def generate_faqs(ts, cp):
         priced_tools.sort(key=lambda x: x[1])
         cheapest = [p for p in priced_tools if p[1] == priced_tools[0][1]]
         if priced_tools[0][1] == 0:
-            names = ", ".join(t[0]["name"] for t in cheapest[:3])
+            names = join_names([t[0]["name"] for t in cheapest[:3]])
             answer = f"For typical use, {names} can be free or very low cost. Check each tool's free tier limits."
         else:
             t = cheapest[0][0]
@@ -1011,7 +1058,7 @@ def how_to_choose(ts):
             items.append(f"<li><strong>{label}:</strong> {names_list(m)}. <span class=\"muted\">{note}</span></li>")
     return "<ul class=\"choose-list\">" + "\n".join(items) + "</ul>"
 def compare_table(ts):
-    rows = "".join(f'''<tr><td><a href="{tool_path(t)}">{e(t["name"])}</a></td><td>{e(t["description"])}</td><td>{e(price_text(t))}</td><td>{" · ".join(f'<a href="/category/{slug(c)}/">{e(c)}</a>' for c in t["categories"])}</td><td>{visit_link(t, "Visit →", "compare table", cls="")}</td></tr>\n''' for t in ts)
+    rows = "".join(f'''<tr><td data-label="Tool"><a href="{tool_path(t)}">{e(t["name"])}</a></td><td data-label="What it does">{e(t["description"])}</td><td data-label="Pricing">{e(price_text(t))}</td><td data-label="Categories">{" · ".join(f'<a href="/category/{slug(c)}/">{e(c)}</a>' for c in t["categories"])}</td><td data-label="Link">{visit_link(t, "Visit →", "compare table", cls="")}</td></tr>\n''' for t in ts)
     return f'''<div class="table-wrap"><table class="compare-table"><thead><tr><th scope="col">Tool</th><th scope="col">What it does</th><th scope="col">Pricing</th><th scope="col">Categories</th><th scope="col">Link</th></tr></thead>
 <tbody>
 {rows}</tbody></table></div>'''
@@ -1039,7 +1086,7 @@ cmpcards = "".join(f'<div class="category-card"><div class="icon">⚖️</div><h
 home = f'''<section class="hero"><div class="container">
   <h1>AI Tools for Creators</h1>
   <p class="subtitle">Discover the best AI tools for vibe coders and indie game devs. From coding agents to art generators, find everything you need to build.</p>
-  <form class="search-container" role="search" action="/" method="get" onsubmit="return false"><span class="search-icon">🔍</span><input type="search" name="q" id="tool-search" class="search-box" placeholder="Search tools by name, category, or feature..." aria-label="Search tools"></form>
+  <form class="search-container" role="search" action="/" method="get" onsubmit="return false"><span class="search-icon">🔍</span><input type="search" name="q" id="tool-search" class="search-box" placeholder="Search tools, tags, or engines..." aria-label="Search tools"></form>
 </div></section>
 <section class="section"><div class="container"><div class="filter-section">
   <div class="filter-group"><span class="filter-label">Filter by category:</span><div class="filter-pills"><button class="filter-pill active" data-filter-type="category" data-filter-value="all">All</button>{pills}</div></div>
@@ -1848,20 +1895,34 @@ page("/about/", "About ToolDrop – AI tools directory for vibe coders & game de
 page("/404.html", "Page not found | ToolDrop", "Page not found.", '<section class="hero"><div class="container"><h1>Page not found</h1><p class="subtitle">That page doesn\'t exist. <a href="/">Browse all tools →</a> or <a href="/compare/">see our comparisons</a>.</p></div></section>', noindex=True)
 
 # llms.txt / llms-full.txt
+def trim_desc(desc, max_len=250):
+    """Trim description to ~220-260 chars, ending at a sentence or word boundary."""
+    desc = " ".join(desc.split())
+    if len(desc) <= max_len:
+        return desc
+    cut = desc[:max_len]
+    if '.' in cut[150:]:
+        cut = cut[:cut.rfind('.', 150) + 1]
+    elif ' ' in cut:
+        cut = cut[:cut.rfind(' ')].rstrip(',;:')
+        if not cut.endswith('.'):
+            cut += '...'
+    return cut
+
 L = ["# ToolDrop", "", "> ToolDrop is an AI tools directory for vibe coders and indie game devs, organised by use case (coding agents, app builders, game art, 3D, audio, voice, video and more), with a weekly newsletter.", "",
      f"The directory lists {len(tools)} tools. Pricing is as published by each vendor and can change. Tool pages link to each tool's official site.", "", f"Est. monthly spend figures are {SPEND_CAVEAT[0].lower()+SPEND_CAVEAT[1:]}", ""]
-for c,_ in CATS:
-    L += [f"## {c}", ""] + [f"- [{t['name']}]({SITE}{tool_path(t)}): {t['description']} Pricing: {price_text(t)}. Est. monthly spend: {spend_text(t).replace(" · est.", " (est.)")}" for t in in_cat(c)] + [""]
-L += ["## Categories", ""] + [f"- [{c}]({SITE}/category/{slug(c)}/): {len(in_cat(c))} tools" for c,_ in CATS] + [""]
 L += ["## Comparisons", "", f"- [Compare AI tools]({SITE}/compare/): all comparison pages"] + [f"- [{cp['h1']}]({SITE}{cp['path']}): {cp['desc']}" for cp in COMPARISONS] + [""]
-L += ["## Reviews", "", f"- [Hands-on reviews]({SITE}/reviews/): first-hand tests of AI tools for indie game devs and vibe coders."] + [f"- [{r['headline']}]({SITE}{r['path']}): {r['desc']}" for r in REVIEWS] + [""]
+L += ["## Hands-on reviews", "", f"- [Hands-on reviews]({SITE}/reviews/): first-hand tests of AI tools for indie game devs and vibe coders."] + [f"- [{r['headline']}]({SITE}{r['path']}): {r['desc']}" for r in REVIEWS] + [""]
 L += ["## About", "", f"- [About ToolDrop]({SITE}/about/): who runs the site and what it covers.",
-      f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links, paid placements and sponsored newsletter issues. Some links on the site are affiliate links; ToolDrop may earn a commission at no cost to you, but it never affects which tools are listed or how they are ranked.",
-      f"- [How ToolDrop makes money]({SITE}/how-we-make-money/): how the site stays free, including labelled paid placements, affiliate links, and what money never changes.",
-      f"- [Advertise]({SITE}/advertise/): paid options for extra visibility on ToolDrop, including labelled sponsored category and homepage spots and newsletter sponsorships. Featured Tools are editorial and never paid. Listing is always free.", ""]
+      f"- [Affiliate disclosure]({SITE}/disclosure/): how ToolDrop handles affiliate links and sponsored placements.",
+      f"- [How ToolDrop makes money]({SITE}/how-we-make-money/): how the site stays free.",
+      f"- [Advertise]({SITE}/advertise/): paid options for visibility on ToolDrop.", ""]
 L += ["## More", "", f"- [New releases]({SITE}/new-releases/): the newest tools added to the directory.",
       f"- [Newsletter]({SUB}): weekly ToolDrop newsletter on Substack.",
       f"- [Full tool data]({SITE}/llms-full.txt): every tool with all fields.", ""]
+for c,_ in CATS:
+    L += [f"## {c}", ""] + [f"- [{t['name']}]({SITE}{tool_path(t)}): {trim_desc(t['description'])} Pricing: {price_text(t)}." for t in in_cat(c)] + [""]
+L += ["## Categories", ""] + [f"- [{c}]({SITE}/category/{slug(c)}/): {len(in_cat(c))} tools" for c,_ in CATS] + [""]
 open(f"{OUT}/llms.txt", "w").write("\n".join(L))
 F = ["# ToolDrop: full tool list", "", f"> Every tool in the ToolDrop directory ({len(tools)} tools), with all fields, grouped by category. Generated {TODAY} from tools.json. Tools in more than one category appear under each.", "",
      f"Site: {SITE}/  ", f"Newsletter: {SUB}  ", f"Disclosure: {SITE}/disclosure/", f"How we make money: {SITE}/how-we-make-money/", ""]
