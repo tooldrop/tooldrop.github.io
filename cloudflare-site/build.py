@@ -1189,6 +1189,16 @@ REVIEWS = [
         "datePublished": "2026-11-27",
         "index_blurb": "From a Christmas cat prompt to Blender, then Decimate and retopology to get the mesh game-ready.",
     },
+    {
+        "slug": "meshy",
+        "path": "/reviews/meshy/",
+        "tool_slug": "meshy",
+        "headline": "Meshy hands-on: from concept art to a rigged, animated character",
+        "title": "Meshy hands-on: from concept art to a rigged, animated character | ToolDrop",
+        "desc": "Hands-on Meshy review: a treasure chest prop and a rigged, animated adventurer, checked in Blender. Each asset cost 81 credits, with caveats.",
+        "datePublished": "2026-12-21",
+        "index_blurb": "A treasure chest and a full adventurer character, from concept image to rigged, animated GLB and FBX, checked in Blender.",
+    },
 ]
 REVIEW_BY_TOOL = {r["tool_slug"]: r for r in REVIEWS}
 
@@ -1425,7 +1435,315 @@ def build_tripo_review():
         article["image"] = images
     page(r["path"], r["title"], r["desc"], body, ld(article) + "\n" + bcld, r["datePublished"], social=social)
 
+def build_meshy_review():
+    r = next(x for x in REVIEWS if x["slug"] == "meshy")
+    tool = next(t for t in tools if t["slug"] == r["tool_slug"])
+    man = review_manifest("meshy")
+    hero = review_fig(
+        man, 'hero',
+        "The textured adventurer character generated in Meshy, standing front-on in an A-pose, with Meshy's stats panel showing Quad topology, 9,626 faces and 9,625 vertices.",
+        'The adventurer after the quad remesh: 9,626 faces.', eager=True,
+    )
+    chest_concepts = review_fig(
+        man, 'chest-concepts',
+        "Meshy's image viewer showing the third of four treasure chest concept images, with the four thumbnails below and the third thumbnail outlined in green.",
+        'The four chest concepts. We picked image 3, outlined in the thumbnail strip.',
+    )
+    chest_remesh_grey = review_fig(
+        man, 'chest-remesh-grey',
+        'The grey, untextured treasure chest in Meshy after the remesh, front view, with the stats panel showing Triangle topology, 10,000 faces and 7,975 vertices.',
+        'The chest after the free remesh to a fixed 10K: 10,000 triangles, and the texture gone.',
+    )
+    chest_blender = review_fig(
+        man, 'chest-blender',
+        "Left: the textured treasure chest in Blender, three-quarter view, with the origin gizmo at the front edge of its base. Right: Blender's statistics overlay showing 7,975 vertices, 17,802 edges, 10,000 faces and 10,000 triangles.",
+        'The chest in Blender with its statistics: 10,000 faces, all triangles.',
+    )
+    chest_decimate = review_fig(
+        man, 'chest-decimate',
+        'Two Blender statistics overlays side by side. Decimate 0.5 shows 4,735 vertices and 4,999 faces. Decimate 0.25 shows 2,710 vertices and 2,499 faces.',
+        "Blender's Decimate: 4,999 faces at 0.5 and 2,499 faces at 0.25.", compact=True,
+    )
+    character_concept_vs_3d = review_fig(
+        man, 'character-concept-vs-3d',
+        'Top: the four adventurer concept images in a row, the first blue-skinned, the second and third in brown, and the fourth with green panels. Bottom: the textured raw 3D character Meshy generated, front-on in an A-pose, in a brown tunic, with the stats panel showing Triangle topology and 490,672 faces.',
+        'The four character concepts, with the generated 3D character below. It follows image 3, the brown A-pose.',
+    )
+    character_remesh_quad_wireframe = review_fig(
+        man, 'character-remesh-quad-wireframe',
+        'Wireframe view of the grey adventurer in Meshy after the quad remesh, showing a uniform grid of quads across the body, with the stats panel showing Quad topology, 9,626 faces and 9,625 vertices.',
+        'The quad remesh: a uniform grid of 9,626 quads.',
+    )
+    rig_skeleton = review_fig(
+        man, 'rig-skeleton',
+        "Meshy's Rig Model screen: the adventurer with coloured markers on the chin, shoulders, elbows, wrists, groin, knees and ankles, and the marker legend on the right with Symmetry switched on.",
+        "Meshy's rig markers on the adventurer.",
+    )
+    export_settings = review_fig(
+        man, 'export-settings',
+        "Top: Meshy's Download Settings for GLB, with the Mixamo skeleton template, Rigged Character switched on, Animation set to All Added and Single file on. Bottom: the Rigged Character tooltip, which says enabling it downloads a character model in the initial pose that is already rigged without animations.",
+        'GLB download settings with Rigged Character on, and its tooltip.', compact=True,
+    )
+    fbx_zip_contents = review_fig(
+        man, 'fbx-zip-contents',
+        'A macOS Finder window showing the unzipped FBX download: one All_animation.fbx file and four PNG texture maps, metallic, normal, roughness and the base colour.',
+        'The FBX zip held one FBX with all animations plus four separate texture maps.',
+    )
+    blender_import = review_fig(
+        man, 'blender-import',
+        'The textured adventurer in Blender in a running pose, bones hidden, with the origin gizmo on the floor between its feet.',
+        'The animated character imported into Blender, in a running pose.',
+    )
+    blender_dimensions = review_fig(
+        man, 'blender-dimensions',
+        "Blender's Dimensions panel for the character: X 0.889 m, Y 1.04 m, Z 1.82 m.",
+        "The character's dimensions in Blender: 0.889 x 1.04 x 1.82 m.", compact=True,
+    )
+    action_editor = review_fig(
+        man, 'action-editor',
+        "Blender's Action Editor action list, listing two actions, Running and Walking, above the character's boots on the grid.",
+        "Blender's Action Editor lists both Running and Walking from the one GLB.", compact=True,
+    )
+    material_preview_face_chest = review_fig(
+        man, 'material-preview-face-chest',
+        "Close-up of the adventurer's face, neck and chest in Blender's Material Preview, bones hidden, showing the facet shading painted onto the skin and tunic.",
+        'Close-up in Material Preview: the low-poly facets are painted into the texture.',
+    )
+    bc, bcld = crumbs([("Home", "/"), ("Reviews", "/reviews/"), (r["headline"], r["path"])])
+    cta = f'<p class="review-cta">{visit_link(tool, f"Visit {e(tool["name"])} →", "review page button")}</p>'
+    body = f'''<section class="hero hero-small review-hero"><div class="container">{bc}
+<h1>{e(r["headline"])}</h1>
+<p class="subtitle review-byline">{nicedate(r["datePublished"])}</p>
+<p class="review-tool-logo"><img src="/img/reviews/meshy/meshy-logo.png" alt="Meshy logo" width="436" height="128" decoding="async"></p>
+</div></section>
+<section class="section review-body"><div class="container prose prose-wide">
+<aside class="editors-note review-disclosure"><p><strong>Affiliate disclosure:</strong> the Meshy links on this page are affiliate links. If you sign up through them we earn a commission at no extra cost to you. It doesn't change our verdict, and we don't trade reviews, rankings or Featured status for commission.</p></aside>
+
+<aside class="editors-note review-disclosure"><p><strong>Review support:</strong> Meshy gave Tessa a complimentary one-month Pro membership for this review. Meshy checked the draft for factual accuracy only; the verdict is ours. <a href="/how-we-make-money/">How we make money</a> · <a href="/disclosure/">Affiliate disclosure</a></p></aside>
+
+{cta}
+{hero}
+
+<p>Meshy is an AI tool that turns text or images into textured 3D models, then helps you remesh, texture, rig and animate them. We tested it over two sessions, a treasure chest prop and a humanoid adventurer character, and checked both in Blender. <strong>We only tested in Blender:</strong> we didn't import anything into Unity or Unreal this round.</p>
+<h2>Quick facts</h2>
+<div class="table-wrap"><table class="review-table">
+
+<tbody>
+<tr>
+<td><strong>What we tested</strong></td>
+<td>A treasure chest prop (7 Dec 2026) and a humanoid adventurer (9 Dec 2026)</td>
+</tr>
+<tr>
+<td><strong>Where we checked it</strong></td>
+<td>Blender only. Unity and Unreal import: not tested this round</td>
+</tr>
+<tr>
+<td><strong>Models used</strong></td>
+<td>Image to 3D on Meshy 7.5 Flagship, texturing on Meshy 7</td>
+</tr>
+<tr>
+<td><strong>Credit cost</strong></td>
+<td>81 credits for the chest, 81 credits for the character</td>
+</tr>
+<tr>
+<td><strong>Exports we made</strong></td>
+<td>GLB (rigged base and animated) and FBX (animated, with separate texture maps)</td>
+</tr>
+<tr>
+<td><strong>Free plan</strong></td>
+<td>100 credits a month, CC BY 4.0 (commercial use with attribution)</td>
+</tr>
+<tr>
+<td><strong>Pro plan</strong></td>
+<td>1,000 credits a month (resets monthly, no rollover), private customer-owned licence</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Session 1: the treasure chest</h2>
+<p>Our prompt was: "A stylised low-poly game prop: a wooden treasure chest with dark iron bands, a large brass lock, and a single teal gem set in the clasp. Slightly worn paint, clean silhouette, even lighting, plain background, three-quarter view."</p>
+<p>Generate Image made four Nano Banana Pro concept images for 36 credits (about 15 seconds, 1:1, Pose None). We picked image 3.</p>
+<p>Image to 3D used High Detail and Meshy 7.5 Flagship at Ultra 2K, with Texture on (Meshy 7, 2K) and a Private licence. It cost 25 credits. The app offered 7.5, newer than the docs, which still mentioned 7.1.</p>
+{chest_concepts}
+
+<p><strong>The raw mesh was huge:</strong> 1,008,162 faces and 504,075 vertices. We remeshed it to a fixed 10K with Triangle topology, which was free and took about a minute. We got exactly 10,000 faces and 7,975 vertices. The lock, studs and bands held up, and the UV seams were mostly even, with slight stretching around the gem. But <strong>the remesh dropped the texture and left the mesh grey</strong>, so we re-textured it, which cost another 10 credits.</p>
+{chest_remesh_grey}
+
+<h3>The chest in Blender</h3>
+<ul>
+<li><strong>Scale:</strong> it imported at 1.9 x 1.59 x 1.62 m, much larger than a real chest (about 0.8 to 1 m), so we scaled it by 0.5.</li>
+<li><strong>Origin:</strong> at the centre of the mesh, half below the floor. Engines want it at the base, so we moved it.</li>
+<li><strong>Mesh:</strong> all triangles, and no flipped faces.</li>
+<li><strong>UVs:</strong> fragmented and tightly packed. The underside takes roughly a seventh of the texture.</li>
+<li><strong>Materials:</strong> standard glTF, no fixes needed. Metallic and roughness are packed into one image, which is normal for glTF.</li>
+</ul>
+<p>Blender's Decimate at 0.5 dropped it to 4,999 faces with no visible change. At 0.25 (2,499 faces) the lock and handle faceted, rivets softened and a small crack appeared. So 10K is generous for a prop: about 5K is fine, and about 2.5K suits background or mobile props.</p>
+{chest_blender}
+{chest_decimate}
+
+<h2>Session 2: the adventurer</h2>
+<p>Four concept images cost 36 credits (about 15 seconds), and we picked image 3 for its clean A-pose. Image to 3D on Meshy 7.5 Flagship at Ultra 2K cost 35 credits. The result was faithful to the concept, A-pose kept.</p>
+<p>The raw mesh was 490,672 faces, over Meshy's 300K-face rigging limit, so again the remesh was required. A free quad remesh to 10K gave 9,626 faces and kept the silhouette, belt and boots. But <strong>the quad remesh is a uniform grid</strong>, with no hand-style edge loops at elbows and knees, and it smoothed away the faceted look, softened the face and simplified the hands.</p>
+{character_concept_vs_3d}
+{character_remesh_quad_wireframe}
+
+<p>Texturing with Meshy 7 at 2K, PBR, cost 10 credits and matched the concept well, right down to the buckle and boot cuffs.</p>
+<p><strong>Rigging was free.</strong> The Humanoid rig's markers were clear and easy to place. But <strong>there are no finger bones</strong>: the hand is a single bone, which limits gripping and gestures. The free walk preset had planted feet, no sliding and no clipping through the tunic.</p>
+{rig_skeleton}
+
+<h3>Exporting</h3>
+<p>We downloaded three files:</p>
+<div class="table-wrap"><table class="review-table">
+<thead>
+<tr>
+<th>File</th>
+<th>Settings</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GLB rigged base</td>
+<td>Rigged Character on</td>
+<td>7 MB</td>
+</tr>
+<tr>
+<td>GLB animated</td>
+<td>Rigged Character off, All Added</td>
+<td>7 MB</td>
+</tr>
+<tr>
+<td>FBX (arrived as a zip)</td>
+<td>All Added, Single file on, With Skin, 30 fps, Mixamo</td>
+<td>11.3 MB</td>
+</tr>
+</tbody>
+</table></div>
+{export_settings}
+
+<p>The default file names are cut-off chunks of your prompt, and the rigged base is still labelled "_animate". Despite the tooltip promising a model "without animations", the rigged base still had the walk and run when we opened it in Blender, so in practice both GLBs are the same file. Even with Single file on, the FBX came as a zip holding one FBX with all animations plus four separate PBR maps (base colour, metallic, normal, roughness). Keep the folder together.</p>
+{fbx_zip_contents}
+
+<h3>The character in Blender</h3>
+<ul>
+<li><strong>Scale:</strong> 0.889 x 1.04 x 1.82 m, the correct height, because the rig step asks for one (we set 1.8 m). The chest had no such step and came in oversized.</li>
+<li><strong>Animations:</strong> run and walk were both in the one GLB, each a single short loopable cycle.</li>
+<li><strong>Deformation:</strong> clean at the shoulder and elbow, with no collapsing or stretching.</li>
+<li><strong>Baked shading:</strong> facet planes are painted onto the chest, tunic and face, and the underside of the jaw and neck is painted darker. They won't react to in-game lighting: a plus for stylised, flat-lit games, a problem for realistic dynamic lighting.</li>
+</ul>
+{blender_import}
+{blender_dimensions}
+{action_editor}
+{material_preview_face_chest}
+
+<h2>What it costs</h2>
+<div class="table-wrap"><table class="review-table">
+<thead>
+<tr>
+<th>Step</th>
+<th>Chest</th>
+<th>Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concept images (4)</td>
+<td>36</td>
+<td>36</td>
+</tr>
+<tr>
+<td>Image to 3D</td>
+<td>25</td>
+<td>35</td>
+</tr>
+<tr>
+<td>Texture</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Re-texture after remesh</td>
+<td>10</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Remesh, rig, walk preset, exports</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>81</strong></td>
+<td><strong>81</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Our test account started with 1,400 credits (1,100 general plus 300 Agent-only). A "Plan change" line in the usage history added 1,300 credits on top of the 100 left from the free plan, so the 1,100 looks like 1,000 Pro credits plus those 100. Meshy confirmed Pro includes 1,000 credits a month, which reset each billing month and don't roll over; extras like onboarding rewards are bonus credits. New accounts also got three 50-credit onboarding rewards on the first day. The free plan gives 100 credits a month; Remesh isn't available on it, only on Pro and above.</p>
+<h2>Pros and cons</h2>
+<p><strong>Pros</strong></p>
+<ul>
+<li>Faithful from concept to 3D, on both assets.</li>
+<li>Remesh, rigging, the walk and run presets and exports all cost nothing.</li>
+<li>Correct real-world scale for the rigged character.</li>
+<li>All animations come in one file.</li>
+<li>The FBX ships separate PBR maps.</li>
+</ul>
+<p><strong>Cons</strong></p>
+<ul>
+<li>The raw mesh is huge (about 1M faces for the chest, about 491K for the character), so you have to remesh.</li>
+<li>The remesh dropped the chest's texture, so it needed a 10-credit re-texture.</li>
+<li>The quad remesh is a uniform grid that smooths away the facets.</li>
+<li>No finger bones.</li>
+<li>Shading is baked into the albedo.</li>
+<li>The prop came in oversized, with its origin at the centre.</li>
+<li>The export naming is messy, and the FBX arrives as a zip.</li>
+</ul>
+<h2>Who it's for, and who should skip it</h2>
+<p><strong>Good fit:</strong> solo and small-team devs who want a concept turned into a rigged, animated character without rigging by hand, especially for stylised or low-poly games, and who don't mind a few checks in Blender.</p>
+<p><strong>Maybe skip it:</strong> if you need finger-level animation, clean hand-made topology with edge loops, realistic dynamic lighting with no baked shading, or proof that it works in Unity or Unreal.</p>
+<h2>Verdict</h2>
+<p>Meshy took us from concept art to a game-ready chest, and to a rigged, correctly scaled character with run and walk in one file, for 81 credits each, with the remesh, rig, presets and exports free. The caveats are the heavy raw meshes, the texture lost in the remesh, the uniform quad grid, no finger bones and baked-in shading. We'd recommend it to indie devs making stylised games, with a remesh and a Blender check built into your workflow. Unity and Unreal import is still on our list.</p>
+{cta}
+<p class="review-related">Related: <a href="/tool/meshy/">Meshy in the ToolDrop directory</a> · <a href="/compare/ai-3d-model-generators-for-games/">AI 3D model generators for games</a></p>
+</div></section>{SUBSCRIBE}'''
+    og = man.get("og") or man.get("hero")
+    social = None
+    if og:
+        social = {
+            "url": og["src"],
+            "width": og["width"],
+            "height": og["height"],
+            "alt": "The textured adventurer character generated in Meshy, standing front-on in an A-pose.",
+            "og_type": "article",
+        }
+    article = {
+        "@type": "Article",
+        "headline": r["headline"],
+        "description": r["desc"],
+        "datePublished": r["datePublished"],
+        "dateModified": r["datePublished"],
+        "inLanguage": "en-AU",
+        "mainEntityOfPage": {"@type": "WebPage", "@id": SITE + r["path"]},
+        "author": {"@type": "Organization", "name": "ToolDrop", "url": SITE + "/"},
+        "publisher": {
+            "@type": "Organization",
+            "name": "ToolDrop",
+            "url": SITE + "/",
+            "logo": {"@type": "ImageObject", "url": SITE + "/img/share.png"},
+        },
+        "about": {"@type": "SoftwareApplication", "name": tool["name"], "url": tool["url"]},
+        "isPartOf": {"@type": "WebSite", "name": "ToolDrop", "url": SITE + "/"},
+    }
+    images = []
+    if man.get("hero"):
+        images.append(SITE + man["hero"]["src"])
+    if og and (not images or og["src"] != man.get("hero", {}).get("src")):
+        images.append(SITE + og["src"])
+    if images:
+        article["image"] = images
+    page(r["path"], r["title"], r["desc"], body, ld(article) + "\n" + bcld, r["datePublished"], social=social)
+
 build_tripo_review()
+build_meshy_review()
 
 bc, bcld = crumbs([("Home", "/"), ("Reviews", "/reviews/")])
 review_cards = []
@@ -1444,7 +1762,7 @@ for r in REVIEWS:
         f'</div></a>'
     )
 page("/reviews/", "Hands-on AI tool reviews | ToolDrop",
-     "Hands-on reviews of AI tools for indie game devs and vibe coders, starting with Tripo from prompt to a game-ready mesh.",
+     "Hands-on reviews of AI tools for indie game devs and vibe coders: Tripo from prompt to game-ready mesh, and Meshy from concept art to a rigged character.",
      f'''<section class="hero hero-small"><div class="container">{bc}<h1>Hands-on reviews</h1>
 <p class="subtitle">First-hand tests of AI tools, written for indie game devs and vibe coders.</p></div></section>
 <section class="section"><div class="container"><div class="review-index">

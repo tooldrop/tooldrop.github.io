@@ -147,3 +147,16 @@ a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
 .month-jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
 .month-jump a{background:var(--bg2);border:1px solid var(--border);border-radius:999px;padding:3px 12px;font-size:.9rem}
 .month-jump a:hover{border-color:var(--accent);text-decoration:none}
+/* 21 Dec 2026: Meshy review (quick-facts and cost tables, disclosures, compact figures) */
+.review-disclosure{margin:0 0 16px;padding:14px 18px}
+.review-disclosure + .review-disclosure{margin-top:-6px}
+.review-body .review-cta{margin:16px 0 20px}
+.review-table{width:100%;border-collapse:collapse;font-size:.95rem;background:var(--card)}
+.review-table th,.review-table td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;color:var(--muted)}
+.review-table th{color:var(--text);font-weight:600;background:var(--bg2)}
+.review-table td strong{color:var(--text)}
+.review-figure-compact img{max-width:min(100%,560px)}
+/* 21 Dec 2026: official Meshy logo on the Meshy review header */
+.review-tool-logo{margin:4px 0 0}
+.review-tool-logo img{display:block;width:auto;height:56px;max-width:100%}
+@media(max-width:700px){.review-tool-logo img{height:44px}}
