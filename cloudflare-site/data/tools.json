@@ -10267,5 +10267,149 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-22",
     "platformsChecked": "2026-12-22"
+  },
+  {
+    "name": "Sume Infinity",
+    "url": "https://www.sume.com/infinity",
+    "description": "Native Apple silicon macOS creative environment for AI agents covering filmmaking, 2D animation, motion design and native 3D Blender scene building and Cycles rendering on a shared canvas. Runs Claude Code or Codex using your existing Claude or ChatGPT subscription (or an API key), paired with zero-markup access to video, image, audio and 3D models such as Seedance 2.6, Kling 4.5, HappyWan and Muse Video 2. Launched on X on 22 Dec 2026.",
+    "categories": [
+      "3D & Models",
+      "Video & Trailers",
+      "Agent Frameworks"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Pay-as-you-go with 0% markup on provider prices and no subscription; top-ups from $5 last 365 days (+2.9% + $0.30 payment processing fee); runs Claude Code or Codex on your existing Claude or ChatGPT plan or API key",
+    "tags": [
+      "Blender",
+      "3D",
+      "AI video",
+      "animation",
+      "motion design",
+      "coding agents",
+      "macOS"
+    ],
+    "platforms": [
+      "macOS",
+      "Blender"
+    ],
+    "platformsSource": "https://www.sume.com/infinity",
+    "dateAdded": "2026-12-23",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-23",
+    "platformsChecked": "2026-12-23"
+  },
+  {
+    "name": "MotionUIKit",
+    "url": "https://motionuikit.io",
+    "description": "Animated React, Next.js, Astro and HTML UI kit built for vibe-coding builders and AI editors such as Lovable, v0, Bolt and Cursor. Preview moving sections, templates, apps, components and backgrounds before installing the real files via a one-click AI prompt, CLI command or MCP server (motionuikit.io/api/mcp). Launched on Product Hunt on 22 Dec 2026.",
+    "categories": [
+      "App Builders",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free ($0 forever, free assets, 3 components + 3 sections + 1 template/day, CLI & MCP); 3 Months $69 launch ($99 regular); 1 Year $99/yr launch ($199/yr regular); Lifetime $199 one-off launch ($349 regular)",
+    "tags": [
+      "UI kit",
+      "React",
+      "motion",
+      "MCP",
+      "vibe coding",
+      "templates"
+    ],
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://motionuikit.io",
+    "dateAdded": "2026-12-23",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-23",
+    "platformsChecked": "2026-12-23"
+  },
+  {
+    "name": "rex-chat",
+    "url": "https://github.com/gabeperez/rex-chat",
+    "description": "Free, open-source independent add-on for Rex that turns a Claude Code, Codex or Antigravity terminal pane into an iMessage-style chat designed for checking in from your phone. Collapses code blocks, turns agent questions and permission prompts into tappable cards, adds on-screen arrow/Enter/Esc keys and notifies you when the agent replies while keeping the live terminal session underneath. Launched on Product Hunt on 22 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (independent add-on for Rex)",
+    "tags": [
+      "Rex",
+      "Claude Code",
+      "Codex",
+      "Antigravity",
+      "mobile",
+      "open source"
+    ],
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/gabeperez/rex-chat",
+    "dateAdded": "2026-12-23",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-23",
+    "platformsChecked": "2026-12-23"
+  },
+  {
+    "name": "Mesmer Free TTS Generator",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "description": "Local-first browser text-to-speech generator powered by distilled KokoroTTS (pdn v3 WebAssembly engine, 0.58 MB raw / 0.74 MB cold app) and Phonon-31m-en. Offers 10 American and British voices running up to 1,326× realtime on a single desktop CPU core, with all synthesis kept on-device and no sign-up required. Launched on Show HN on 22 Dec 2026.",
+    "categories": [
+      "Voice",
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free; runs locally in your browser with no sign-up",
+    "tags": [
+      "TTS",
+      "voice",
+      "KokoroTTS",
+      "WebAssembly",
+      "local-first",
+      "free"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://mesmer.tools/free-tools/tts-generator",
+    "dateAdded": "2026-12-23",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-23",
+    "platformsChecked": "2026-12-23"
+  },
+  {
+    "name": "Rumio Assets",
+    "url": "https://tryrumio.com/assets",
+    "description": "Generative physics tool that turns photos or 3D files into simulation-ready articulated objects with inferred moving parts, hinges, springs, latches, mass and friction, ready for MuJoCo and NVIDIA Isaac Sim. Includes a no-signup interactive browser demo. Launched on Product Hunt on 22 Dec 2026.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free interactive browser demo (no sign-up); credit-based generation (~4,000 credits per object; credit pack pricing not published publicly)",
+    "tags": [
+      "3D",
+      "physics",
+      "simulation",
+      "articulated assets",
+      "MuJoCo",
+      "Isaac Sim"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://tryrumio.com/assets",
+    "dateAdded": "2026-12-23",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-23",
+    "platformsChecked": "2026-12-23"
   }
 ]
