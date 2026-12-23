@@ -10593,5 +10593,36 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-24",
     "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "FluxoKit",
+    "url": "https://fluxokit.ai",
+    "description": "Browser-based node canvas that connects 142+ image, video, avatar and copy models (including Kling, Seedance, MiniMax, Nano Banana and GPT Image) in one workflow, with 21 ready templates and a built-in Copy Agent for ad and launch copy. Built mainly for small brands and agencies, and handy for indie game devs turning screenshots or key art into short promo clips and social creatives.",
+    "categories": [
+      "Video & Trailers"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Paid only, no free plan; FAST $14 for 30 days (980 credits), STUDIO $49 for 30 days (4,900 credits); 30-day satisfaction guarantee on first paid subscription",
+    "offerPrice": {
+      "price": "14",
+      "currency": "USD"
+    },
+    "tags": [
+      "AI video",
+      "node canvas",
+      "multi-model",
+      "promo clips",
+      "ad creatives",
+      "copywriting"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://fluxokit.ai",
+    "dateAdded": "2026-12-24",
+    "newRelease": false,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
   }
 ]
