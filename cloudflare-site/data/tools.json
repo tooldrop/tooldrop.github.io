@@ -10411,5 +10411,187 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-23",
     "platformsChecked": "2026-12-23"
+  },
+  {
+    "name": "Bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "description": "Free, MIT-licensed 3D modelling, lighting and rendering engine built for AI agents, shipped as one 1.16 MB Linux binary with no dependencies. Your coding agent writes a short Bob script, reads the checks Bob reports for each part (closed solid, holes, volume, size, parts that almost touch) and fixes its own mistakes. It includes a CPU path tracer, rigged characters with walk cycles, and exports PNG, GIF or video plus GLB, STL, OBJ and 3MF for Blender, Unity, Unreal, Godot and three.js. Works from the shell or as an MCP server, and installs a Claude Code skill. Runs natively on 64-bit Linux; macOS and Windows use Docker or WSL. Launched on Product Hunt on 23 Dec 2026.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT licence)",
+    "tags": [
+      "3D modelling",
+      "AI agents",
+      "MCP",
+      "agent skill",
+      "GLB export",
+      "rendering",
+      "open source"
+    ],
+    "platforms": [
+      "CLI",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "platformsSource": "https://github.com/Bndrwe/bob",
+    "dateAdded": "2026-12-24",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "ZONOS3-Small",
+    "url": "https://www.zyphra.com/our-work/zonos3-small",
+    "description": "Zyphra's open-weight Mixture-of-Experts audio-language model (61B total parameters, 3.9B active) that handles text-to-speech, speech recognition and audio understanding in one model. For game dialogue and character voices it can clone a voice from one or more reference clips or design one from a written description, follow delivery directions and inline tags such as [laughs], and read multi-speaker scripts. Released under Apache 2.0 on 22 Dec 2026; it is a server-class model that needs a large NVIDIA GPU (about one 80 GB H100 at 8-bit), with a hosted API on Zyphra Inference Cloud.",
+    "categories": [
+      "Voice",
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free open-weight model (Apache 2.0) you can self-host; also available via API on Zyphra Inference Cloud (API pricing not verified)",
+    "tags": [
+      "TTS",
+      "voice cloning",
+      "speech recognition",
+      "open weights",
+      "Apache 2.0",
+      "character voices"
+    ],
+    "platforms": [
+      "Linux",
+      "API"
+    ],
+    "platformsSource": "https://github.com/Zyphra/ZONOS3-Small",
+    "dateAdded": "2026-12-24",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "Hy World 3",
+    "url": "https://3d-models.hunyuan.tencent.com/world/",
+    "description": "Tencent Hunyuan's world model, successor to Hy World 2, which turns a text prompt, reference images or a panorama into an explorable 3D scene stored as Gaussian splats. Coding agents split each scene into background and separate foreground objects, Hy3D turns those objects into textured meshes, and the result exports as an editable Blender scene; you can also start from a 3D blockout or join several scenes into one world. Tencent shows playable game prototypes built from its environments. Launched 22 Dec 2026 as a hosted web experience; no public weights or code yet.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "unknown",
+    "pricingNote": "Pricing not published; hosted on Tencent's site with login required",
+    "tags": [
+      "3D worlds",
+      "Gaussian splatting",
+      "level design",
+      "Blender export",
+      "world model",
+      "environments"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://3d-models.hunyuan.tencent.com/world/",
+    "dateAdded": "2026-12-24",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "GNM Body",
+    "url": "https://google.github.io/GNM/body/index.html",
+    "description": "Preview of Google's open-source parametric 3D human model that puts the full body, head/face and hands in one 37,105-vertex mesh, extending GNM Head. Shape is controlled by 61 bone-length scale modes and 291 surface modes, facial expressions use GNM Head's expression space, and poses are set through 64 control joints on an 88-joint rig. Includes NumPy, JAX, PyTorch and TensorFlow backends, OBJ export and a real-time browser demo. Released 22 Dec 2026 under Apache 2.0; the preview has no trained pose correctives yet and outputs textureless geometry.",
+    "categories": [
+      "3D & Models"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache 2.0)",
+    "tags": [
+      "3D characters",
+      "parametric model",
+      "human body",
+      "rigging",
+      "open source",
+      "Apache 2.0"
+    ],
+    "platforms": [
+      "Web",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "platformsSource": "https://github.com/google/GNM",
+    "dateAdded": "2026-12-24",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "Lelu",
+    "url": "https://lelu-ai.com/",
+    "description": "Open-source authorisation engine that sits between an AI agent and its tools, returning allow, deny, human review or a safer alternative for each action and writing every decision to a signed, hash-chained audit log. A one-command setup adds hooks for Claude Code and Codex CLI that check risky tool calls such as recursive deletes of protected paths, force-pushes and reads of .env or SSH keys; it can also guard MCP servers through a proxy or gateway. Self-hosted engine is MIT licensed; Lelu Cloud adds a hosted engine and dashboard. Launched on Product Hunt on 23 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Self-hosted engine free forever (MIT); Lelu Cloud Free $0/mo (1,000 authorise calls/mo), Starter $20/mo (100,000 calls), Growth $99/mo (1,000,000 calls), then $0.50 per 1,000 extra calls; Enterprise custom",
+    "offerPrice": {
+      "price": "20",
+      "currency": "USD"
+    },
+    "tags": [
+      "guardrails",
+      "Claude Code",
+      "Codex",
+      "MCP",
+      "human approval",
+      "audit log",
+      "open source"
+    ],
+    "platforms": [
+      "CLI",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "platformsSource": "https://github.com/Lelu-ai/lelu",
+    "dateAdded": "2026-12-24",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "Cherrypick",
+    "url": "https://cherrypick.tolgahanbora.com/",
+    "description": "Free, open-source, local-first reference board that turns screenshots and visual references into design instructions for AI coding tools. You add screenshots, drag to pick regions, mark parts the AI should not copy and write notes, then export a PNG or copy a structured AI prompt; an optional browser extension captures regions from any web page and an optional read-only MCP server lets coding agents read exported backups. Everything stays in the browser. Launched on Product Hunt on 23 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source",
+    "tags": [
+      "design brief",
+      "visual references",
+      "vibe coding",
+      "MCP",
+      "local-first",
+      "open source"
+    ],
+    "platforms": [
+      "Web",
+      "Chrome extension",
+      "CLI"
+    ],
+    "platformsSource": "https://cherrypick.tolgahanbora.com/",
+    "dateAdded": "2026-12-24",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-24",
+    "platformsChecked": "2026-12-24"
   }
 ]
