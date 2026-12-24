@@ -10624,5 +10624,161 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-24",
     "platformsChecked": "2026-12-24"
+  },
+  {
+    "name": "21st",
+    "url": "https://21st.dev/",
+    "description": "Design taste, real-app UI screen inspiration, React component library and visual canvas for AI coding agents. Save reference screens with notes on what you like so Claude Code, Codex, Cursor and other agents read your Taste via MCP or CLI before building, draw side-by-side directions on a canvas for comments, and catch interface issues on pull requests with Design Bug Bot. Launched on Product Hunt on 24 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Starter $0/mo (2 unlocks/day, 2 projects, 5 Design Bug Bot reviews); Professional $15/editor/mo monthly (20 unlocks/day, 300 AI credits/mo) or $10/editor/mo billed yearly ($120/yr, unlimited unlocks); extra credits $5 per 100",
+    "offerPrice": {
+      "price": "15",
+      "currency": "USD"
+    },
+    "tags": [
+      "UI design",
+      "MCP",
+      "React components",
+      "design taste",
+      "Claude Code",
+      "Cursor",
+      "PR review"
+    ],
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://21st.dev/docs/connect",
+    "dateAdded": "2026-12-25",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-25",
+    "platformsChecked": "2026-12-25"
+  },
+  {
+    "name": "n8n Werk",
+    "url": "https://github.com/n8n-io/werk",
+    "description": "Free, Apache 2.0 open-source desktop agent workspace (research preview from n8n Labs) with its own agent harness and autonomous bots. Run coding agents in parallel, hand recurring tasks to bots, and comment directly on interactive diagrams, architecture maps and clickable prototypes rendered inside the thread. Works with Anthropic or OpenAI plans and API keys, Gemini or local models, and connects to tools such as Linear, Slack and Notion. Runs on Apple Silicon macOS (12+) and Linux (x86_64 AppImage). Launched on Product Hunt on 24 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache 2.0); bring your own Claude or ChatGPT plan, API key or local model",
+    "tags": [
+      "agent workspace",
+      "coding agents",
+      "autonomous bots",
+      "open source",
+      "Apache 2.0",
+      "prototypes"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "platformsSource": "https://github.com/n8n-io/werk",
+    "dateAdded": "2026-12-25",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-25",
+    "platformsChecked": "2026-12-25"
+  },
+  {
+    "name": "Playyy",
+    "url": "https://playyy.ai/",
+    "description": "AI design agent and layered canvas that turns a prompt, website URL or document into matching editable marketing visuals, social posts, pitch decks and landing pages. Paste a site URL to apply your logo, colours and fonts across every asset, generate or upscale images to 4K (GPT Image 2.5/2.6, Nano Banana 3/Pro), and edit any text, image or shape as real layers without regenerating the rest. Useful for indie game devs putting together launch graphics, press decks and store-page marketing sets. Launched on Product Hunt on 23 Dec 2026.",
+    "categories": [
+      "Marketing & Store Page Copy",
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free to start (no card required); Basic $18/mo (1,800 monthly credits, $9 first-month promo); Pro $48/mo (7,200 monthly credits, $24 first-month promo)",
+    "offerPrice": {
+      "price": "18",
+      "currency": "USD"
+    },
+    "tags": [
+      "marketing visuals",
+      "AI canvas",
+      "landing pages",
+      "pitch decks",
+      "store page",
+      "brand assets"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://playyy.ai/",
+    "dateAdded": "2026-12-25",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-25",
+    "platformsChecked": "2026-12-25"
+  },
+  {
+    "name": "Fastdive",
+    "url": "https://fastdive.velofy.co/",
+    "description": "Free, open-source macOS AI desktop agent that listens by voice, sees your screen on demand, clicks, types and draws directly over your apps while talking back. Runs on your existing Claude Code plan or your own Claude, Google or OpenAI API key, with a formally verified safety layer (written in Rattle) that asks for a click before sending, paying, deleting or pressing Return, and stops immediately on Escape or mouse movement. Requires macOS 26 or later on Apple Silicon. Launched on Product Hunt on 24 Dec 2026.",
+    "categories": [
+      "Agent Frameworks",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source; runs on your existing Claude Code plan or your own Claude, Google or OpenAI API key",
+    "tags": [
+      "desktop agent",
+      "voice control",
+      "macOS",
+      "Claude Code",
+      "open source",
+      "screen control"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://fastdive.velofy.co/",
+    "dateAdded": "2026-12-25",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-25",
+    "platformsChecked": "2026-12-25"
+  },
+  {
+    "name": "Tact MCP",
+    "url": "https://www.tactmcp.com/",
+    "description": "Single MCP server that manages your coding agent across every task so it stops repeating mistakes after compactions or across sessions. Before work starts it hands Claude Code, Cursor, Codex or any MCP client your rules, matching past lessons, which installed skills and servers to use, and a step-by-step plan with checks, then records what worked or failed on finish. Launched on Product Hunt in late Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Agent Frameworks"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free $0/mo (50 calls/mo, 25 memories, 3 saved skills); Pro $7/mo (2,000 calls/mo); Builder $19/mo (10,000 calls/mo)",
+    "offerPrice": {
+      "price": "7",
+      "currency": "USD"
+    },
+    "tags": [
+      "MCP",
+      "coding agents",
+      "agent memory",
+      "Claude Code",
+      "Cursor",
+      "agent skills"
+    ],
+    "platforms": [
+      "CLI",
+      "Web"
+    ],
+    "platformsSource": "https://www.tactmcp.com/",
+    "dateAdded": "2026-12-25",
+    "newRelease": true,
+    "affiliateUrl": "",
+    "lastChecked": "2026-12-25",
+    "platformsChecked": "2026-12-25"
   }
 ]
