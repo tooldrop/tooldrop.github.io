@@ -10780,5 +10780,124 @@
     "affiliateUrl": "",
     "lastChecked": "2026-12-25",
     "platformsChecked": "2026-12-25"
+  },
+  {
+    "name": "ThinkRail",
+    "url": "https://thinkrail.ai/",
+    "description": "Free, Apache 2.0 open-source agentic IDE from JetBrains' incubator, built around the pi coding agent. Each workspace is its own git worktree, so several agents can work in parallel on separate branches, while a spec graph beside your code and reusable skills give the agent durable project knowledge that grows as you work. Launched on Product Hunt on 26 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache 2.0); bring your own model provider",
+    "tags": [
+      "agentic IDE",
+      "JetBrains",
+      "git worktrees",
+      "spec-driven development",
+      "pi agent",
+      "open source"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://thinkrail.ai/blog/introducing-thinkrail/",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-28",
+    "newRelease": true,
+    "lastChecked": "2026-12-28",
+    "platformsChecked": "2026-12-28"
+  },
+  {
+    "name": "Google Stitch Skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "description": "Official Google Labs library of Agent Skills and plugins that connect coding agents such as Antigravity, Claude Code, Codex, Cursor, GitHub Copilot and OpenCode to Google Stitch through the Stitch MCP server, so your agent can generate and work with Stitch UI designs while it builds. Follows the open Agent Skills standard. Launched on Product Hunt on 26 Dec 2026.",
+    "categories": [
+      "Agent Frameworks",
+      "App Builders"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free skills library on GitHub; requires a Google Stitch account and Stitch API key",
+    "tags": [
+      "agent skills",
+      "MCP",
+      "Google Stitch",
+      "UI design",
+      "Claude Code",
+      "Cursor"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/google-labs-code/stitch-skills",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-28",
+    "newRelease": true,
+    "lastChecked": "2026-12-28",
+    "platformsChecked": "2026-12-28"
+  },
+  {
+    "name": "Fixa",
+    "url": "https://fixa.dev/",
+    "description": "AI software engineer with its own cloud computer: assign it work like a teammate on any repository, review its plan, watch live previews and get back a pull request. Every plan includes the cloud machine, live previews and PRs; paid plans add Max reasoning, larger machines and, on Pro, Claude, Grok and more OpenAI models. Launched Fixa 2.0 on Product Hunt on 25 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Code Review & Testing"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free $0/mo (small monthly usage allowance); Starter $8/mo; Pro $20/mo; optional team setup $499 one-off",
+    "offerPrice": {
+      "price": "8",
+      "currency": "USD"
+    },
+    "tags": [
+      "cloud coding agent",
+      "pull requests",
+      "GitHub",
+      "Slack",
+      "background agent"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://fixa.dev/pricing",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-28",
+    "newRelease": true,
+    "lastChecked": "2026-12-28",
+    "platformsChecked": "2026-12-28"
+  },
+  {
+    "name": "Second Brain for AI",
+    "url": "https://www.thesecondbrain.dev/",
+    "description": "Free, MIT-licensed open-source memory layer that runs in your own Cloudflare account, so a decision saved in ChatGPT can be recalled in Claude, Cursor, Codex CLI, Gemini CLI or any MCP client. Recalls by meaning, captures from browser, Obsidian, Notion and more, and version 4.2 adds a Team Edition with private and shared workspaces. #2 on Product Hunt on 26 Dec 2026.",
+    "categories": [
+      "Agent Frameworks",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); self-hosted on your own Cloudflare account (free tier)",
+    "tags": [
+      "agent memory",
+      "MCP",
+      "Claude",
+      "ChatGPT",
+      "Cursor",
+      "Cloudflare",
+      "open source"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Web"
+    ],
+    "platformsSource": "https://github.com/rahilp/second-brain-cloudflare",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-28",
+    "newRelease": true,
+    "lastChecked": "2026-12-28",
+    "platformsChecked": "2026-12-28"
   }
 ]
