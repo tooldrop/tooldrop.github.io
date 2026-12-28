@@ -10960,5 +10960,39 @@
     "newRelease": true,
     "lastChecked": "2026-12-29",
     "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "PWR",
+    "url": "https://pwr.build/",
+    "description": "AI game builder and autonomous development studio for browser games and small web apps. Describe a game in plain words and a Producer agent writes the requirements and a plan, then a team of AI agents builds it, playtests it in a browser and reviews it before you get a playable build whose code you can view; you then ask for changes in plain words and development continues. 2D games draw on an HTML canvas and 3D scenes are built in code with three.js; Unity and Unreal support is in development and not yet available. Published games get their own shareable link on madewithpwr.com, and you own what you make, even on the free tier.",
+    "categories": [
+      "App Builders",
+      "Game Design & Narrative"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free $0, no credit card (30,000 credits once, 1 project, private until published, view code, Made with PWR badge on the published game); $5 one-time pack (45,000 credits, about 6 to 9 changes, unlocks code download and GitHub export, no subscription); Lite $9/mo (70,000 credits, 2 projects, own provider key); Starter $19/mo (150,000 credits, 5 projects, removes the Made with PWR badge); Starter Plus $29/mo (225,000 credits, unlimited projects); team and studio plans from Pro $99/mo",
+    "offerPrice": {
+      "price": "9",
+      "currency": "USD"
+    },
+    "tags": [
+      "browser games",
+      "prompt to game",
+      "game maker",
+      "no-code",
+      "multi-agent",
+      "HTML5 games",
+      "three.js",
+      "playtesting"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://pwr.build/pricing",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": true,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
   }
 ]
