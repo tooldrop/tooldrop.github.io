@@ -10835,5 +10835,130 @@
     "newRelease": true,
     "lastChecked": "2026-12-28",
     "platformsChecked": "2026-12-28"
+  },
+  {
+    "name": "Physika",
+    "url": "https://github.com/voyager-so/physika",
+    "description": "Free, open-source physics engine for AI agents, starting in Blender: cloth, soft bodies, hair, particles, destruction and rigid bodies. Keep your Blender scene and press Bake, or have a coding agent write the scene in Python using the included agent skill. The 28 Dec 2026 release adds cloth and soft bodies, which the maker says bake up to 28x faster than Blender's native solver.",
+    "categories": [
+      "3D & Models",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (engine MIT or Apache-2.0; Blender add-on GPL-3.0)",
+    "tags": [
+      "Blender",
+      "physics",
+      "cloth simulation",
+      "soft bodies",
+      "destruction",
+      "agent skill",
+      "open source"
+    ],
+    "platforms": [
+      "Blender",
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/voyager-so/physika",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": true,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "claymation",
+    "url": "https://github.com/fournarin/claymation",
+    "description": "Stop-motion clay kit for three.js with a skill that teaches your coding agent to use it: describe a scene and the agent sculpts, lights and animates it at twelve poses a second, then renders the video. Every shape is made in code, with no downloaded models or video AI, so it suits launch loops, title letters and small games. There's also a free in-browser drawing toy. Reached the Hacker News front page on 28 Dec 2026.",
+    "categories": [
+      "Game Art & Sprites",
+      "Video & Trailers"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT)",
+    "tags": [
+      "three.js",
+      "claymation",
+      "stop motion",
+      "agent skill",
+      "Claude Code",
+      "Codex",
+      "open source"
+    ],
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/fournarin/claymation",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": true,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "visiongrep",
+    "url": "https://github.com/udayj/visiongrep",
+    "description": "Command-line tool that finds images in a folder from a text description, an example image, or both, using CLIP models that run locally with no uploads or API keys. Built for Claude Code, Codex and other coding agents, so they can search big asset or reference folders and get ranked paths or a numbered contact sheet instead of opening every file. Launched on Product Hunt on 28 Dec 2026.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Game Art & Sprites"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT)",
+    "tags": [
+      "image search",
+      "CLIP",
+      "CLI",
+      "asset management",
+      "Claude Code",
+      "Codex",
+      "open source"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/udayj/visiongrep",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": true,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "Polylane",
+    "url": "https://polylane.com/",
+    "description": "Autonomous agents, called lanes, that connect your code, infrastructure and observability data, own a goal such as API latency or checkout errors, investigate issues and open pull requests with the fix. Read-only by default, and you can bring your own ChatGPT or SuperGrok subscription. Launched Lanes on Product Hunt on 28 Dec 2026.",
+    "categories": [
+      "Code Review & Testing",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free $0/mo (up to 2 lanes, limited usage); Starter $80/mo; Team from $200/mo (lower when billed yearly)",
+    "offerPrice": {
+      "price": "80",
+      "currency": "USD"
+    },
+    "tags": [
+      "autonomous agents",
+      "pull requests",
+      "observability",
+      "bug fixing",
+      "on-call"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://polylane.com/pricing",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": true,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
   }
 ]
