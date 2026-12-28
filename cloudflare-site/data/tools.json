@@ -436,36 +436,6 @@
     "platformsChecked": "2026-11-12"
   },
   {
-    "name": "Spielerando",
-    "url": "https://spielerando.com/en",
-    "description": "Game-creation workbench for Claude Code, Cursor and other MCP coding assistants. Your AI looks up tested game recipes (story, quests, game logic and odds, animation math), runs a checker over branching stories and rules before it builds, and saves your project version by version. Launched as a Show HN, Nov 2026.",
-    "categories": [
-      "Game Design & Narrative",
-      "AI Coding Agents & IDEs"
-    ],
-    "pricing": "freemium",
-    "pricingNote": "Free to start (sign in with Google or email); see site for paid options",
-    "tags": [
-      "MCP",
-      "game design",
-      "narrative",
-      "vibe coding",
-      "Claude Code"
-    ],
-    "dateAdded": "2026-11-04",
-    "newRelease": true,
-    "affiliateUrl": "",
-    "spend": {
-      "light": 0,
-      "medium": null,
-      "heavy": null,
-      "basis": "Free to start; paid options not checked",
-      "checked": "2026-11-04"
-    },
-    "lastChecked": "2026-11-04",
-    "platforms": []
-  },
-  {
     "name": "Testifly",
     "url": "https://testifly.dev",
     "description": "Autonomous AI QA for web apps: give it your URL and logins and it discovers user flows, writes end-to-end tests, self-heals when the UI changes and explains failures with video. Reports to Jira, Linear, Notion and Slack. Handy for vibe-coded apps with no QA. Launched on Product Hunt Nov 3 2026.",
@@ -5761,40 +5731,6 @@
       "medium": 0,
       "heavy": 0,
       "basis": "CLI and agent plugins included with Unity; free on Unity Personal (agent subscription billed separately). Unity Pro from $2,310/yr if you're over the $200K limit",
-      "checked": "2026-11-17"
-    }
-  },
-  {
-    "dateAdded": "2026-11-17",
-    "newRelease": true,
-    "affiliateUrl": "",
-    "lastChecked": "2026-11-17",
-    "platformsChecked": "2026-11-17",
-    "name": "ByteVoice",
-    "url": "https://bytevoice.app",
-    "description": "Mac app for talking to your coding agents and hearing them back. Press Fn to dictate a prompt into Claude Code, Codex, Cursor, VS Code or any agent CLI (or any text box), get spoken status and summaries when an agent finishes or needs you, reply by voice, and route instructions to several agents running in parallel. A floating dock shows every agent's live status, and Slack messages can be read out and answered hands-free. Launched on Product Hunt Nov 16 2026.",
-    "categories": [
-      "AI Coding Agents & IDEs"
-    ],
-    "pricing": "freemium",
-    "pricingNote": "Free (5,000 words/week voice input); Plus $12/mo and Pro $16/mo billed annually; Enterprise $25/user/mo",
-    "tags": [
-      "voice",
-      "dictation",
-      "Claude Code",
-      "Codex",
-      "multi-agent",
-      "notifications"
-    ],
-    "platforms": [
-      "macOS"
-    ],
-    "platformsSource": "https://bytevoice.app",
-    "spend": {
-      "light": 0,
-      "medium": 12,
-      "heavy": 16,
-      "basis": "Free plan; Plus $12/mo billed annually; heavy assumes Pro $16/mo billed annually",
       "checked": "2026-11-17"
     }
   },
