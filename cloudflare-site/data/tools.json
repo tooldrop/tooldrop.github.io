@@ -11082,5 +11082,153 @@
     "newRelease": true,
     "lastChecked": "2026-12-29",
     "platformsChecked": "2026-12-29"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-30",
+    "newRelease": true,
+    "lastChecked": "2026-12-30",
+    "platformsChecked": "2026-12-30",
+    "name": "Roque",
+    "url": "https://roque.run",
+    "description": "Free desktop workspace that runs Claude Code, Codex, OpenCode, Antigravity CLI and over twenty other coding-agent CLIs with the sign-ins you already have. Agents share one project memory, so you can switch agents mid-chat without losing context, split a job between them, keep or undo each change, and have one model review another's work. It also checks changes for bugs and leaked secrets and tracks what your keys and plans cost, counted locally. Launched on Product Hunt on 29 Dec 2026; the phone app is still in testing.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Code Review & Testing"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free for macOS, Windows and Linux; you bring your own coding-agent CLIs and their plans",
+    "tags": [
+      "coding agents",
+      "multi-agent",
+      "shared memory",
+      "Claude Code",
+      "Codex",
+      "desktop app"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformsSource": "https://www.producthunt.com/products/roque"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-30",
+    "newRelease": true,
+    "lastChecked": "2026-12-30",
+    "platformsChecked": "2026-12-30",
+    "name": "Step Code",
+    "url": "https://platform.stepfun.ai/step-code",
+    "description": "StepFun's AI coding agent, built around its Step 5 model, as a desktop app (launched 28 Dec 2026) and a CLI. It is designed for long-running tasks: it keeps the main context while sub-agents make cross-file edits in parallel, and it can publish a local static build to a shareable URL with version history and rollback, which suits quick browser-game prototypes. The desktop app adds diff review, terminal and browser panels, scheduled tasks and SSH remote projects; the CLI supports headless mode and ACP. Use Step Plan quota, a StepFun API key or a custom model endpoint.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Deploy & Hosting"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free launch credits at release (amount not stated); otherwise a Step Plan subscription from $13.99/month (Flash Plus), or bring your own StepFun API key or custom model endpoint",
+    "tags": [
+      "coding agent",
+      "Step 5",
+      "long-running tasks",
+      "sub-agents",
+      "static site publishing",
+      "desktop app"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://platform.stepfun.ai/docs/en/step-code/overview"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-30",
+    "newRelease": true,
+    "lastChecked": "2026-12-30",
+    "platformsChecked": "2026-12-30",
+    "name": "Agensh",
+    "url": "https://github.com/microsoft/Agensh",
+    "description": "Open-source multi-agent harness from Microsoft Research that lets a team of coding agents cooperate without a lead agent: each agent claims a sub-task, shares findings, checks the others' work and merges through a local Gitea, so you can watch progress as pull requests. Version 1.6 (29 Dec 2026) turns it into a general harness for any task and an agent skill: install it once, then type /agensh in Claude Code or Copilot (or $agensh in Codex) to launch teammates. Version 1.5 reported that 16 agents beat one on hard rebuild tasks for the same agent-hours. Runs on Linux.",
+    "categories": [
+      "Agent Frameworks",
+      "AI Coding Agents & IDEs"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source; you pay for the coding agents and models it runs",
+    "tags": [
+      "multi-agent",
+      "agent skills",
+      "Claude Code",
+      "Codex",
+      "Copilot",
+      "Microsoft Research"
+    ],
+    "platforms": [
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/microsoft/Agensh"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-30",
+    "newRelease": true,
+    "lastChecked": "2026-12-30",
+    "platformsChecked": "2026-12-30",
+    "name": "Kanti TTS",
+    "url": "https://kantiai.com/",
+    "description": "Open-source neural English text to speech small enough for a microcontroller: Kanti Tiny is 254 KB including the voice, engine, dictionary and rules, written in plain C99 with no memory allocation and 24 kHz mono output. It runs on CPUs and in the browser via WebAssembly, with npm and pip packages, so it suits offline voice lines for tiny, retro or web games and hardware toys. English only with one voice; its own tests show rare words and names are often misread, so you respell those. Show HN front page on 29 Dec 2026.",
+    "categories": [
+      "Voice"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache-2.0)",
+    "tags": [
+      "text to speech",
+      "open source",
+      "offline",
+      "WebAssembly",
+      "embedded",
+      "C99"
+    ],
+    "platforms": [
+      "Web",
+      "macOS",
+      "Linux",
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/kantiai/kanti-tts"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-30",
+    "newRelease": true,
+    "lastChecked": "2026-12-30",
+    "platformsChecked": "2026-12-30",
+    "name": "GameHunt",
+    "url": "https://gamehunt.lol",
+    "description": "A Product Hunt-style leaderboard for games made with AI: players try each game free in the browser with no download or sign-up and upvote their favourites, and the most-loved game ranks first, with the top three featured in the creator's newsletter. Makers add their game by signing in with X. It also has a free guide with seven prompts for making and polishing a browser game with an AI coding agent. Launched in late Dec 2026 and grew to hundreds of games within days; useful for getting first players and feedback on a vibe-coded game.",
+    "categories": [
+      "Marketing & Store Page Copy",
+      "Game Design & Narrative"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free to play and to add your game (sign in with X)",
+    "tags": [
+      "AI games",
+      "browser games",
+      "launch",
+      "player feedback",
+      "vibe coding",
+      "leaderboard"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://gamehunt.lol"
   }
 ]
