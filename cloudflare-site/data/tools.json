@@ -10994,5 +10994,93 @@
     "newRelease": true,
     "lastChecked": "2026-12-29",
     "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "WishlistForge",
+    "url": "https://wishlistforge.com/tools/steam-store-page-generator",
+    "description": "Free Steam store page writing tools. The copy generator uses AI to turn a short description of your game into a first draft of the Steam short description, the About This Game text, suggested Steam tags, and social and trailer taglines. A separate short description scorer on the same site rates a description out of 100 using fixed rules and suggests a rewrite. Neither tool requires signup.",
+    "categories": [
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "free",
+    "pricingNote": "No signup; 3 AI drafts per visitor per day; scorer is unlimited with 3 AI rewrites per visitor per day (each AI feature also limited to 50 a day across the site). Separate paid launch kits available, from $19 for the Store Page Copy kit",
+    "tags": [
+      "Steam",
+      "store page",
+      "marketing copy",
+      "Steam tags",
+      "copywriting"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://wishlistforge.com/tools/steam-store-page-generator",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": false,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "Sauravel",
+    "url": "https://sauravel.com/",
+    "description": "Game audio workbench for AI coding workflows, with a library of 100,000+ CC0 and CC-BY sound effects, AI sound effect generation and AI game music. You audition and adjust sounds in a web console; once you confirm your picks, your coding agent installs the files and a CREDITS.md file into your repository through Remote MCP, or you can export a ZIP. CC0 sounds need no attribution, while CC-BY sounds require keeping the supplied credits.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free $0/mo (50 AI credits, 10 exports/mo); Go $8/mo; Plus $14/mo; Pro $23/mo; Max $50/mo. AI game music from Plus. Commercial use of AI-generated audio requires downloading it on an eligible paid plan",
+    "offerPrice": {
+      "price": "8",
+      "currency": "USD"
+    },
+    "tags": [
+      "sound effects",
+      "SFX",
+      "music generation",
+      "MCP",
+      "CC0",
+      "Claude Code"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://sauravel.com/",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": false,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
+  },
+  {
+    "name": "CAUSAL FABRIC",
+    "url": "https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design",
+    "description": "Bundle of two paid AI agent skills by ZÏVOT School, sold on Agensi. NPC Social Dynamics Lab models NPC relationships and memories, explains decisions and compares social rules. Emergent Narrative Designer develops branching encounters and quests with persistent consequences and checks their event logic. Requires an agent connected to Agensi; running simulations and validation needs Python 3.10+ and permission to run the bundled scripts. The outputs are for game design and prototyping; this is not a game-engine plugin.",
+    "categories": [
+      "Game Design & Narrative"
+    ],
+    "pricing": "paid",
+    "pricingNote": "$45 USD one-time for the bundle of both skills, or $29 USD per skill; requires an Agensi-connected agent",
+    "offerPrice": {
+      "price": "45",
+      "currency": "USD"
+    },
+    "tags": [
+      "agent skills",
+      "NPC",
+      "narrative",
+      "branching quests",
+      "game design",
+      "MCP"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design",
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-29",
+    "newRelease": true,
+    "lastChecked": "2026-12-29",
+    "platformsChecked": "2026-12-29"
   }
 ]
