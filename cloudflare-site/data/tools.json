@@ -11230,5 +11230,146 @@
       "Web"
     ],
     "platformsSource": "https://gamehunt.lol"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-31",
+    "newRelease": true,
+    "lastChecked": "2026-12-31",
+    "platformsChecked": "2026-12-31",
+    "name": "Proofsheet",
+    "url": "https://proofsheet.cc/",
+    "description": "An open-source toolkit for agentic video editing, collected from a series of music videos made with Claude Code agents. Agents time the song (beats, sections and word-level lyrics), build a three.js set, render 3D guide frames, have an image model paint each still and a video model animate it, then check placement, motion, stutter and lip-sync by script and present takes in small HTML review pages. Includes a spend cap for video-model queues and a playbook for shots models get wrong; useful as a starting point for AI-assisted trailers and music videos.",
+    "categories": [
+      "Video & Trailers",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); you pay for any image and video models you use",
+    "tags": [
+      "video editing",
+      "music videos",
+      "Claude Code",
+      "three.js",
+      "agent workflow",
+      "open source"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://proofsheet.cc/"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-31",
+    "newRelease": true,
+    "lastChecked": "2026-12-31",
+    "platformsChecked": "2026-12-31",
+    "name": "bloodmotion",
+    "url": "https://github.com/bikinmotion/bloodmotion",
+    "description": "An open-source HTML-to-video renderer with its own HTML and CSS engine, so it needs no Chrome, Puppeteer or GPU. Write a page the HyperFrames way with HTML, CSS, SVG, canvas, WebGL and GSAP animations and render it to MP4, WebM, MOV or GIF from the command line, with sound. Ships an agent skill so AI coding agents can make videos with it. Launched in late Dec 2026; handy for code-driven trailers, store-page clips and social videos.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (Apache-2.0)",
+    "tags": [
+      "HTML to video",
+      "motion graphics",
+      "GSAP",
+      "WebGL",
+      "agent skills",
+      "open source"
+    ],
+    "platforms": [
+      "CLI",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "platformsSource": "https://github.com/bikinmotion/bloodmotion"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-31",
+    "newRelease": true,
+    "lastChecked": "2026-12-31",
+    "platformsChecked": "2026-12-31",
+    "name": "Nuko",
+    "url": "https://nuko.design/",
+    "description": "A browser-based motion design tool your AI can use. Animate compositions and layers by hand, or connect an AI assistant over MCP so it works in the same project as you, then export a video or put the animation live on your website. Launched on Product Hunt in late Dec 2026; useful for animated titles, UI motion and short promo clips for games and apps.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free plan ($0, no card needed); paid plan advertised at $10 a month for the first 3 months, then $15 a month",
+    "tags": [
+      "motion design",
+      "animation",
+      "MCP",
+      "browser",
+      "promo video"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://nuko.design/"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-31",
+    "newRelease": true,
+    "lastChecked": "2026-12-31",
+    "platformsChecked": "2026-12-31",
+    "name": "Qwen-Image-3.5",
+    "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+    "description": "Alibaba's unified image generation and editing model on Alibaba Cloud Model Studio, released 30 Dec 2026. It takes up to 10 reference images per request (characters, products, backgrounds, styles), supports region selection, masking and brush annotations, and keeps pixel-level consistency across 100+ rounds of iterative editing. Four-channel RGBA output generates logos, icons and sprite sheets with transparent backgrounds without a separate background-removal step, and it renders text in dozens of languages. API only.",
+    "categories": [
+      "Game Art & Sprites"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Usage-based API pricing; e.g. Singapore (International) scope $0.012 per 1K output image and $0.024 per 2K image; other regions differ",
+    "tags": [
+      "image generation",
+      "image editing",
+      "transparent background",
+      "sprite sheets",
+      "API",
+      "Qwen"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "platformsSource": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2026-12-31",
+    "newRelease": true,
+    "lastChecked": "2026-12-31",
+    "platformsChecked": "2026-12-31",
+    "name": "ClipStyles",
+    "url": "https://clipstyles.com/",
+    "description": "A video editing add-on for Claude Code that turns a raw talking-head clip into a finished vertical reel. Claude plans the edit from a transcript and a few stills, cuts dead air, places big type behind the speaker, times captions, and adds camera moves and sound, with eleven styles; rendering happens on your own computer. Launched in late Dec 2026; useful for devlog and launch reels on TikTok, Shorts and Reels.",
+    "categories": [
+      "Video & Trailers",
+      "Marketing & Store Page Copy"
+    ],
+    "pricing": "paid",
+    "pricingNote": "$19 one-off launch price for the first 100 buyers, then $29 (later $49); needs Claude Code, a Mac with M1 or newer, or Windows with an NVIDIA card",
+    "tags": [
+      "reels",
+      "short-form video",
+      "captions",
+      "Claude",
+      "devlogs"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "platformsSource": "https://clipstyles.com/"
   }
 ]
