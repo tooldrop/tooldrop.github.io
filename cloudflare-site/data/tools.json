@@ -11501,5 +11501,34 @@
       "Linux"
     ],
     "platformsSource": "https://github.com/robinsadeghpour/mx-agents"
+  },
+  {
+    "name": "BuildYourGame",
+    "url": "https://www.buildyourgame.ai/",
+    "description": "BuildYourGame's AI builder, Bloxy, turns a one-sentence idea into a playable 2D or 3D browser game, writing the scenes, running automated playtests and inspecting screenshots. Indie devs can publish games for free to their own @handle page with leaderboards, and anyone can play without logging in, including online multiplayer games for up to 4 players. Games can also be downloaded as a Godot project, which is included on Indie Pro or costs $5 per game once.",
+    "categories": [
+      "Game Design & Narrative",
+      "App Builders"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Prices in USD: Free Starter $0 (30 starter Build Credits that never expire); Creator $20/mo (220 credits); Indie Pro $59/mo (700 credits); Build Top-Up $20 (250 credits, subscribers only); 1 credit per AI build step, publishing costs no credits; Godot download included on Indie Pro, otherwise $5 per game once; must be 18+ to buy",
+    "tags": [
+      "game maker",
+      "prompt to game",
+      "browser games",
+      "vibe coding",
+      "multiplayer",
+      "Godot",
+      "playtesting"
+    ],
+    "dateAdded": "2027-01-01",
+    "newRelease": false,
+    "affiliateUrl": "",
+    "lastChecked": "2027-01-01",
+    "platforms": [
+      "Web"
+    ],
+    "platformsSource": "https://www.buildyourgame.ai/",
+    "platformsChecked": "2027-01-01"
   }
 ]
