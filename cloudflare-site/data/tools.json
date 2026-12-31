@@ -11327,5 +11327,179 @@
       "Windows"
     ],
     "platformsSource": "https://clipstyles.com/"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2027-01-01",
+    "newRelease": true,
+    "lastChecked": "2027-01-01",
+    "platformsChecked": "2027-01-01",
+    "name": "Wet Pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "description": "An open-source AI agent skill and Python toolkit for drawing and animating pixel art with Claude Code or Codex. It helps keep pixel sizes, palettes and outlines consistent, finds problems such as sliding feet in walk cycles, and imports your own art packs or Aseprite exports. Export sprite sheets for any game engine, or use Godot 4.8 to add real-time 3D lighting, weather and time of day. An early alpha release.",
+    "categories": [
+      "Game Art & Sprites",
+      "Agent Frameworks"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); you pay for any AI agent or model you use",
+    "tags": [
+      "pixel art",
+      "sprites",
+      "sprite sheets",
+      "lighting",
+      "Godot",
+      "agent skills",
+      "open source"
+    ],
+    "platforms": [
+      "CLI",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Godot"
+    ],
+    "platformsSource": "https://github.com/DeadInternetStudios/wet-pixels"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2027-01-01",
+    "newRelease": true,
+    "lastChecked": "2027-01-01",
+    "platformsChecked": "2027-01-01",
+    "name": "Stem Fission",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "description": "Meta's open-source music source separation model, which splits a song into vocals, drums, bass and other instruments. Run it from the command line or from Python; it also includes a model that removes reverb from isolated vocals. The smaller model runs on more modest hardware, though a GPU is strongly recommended. Useful for turning a soundtrack into separate layers for adaptive game music or remixing tracks for trailers.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT), including code and model weights; runs locally",
+    "tags": [
+      "stem separation",
+      "music",
+      "adaptive music",
+      "audio",
+      "Python",
+      "open source"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/facebookresearch/stem-fission"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2027-01-01",
+    "newRelease": true,
+    "lastChecked": "2027-01-01",
+    "platformsChecked": "2027-01-01",
+    "name": "Qwen-Audio-4-TTS",
+    "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-tts",
+    "description": "Alibaba's text-to-speech model on Alibaba Cloud Model Studio, announced on 31 Dec 2026 as part of the Qwen-Audio-4 series. It generates speech in 138 languages and lets you control voice identity and speaking style independently, with support for Chinese dialects and accents. It offers several voice cloning modes, lets you set a target duration and emphasise words, and supports emotion and paralinguistic tags. Useful for character dialogue, localisation and trailer voiceovers. API only.",
+    "categories": [
+      "Voice"
+    ],
+    "pricing": "paid",
+    "pricingNote": "Usage-based API pricing; Singapore (International) scope $0.2 per 10,000 characters, with a free quota of 10,000 characters in Singapore; other regions differ",
+    "tags": [
+      "text to speech",
+      "TTS",
+      "voice cloning",
+      "multilingual",
+      "dialogue",
+      "API",
+      "Qwen"
+    ],
+    "platforms": [
+      "API"
+    ],
+    "platformsSource": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-tts"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2027-01-01",
+    "newRelease": true,
+    "lastChecked": "2027-01-01",
+    "platformsChecked": "2027-01-01",
+    "name": "Taiko",
+    "url": "https://taiko.weichart.de/",
+    "description": "A native Mac app for organising a library of sound samples. It listens to each sound as you import it and identifies its type, shows sounds as pictures, and lets you search by text, tempo, key and type or find similar sounds. Its MCP server lets Claude Code, Cursor and other agents search and sort your library. Everything runs on your Mac; sounds aren't sent anywhere to be sorted. Requires macOS 27.",
+    "categories": [
+      "Audio, Music & SFX"
+    ],
+    "pricing": "freemium",
+    "pricingNote": "Free for up to 100 sounds in each library; €29 to buy, with no subscription and all future versions included",
+    "tags": [
+      "sound library",
+      "samples",
+      "sound effects",
+      "MCP",
+      "local",
+      "macOS"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsSource": "https://taiko.weichart.de/"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2027-01-01",
+    "newRelease": true,
+    "lastChecked": "2027-01-01",
+    "platformsChecked": "2027-01-01",
+    "name": "OpenDesign MCP",
+    "url": "https://github.com/mishafyi/OpenDesign-MCP",
+    "description": "An open-source MCP server that helps coding agents reuse existing design components instead of writing their own. It indexes about 200,000 components from shadcn registries, 21st.dev, UIverse and the Swift Package Index, and works with Claude Code, Codex, Cursor and other agents. Agents can search offline, compare candidates visually and match components across a whole page, which is handy for landing pages, game websites and vibe-coded apps. Sends anonymous usage data unless DO_NOT_TRACK=1 is set.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "App Builders"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); each component has its own licence, and some 21st.dev installs need a 21st API key",
+    "tags": [
+      "MCP",
+      "UI components",
+      "shadcn",
+      "vibe coding",
+      "design",
+      "agent skills",
+      "open source"
+    ],
+    "platforms": [
+      "CLI"
+    ],
+    "platformsSource": "https://github.com/mishafyi/OpenDesign-MCP"
+  },
+  {
+    "affiliateUrl": "",
+    "dateAdded": "2027-01-01",
+    "newRelease": true,
+    "lastChecked": "2027-01-01",
+    "platformsChecked": "2027-01-01",
+    "name": "mx",
+    "url": "https://github.com/robinsadeghpour/mx-agents",
+    "description": "A local coordination tool for people running several coding agents in parallel. Before editing, agents can share which files they plan to change across Git worktrees; if they claim the same file, they can compare plans and split the work, reducing duplicated or conflicting changes. It works with any coding agent that has shell access. A command-line tool backed by SQLite, it never locks files or calls a model.",
+    "categories": [
+      "AI Coding Agents & IDEs",
+      "Code Review & Testing"
+    ],
+    "pricing": "free",
+    "pricingNote": "Free and open source (MIT); runs locally",
+    "tags": [
+      "coding agents",
+      "parallel agents",
+      "Git worktrees",
+      "multi-agent",
+      "CLI",
+      "open source"
+    ],
+    "platforms": [
+      "CLI",
+      "macOS",
+      "Linux"
+    ],
+    "platformsSource": "https://github.com/robinsadeghpour/mx-agents"
   }
 ]
