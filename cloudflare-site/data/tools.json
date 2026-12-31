@@ -2254,29 +2254,9 @@
       "label": "Meshy deals",
       "items": [
         {
-          "title": "70% off the first month",
-          "detail": "For new customers on Pro, Premium or Ultra monthly plans.",
-          "code": "XMASGIFT70",
-          "ends": "2026-12-31"
-        },
-        {
-          "title": "70% off monthly Pro, Premium and Ultra",
-          "detail": "For new customers only.",
-          "code": "MESHY75NEW",
-          "starts": "2026-12-10",
-          "ends": "2026-12-31"
-        },
-        {
           "title": "60% off the first month",
-          "detail": "For new customers on Pro, Premium or Ultra monthly plans. Ongoing offer.",
-          "code": "NEWENJOY60",
-          "starts": "2026-11-04"
-        },
-        {
-          "title": "Up to 50% off annual plans, plus 2 bonus months",
-          "detail": "For eligible Pro and Premium annual plans. Sitewide offer; discounts vary by plan and region.",
-          "starts": "2026-11-23",
-          "ends": "2026-12-02"
+          "detail": "Exclusive ToolDrop code for new customers on Pro, Premium or Ultra monthly plans. Does not apply to annual plans or renewals and can't be combined with other offers. To redeem, log in to Meshy, click the gift icon, select Redeem Code, enter the code and choose your plan.",
+          "code": "TOOLDROP"
         }
       ]
     },
@@ -2440,30 +2420,6 @@
     ],
     "platformsSource": "https://www.tripo3d.ai",
     "platformsChecked": "2026-11-12",
-    "deal": {
-      "label": "Tripo deals",
-      "brand": "Tripo",
-      "items": [
-        {
-          "title": "Up to 60% off + 50,000 bonus credits",
-          "detail": "Christmas Creator Sale: up to 60% off 1-year and 2-year plans, plus up to 50,000 bonus credits. Applied automatically on Tripo's pricing page; no code needed.",
-          "starts": "2026-12-09",
-          "ends": "2026-12-26"
-        },
-        {
-          "title": "Annual and two-year plans",
-          "detail": "Annual plans: 50% off Pro and 60% off Max, each with 1 extra month of credits. Two-year plans: 55% off Pro and 65% off Max, each with 2 extra months of credits.",
-          "starts": "2026-11-23",
-          "ends": "2026-12-04"
-        },
-        {
-          "title": "60% off Pro and Max",
-          "detail": "For new users, on monthly or annual plans. Global offer.",
-          "code": "TRIPOSPARK",
-          "ends": "2026-12-31"
-        }
-      ]
-    },
     "editorsNote": "Tripo turns text or images into 3D models you can export as GLB, FBX or OBJ and drop into Unity, Unreal, Godot or Blender. Pro and above include commercial use and private models, and the Agentic Canvas (beta) can chain generation, texturing, retopology, rigging and export. There is a free tier (200 credits a month).",
     "scripting": [
       "HTTP API",
