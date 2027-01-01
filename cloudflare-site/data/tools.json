@@ -2254,6 +2254,12 @@
       "label": "Meshy deals",
       "items": [
         {
+          "title": "70% off the first month",
+          "detail": "Christmas code extended to 20 January for new customers on Pro, Premium or Ultra monthly plans. First month only; does not apply to annual plans or renewals.",
+          "code": "XMASGIFT70",
+          "ends": "2027-01-20"
+        },
+        {
           "title": "60% off the first month",
           "detail": "Exclusive ToolDrop code for new customers on Pro, Premium or Ultra monthly plans. Does not apply to annual plans or renewals and can't be combined with other offers. To redeem, log in to Meshy, click the gift icon, select Redeem Code, enter the code and choose your plan.",
           "code": "TOOLDROP"
