@@ -10986,7 +10986,7 @@
   {
     "name": "Sauravel",
     "url": "https://sauravel.com/",
-    "description": "Game audio workbench for AI coding workflows, with a library of 100,000+ CC0 and CC-BY sound effects, AI sound effect generation and AI game music. You audition and adjust sounds in a web console; once you confirm your picks, your coding agent installs the files and a CREDITS.md file into your repository through Remote MCP, or you can export a ZIP. CC0 sounds need no attribution, while CC-BY sounds require keeping the supplied credits.",
+    "description": "Game audio workbench for AI coding workflows, covering sound effects, ambience and music (voice isn't available yet). Its library of 100,000+ CC0 and CC-BY sounds is annotated from both text metadata and listening analysis, so coding agents can match sounds by attribute rather than keyword, and AI sound generation runs on what Sauravel says is its own fine-tuned Stable Audio 3 model. You audition and adjust sounds in a web console; once you confirm your picks, your coding agent installs the files and a CREDITS.md file into your repository through Remote MCP, or you can export a ZIP. CC0 sounds need no attribution, while CC-BY sounds require keeping the supplied credits.",
     "categories": [
       "Audio, Music & SFX"
     ],
@@ -11011,7 +11011,7 @@
     "affiliateUrl": "",
     "dateAdded": "2026-12-29",
     "newRelease": false,
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2027-01-02",
     "platformsChecked": "2026-12-29"
   },
   {
